@@ -1,0 +1,1543 @@
+label	col_00	col_01	col_02	col_03	col_04	col_05	col_06	col_07	col_08	col_09	col_10	col_11	col_12	col_13	col_14
+3	544 N	0.1905	bakersfield	Chicken	0.9733	BASEBALL	0.0715	0.1452	0.047	BIOTECHNOLOGY	-76 m^3	0.0723	0.3507	TRACK & FIELD	784
+4	645 N	0.9379	Santa Clarita	rabbit	0.136	baseball	0.4523	0.8217	0.4134	Computer Game Design	292 m^3	0.664	0.991	motor sports	48
+7	1016 N	0.2094	San Francisco	pig	0.5608	golf	0.8691	0.3069	0.3311	Bioinformatics	629 m^3	0.1443	0.3551	soccer	285
+7	1097 N	0.2101	Long Beach	bird	0.3796	golf	0.9014	0.285	0.5209	Bioinformatics	661 m^3	0.1193	0.0685	soccer	173
+5	228 N	0.2758	Santa Ana	hamster	0.2832	soccer	0.236	-0.0029	0.9395	Electrical Engineering	425 m^3	0.4228	0.0242	track & field	674
+5	326 N	0.5314	Anaheim	HAMSTER	0.2979	soccer	0.1084	0.0239	0.8237	Electrical Engineering	392 m^3	0.5307	0.0196	track & field	651
+1	29 N	0.638	Los Angeles	cat	0.6189	volleyball	0.6541	0.7262	0.9307	Applied Mathematics	942 m^3	0.8516	0.7552	baseball	124
+2	860 N	0.8389	San Bernardino	rat	0.2573	track & field	0.6279	0.3802	0.3408	Statistics	1023 m^3	0.6898	0.6285	badminton	1017
+2	825 N	0.9142	sAN jOSE	rat	0.2719	track & field	0.61	0.4064	0.3864	statistics	1291 m^3	0.6685	0.6545	soccer	907
+8	66 N	0.8131	Modesto	fish	0.7857	badminton	0.9958	0.3791	0.5165	Data Science	250 m^3	0.5796	0.169	ice hockey	465
+2	687 N	0.8946	Chula Vista	rat	0.2273	track & field	0.7022	0.3909	0.3688	Technology and Information Management	1057 m^3	0.7653	0.7201	football	1067
+6	44 N	0.0136	Moreno Valley	hamster	0.6755	running	0.3639	0.8637	0.966	BIOENGINEERING	39 m^3	0.3062	0.4864	tennis	678
+4	638 N	0.6947	Anaheim	rabbit	0.2005	baseball	0.3897	0.7141	0.5449	Computer Game Design	441 m^3	0.5879	0.8626	boxing, motor sports	76
+6	39 N	0.0131	Moreno Valley	dog	0.3829	running	0.47	0.8043	0.7962	Bioengineering	241 m^3	0.1821	0.6249	tennis	764
+0	656 N	0.527	Irvine	ferret	0.5961	football	0.221	0.9505	0.1645	Computer Science	819 m^3	0.9722	0.6584	boxing	373
+5	241 N	0.0873	Santa Ana	hamster	0.4001	soccer	0.1998	0.077	1.0038	Electrical Engineering	412 m^3	0.6063	-0.0226	track & field	659
+7	959 N	0.3023	Long Beach	pig	0.3622	badminton	0.9816	0.3923	0.4752	Bioinformatics	677 m^3	0.101	0.2172	basketball	335
+1	331 N	0.7594	Los Angeles	cat	0.8417	Tennis	0.7947	0.5817	0.7334	Applied Mathematics	952 m^3	0.791	0.8629	golf	316
+7	993 N	0.3786	Fresno	bird	0.439	golf	0.8872	0.3641	0.5942	Bioinformatics	750 m^3	0.0625	0.1961	soccer	258
+6	-161 N	0.0591	Moreno Valley	GUINEA PIG	0.84	running	0.3699	0.8963	0.7886	Computational Media	128 m^3	0.2605	0.5204	tennis	733
+1	271 N	0.7519	Los Angeles	cat	0.8652	tennis	0.7733	0.6425	0.6548	n/a	762 m^3	0.8489	0.8268	track & field	395
+0	557 N	0.5672	Irvine	ferret	0.4744	boxing	0.2084	0.9307	0.0529	Computer Science	681 m^3	0.9811	0.7242	n/a	172
+1	206 N	0.5856	Los Angeles	cat	0.5599	tennis	0.8364	0.6765	0.5654	Applied Mathematics	1118 m^3	0.8061	0.8238	golf	439
+4	809 N	0.7163	Anaheim	rabbit	0.2316	baseball	0.4963	0.5288	0.5597	Computer Game Design	163 m^3	0.6247	0.8116	motor sports	15
+8	268 N	0.9291	Fremont	fish	0.6729	baseball	0.9128	0.5374	0.2772	Data Science	461 m^3	0.6685	0.2669	ice hockey	450
+2	1000 N	0.8921	NULL	rat	0.0967	baseball	0.6742	0.4217	0.4413	Statistics	1069 m^3	0.5808	0.4861	football	1012
+0	439 N	0.4447	San Bernardino	Ferret	n/a	soccer	0.2873	0.9447	0.1927	Computer Science	709 m^3	0.8345	0.7905	basketball	326
+8	80 N	0.7512	Long Beach	fish	0.682	badminton	0.8736	0.399	0.3848	Data Science	147 m^3	0.5714	0.2703	ice hockey	662
+3	546 N	0.1975	Bakersfield	chicken	0.762	motor sports	0.0762	0.1281	0.1614	Human Computer Interaction	-58 m^3	0.1762	0.2365	baseball	762
+8	291 N	0.791	Fremont	REPTILE	0.689	football	0.5647	0.4717	0.4582	Computer Engineering	386 m^3	0.6836	0.4696	ice hockey	607
+1	329 N	0.6066	Los Angeles	cat	0.9506	tennis	0.7025	0.5719	0.686	Applied Mathematics	1071 m^3	0.8439	0.7646	NULL	228
+4	n/a	0.6899	Santa Clarita	rabbit	0.0508	baseball	0.4837	0.714	0.4116	Computer Game Design	309 m^3	0.6271	0.9403	volleyball	n/a
+5	412 N	0.2239	Riverside	hamster	0.2616	soccer	0.2549	0.0176	0.7783	Games and Playable Media	238 m^3	0.2984	0.1133	track & field	446
+7	981 N	0.2674	San Diego	bird	0.4987	soccer	1.0316	0.4227	0.5161	Bioinformatics	474 m^3	0.121	0.2189	soccer	352
+7	916 N	0.2927	San Diego	pig	0.524	golf	0.9301	0.3341	0.5491	Bioinformatics	597 m^3	0.1051	0.1069	soccer	216
+0	694 N	0.4841	Irvine	ferret	0.6073	boxing	0.1682	0.9737	0.0767	Computer Science	618 m^3	1.0618	0.69	basketball	184
+1	453 N	0.6166	Los Angeles	cat	0.8595	tennis	0.757	0.6203	0.6733	Applied Mathematics		0.6929	0.7156	basketball	224
+0	772 N	0.4748	San Bernardino	ferret	0.4779	boxing	0.364	0.7943	0.0845	Computer Science	675 m^3	0.9431	0.6391	basketball	318
+3	358 N	0.0773	Bakersfield	chicken	0.9746	ice hockey	0.1865	0.0692	0.174	Human Computer Interaction	278 m^3	0.2123	0.2422	ice hockey	671
+5	421 N	0.3975	Santa Ana	rabbit	0.3467	soccer	0.1997	-0.0781	0.8215	Electrical Engineering	238 m^3	0.4693	0.1144	track & field	680
+3	485 N	0.3724	Stockton	chicken	0.9925	ice hockey	0.1518	0.0635	0.2494	Biotechnology	-22 m^3	0.2127	0.188	baseball	832
+1	421 N	0.6461	Los Angeles	cat	0.8372	golf	0.6081	0.6812	0.7156	Applied Mathematics	1033 m^3	0.8592	0.706	golf	497
+5	484 N	0.3462	Santa Ana	bird	0.2158	soccer	0.2414	-0.0187	0.8126	Electrical Engineering	261 m^3	0.4921	-0.0186	track & field	646
+0	599 N	0.5712	San Bernardino	ferret	0.5214	boxing	0.3101	1.0996	0.1178	Computer Science	657 m^3	0.9823	0.7458	basketball	271
+1	174 N	0.5862	Los Angeles	cat	0.7608	tennis	0.9034	0.5935	0.5308	Applied Mathematics	876 m^3	0.8336	0.9012	golf	526
+6	55 N	0.0282	Stockton	dog	0.4756	running	0.298	0.8967	0.7991	Computational Media	129 m^3	0.2064	0.3858	boxing	749
+7	920 N	0.1953	Fresno	pig	0.2722	golf	0.8939	0.2585	0.5241	Bioinformatics	525 m^3	0.1785	0.3516	soccer	87
+1	209 N	0.5925	Los Angeles	cat	0.7484	TENNIS	0.8133	0.6547	0.6102	Applied Mathematics	955 m^3	0.853	0.8917	golf	309
+2	816 N	0.8431	Chula Vista	rat	0.2628	track & field	0.5496	0.4583	0.3465	Statistics	905 m^3	0.7833	0.7207	football	1065
+2	699 N	0.8895	Chula Vista	rat	0.1457	basketball	0.4496	0.4175	0.1896	Statistics	994 m^3	0.769	0.5357	football	1047
+4	838 N	0.6898	Anaheim	rabbit	0.1243	baseball	0.419	0.604	0.4943	Computer Game Design	255 m^3	0.5817	1.036	badminton	64
+3	375 N	0.0787	Bakersfield	chicken	0.8713	motor sports	0.1618	0.0558	0.1412	Human Computer Interaction	5 m^3	0.061	0.1775	baseball	896
+4	454 N	0.6691	Santa Clarita	guinea pig	0.0404	tennis	0.5154	0.7313	0.6195	Bioengineering	421 m^3	0.5365	1.0004	baseball	133
+0	752 N	0.4705	Irvine	ferret	0.5611	basketball	0.2445	1.1009	0.0249	Computer Science	865 m^3	0.7966	0.5943	basketball	279
+0	501 N	0.4916	n/a	ferret	0.5994	boxing	0.3208	0.9125	0.086	Computer Science	961 m^3	0.8259	0.8293	basketball	411
+6	79 N	0.0141	Moreno Valley	guinea pig	0.5183	running	0.2692	0.8688	0.7692	Computational Media	-75 m^3	0.2684		tennis	686
+1	238 N	0.5994	Los Angeles	cat	0.7155	tennis	0.8727	0.503	0.6638	Applied Mathematics	938 m^3	0.7749	0.7965	golf	452
+8	197 N	0.7652	Modesto	reptile	0.5917	football	0.8419	0.5275	0.381	Computer Engineering	364 m^3	0.6094	0.4193	ice hockey	460
+2	770 N	0.8043	Chula Vista	rat	-0.139	track & field	0.6218	0.487	0.2745	Technology and Information Management	891 m^3	0.729	0.4721	badminton	1137
+1	317 N	0.6164	Los Angeles	cat	0.7411	tennis	0.7063	0.6716	0.6711	Applied Mathematics	1013 m^3	0.7662	0.8474	golf	379
+3	775 N	0.2706	Stockton	chicken	0.8975	ICE HOCKEY	0.0041	0.1583	0.2585	Human Computer Interaction	1 m^3	0.1397	0.1448	baseball	942
+4	717 N	0.6913	Anaheim	rabbit	0.0693	volleyball	0.564	0.6468	0.5233	Computer Game Design	138 m^3	0.7422	0.9841	boxing	112
+5	560 N	0.3808	Riverside	hamster	0.2231	soccer	0.156	0.1691	0.8605	Electrical Engineering	425 m^3	0.3706	0.1029	track & field	876
+7	911 N	0.3088	Fresno	rabbit	0.4586	golf	0.8627	0.3618	0.548	Bioinformatics	771 m^3	0.1872	0.1841	SOCCER	122
+3	551 N	0.1763	Stockton	chicken	0.8959	motor sports	0.013	0.0463	0.1988	Biotechnology	136 m^3	-0.0154	0.0883	baseball	931
+8	169 N	0.8134	Oakland	reptile	0.788	football	0.9408	0.4908	0.46	Natural Language Processing	242 m^3	0.4606	0.4503	football	616
+0	668 N	0.6028	Fremont	ferret	0.5539	basketball	0.3308	0.9481	0.0503	NULL	922 m^3	0.8606	0.4723	basketball	268
+6	72 N	-0.0557	Moreno Valley	guinea pig	0.8334	running	0.2762	0.8928	0.8577	Computational Media	81 m^3	0.1285	0.3833	tennis	627
+1	379 N	0.6519	Los Angeles	cat	0.8412	tennis	0.5775	0.4885	0.5007	Applied Mathematics	932 m^3	0.9541	0.749	running	364
+4	677 N	0.739	Santa Clarita	chicken	0.2244	track & field	0.5344	0.7015	0.6362	Computer Game Design	365 m^3	0.4496	0.9192	motor sports, volleyball	123
+2	846 N	0.8425	Anaheim	rat	0.2798	soccer	0.5721	0.3196	0.3985	Statistics	1057 m^3	0.7675	0.7134	football	946
+4	796 N	0.7222	Anaheim	rabbit	0.2714	baseball	0.3611	0.7487	0.6476	Computer Game Design	297 m^3	0.483	0.9467	volleyball	43
+7	935 N	0.4175	Fresno	bird	0.4427	golf	0.9342	0.2243	0.3625	Bioinformatics	627 m^3	0.078	0.1935	SOCCER	221
+8	310 N	0.7571	Modesto	fish	0.7443	football	0.8263	0.4695	0.2897	DATA SCIENCE	427 m^3	0.6506	0.3821	ice hockey	360
+2	688 N	0.999	Moreno Valley	cat	0.4586	track & field	0.699	0.4481	0.288	Statistics	952 m^3	0.6711	0.5123	Football	1047
+4	848 N	0.7902	Anaheim	rabbit	0.0486	baseball	0.4445	0.6522	0.4952	COMPUTER GAME DESIGN	113 m^3	0.5592	0.7378	motor sports	120
+6	126 N	0.0037	Moreno Valley	guinea pig	0.7338	running	0.3051	0.8829	0.8372	Bioengineering		None	0.3998	tennis	747
+4	663 N	0.8423	Anaheim	rabbit	0.0926	baseball	0.3087	0.7285	0.6688	Computer Game Design	156 m^3	0.4883	1.055	boxing, motor sports	170
+7	975 N	0.3569	Fresno	pig	0.2863	golf	1.0275	0.3182	0.4657	Bioinformatics	604 m^3	0.1724	0.1098	soccer	169
+8	65 N	0.7863	Fremont	Reptile	0.8605	football	0.8592	0.521	0.5284	Computer Engineering	493 m^3	0.5311	0.4343	ice hockey	544
+2	965 N	0.9036	San Jose	rat	0.1953	track & field	0.613	0.4447	0.4056	Technology and Information Management	1116 m^3	0.6665	0.6204	badminton	998
+4	883 N	0.7369	Anaheim	rabbit	0.1613	baseball	0.4907	0.6452	0.5913	Computer Science	144 m^3	None	0.8992	volleyball	100
+5	359 N	0.4049	sANTA aNA	hamster	0.271	tennis	0.1757	0.1094	0.8102	Biotechnology	405 m^3	0.4941	-0.0047	track & field	569
+7	841 N	0.4239	San Diego	bird	0.2973	golf	1.0447	0.2708	0.5501	Bioinformatics	457 m^3	0.0799	0.2186	soccer	257
+3	431 N	0.3223	Bakersfield	dog	0.9173	ice hockey	0.129	0.01	0.0899	Bioinformatics	76 m^3	0.0639	0.137	baseball	928
+1	281 N	0.6711	Los Angeles	chicken	0.8828	tennis	0.8297	0.5082	0.6546	Applied Mathematics	891 m^3	0.7475	0.901	golf	284
+6	-61 N	0.1318	San Bernardino	dog	0.541	running	0.4035	0.9234	0.8603	Human Computer Interaction	173 m^3	0.2239	0.5106	tennis	887
+6	51 N	0.0135	Moreno Valley	reptile	0.7993	VOLLEYBALL	0.3149	0.8009	0.964	Computational Media	40 m^3	0.2819	0.5331	tennis	805
+7	1273 N	0.3821	San Diego	bird	0.3593	golf	1.0246	0.4137	0.6165	Technology and Information Management	501 m^3	-0.0091	0.1239	soccer	303
+8	98 N	0.8875	Sacramento	reptile	0.6226	basketball	0.8742	0.435	0.52	Natural Language Processing	509 m^3	0.5672	0.263	ice hockey	553
+6	n/a	0.0914	Moreno Valley	dog	0.5948	running	0.3557	0.833	0.8435	Computational Media	22 m^3	0.1931	0.5008	tennis	846
+8	80 N	0.6754	Chula Vista	fish	0.7229	football	0.8383	0.541	0.28	Natural Language Processing	512 m^3	0.423	0.5361	ice hockey	540
+8	348 N	0.9673	Fremont	fish	0.5387	boxing	0.7792	0.5052	0.3709	Data Science	479 m^3	0.5347	0.2115	ice hockey	430
+5	459 N	0.33	Santa Ana	dog	0.4096	soccer	0.1475	-0.0382	0.6611	Games and Playable Media	248 m^3	0.4407	0.053	track & field	577
+3	505 N	0.1423	Stockton	chicken	0.7515	ice hockey	0.0427	0.1166	0.164	Biotechnology	31 m^3	0.0637	0.2029	baseball	793
+4	774 N	0.7033	Anaheim	rabbit	0.2626	baseball	0.4895	0.7504	0.5908	Computer Game Design	355 m^3	0.5386	1.0045	football	53
+0	587 N	0.6404	San Bernardino	ferret	0.3375	basketball	0.1699	0.8707	-0.0027	Computer Science	965 m^3	0.9784	0.8804	basketball	287
+8	54 N	0.7195	Chula Vista	reptile	0.7385	badminton	0.9315	0.4992	0.2895	Natural Language Processing	461 m^3	0.4601	0.4356	soccer	290
+3	563 N	0.0757	Bakersfield	chicken	1.1322	ice hockey	0.0056	0.0428	0.2961	Human Computer Interaction	-103 m^3	0.1677	0.3602	baseball	877
+8	-27 N	0.7816	Bakersfield	fish	0.6401	FOOTBALL	0.7419	0.4996	0.2319	NULL	594 m^3	0.6048	0.4997	ice hockey	480
+5	339 N	0.2899	Riverside	hamster	0.3492	soccer	0.1427	-0.0079	0.831	Robotics Engineering	71 m^3	0.3959	None	track & field	627
+7	1144 N	0.2861	San Diego	pig	0.3829	golf	1.0357	0.3811	0.4111	Bioinformatics	418 m^3	0.1292	0.2481	soccer	429
+2	798 N	0.8627	Chula Vista	rat	0.1957	baseball	0.6583	0.4365	0.2544	Technology and Information Management	1032 m^3	0.7235	0.6456	football	1027
+6	313 N	0.0632	Moreno Valley	guinea pig	0.6102	Baseball	0.3378	0.9588	0.8966	Computational Media	191 m^3	0.2462	0.4041	tennis	705
+2	920 N	0.943	Modesto	rat	0.0973	track & field	0.5815	0.3293	0.2417	Statistics	844 m^3	0.734	0.6203	badminton	1080
+0	560 N	0.5164	Irvine	ferret	0.7505	football	0.0793	0.9252	0.1938	Electrical Engineering	534 m^3	0.967	0.6821	basketball	165
+7	1007 N	0.198	Santa Ana	BIRD	0.4127	soccer	1.0755	0.2125	0.3134	Bioinformatics	745 m^3	0.1654	0.1771	soccer	308
+5	274 N	0.3608	Santa Ana	hamster	0.1969	soccer	0.1961	0.0354	0.7478	Games and Playable Media	615 m^3	0.4847	0.2036	track & field	646
+7	1171 N	0.2051	San Diego	bird	0.6334	golf	1.0371	0.3201	0.5717	Bioinformatics	626 m^3	0.1368	0.3408	soccer	289
+4	600 N	0.7375	Santa Clarita	rabbit	0.0397	basketball	0.5151	0.6282	0.5896	Computer Game Design	162 m^3	0.499	1.0167	boxing	141
+5	261 N	0.3846	Riverside	hamster	0.3141	baseball	0.1205	-0.0037	0.781	Games and Playable Media	193 m^3	0.3916	0.1263	track & field	701
+8	76 N	0.8145	Fremont	reptile	0.7501	badminton	0.8536	0.4974	0.3872	Natural Language Processing	390 m^3	0.6558	0.2426	boxing, volleyball	385
+6	n/a	-0.0569	Moreno Valley	dog	0.7644	volleyball	0.4863	0.8655	0.9095	Bioinformatics	94 m^3	0.3425	0.2944	tennis	798
+5	439 N	0.4193	Riverside	hamster	0.3078	soccer	0.1227	0.1174	0.7586	Robotics Engineering	187 m^3	0.4353	-0.037	track & field	739
+3	415 N	0.2047	Bakersfield	chicken	0.9559	running	0.0404	0.1236	0.2642	Human Computer Interaction	-44 m^3	0.21	0.3069	baseball	807
+0	849 N	0.3884	San Bernardino	ferret	0.304	basketball	0.1878	1.0007	-0.0449	?	664 m^3	1.027	0.8121	basketball	238
+6	121 N	0.2182	n/a	guinea pig	0.6154	volleyball	0.4488	0.8253	0.9377	Applied Mathematics	250 m^3	0.2866	0.5283	TENNIS	840
+0	421 N	0.5296	Irvine	ferret	0.4315	boxing	0.1195	0.8744	0.1233	Computer Science	900 m^3	0.7967	0.8096	basketball	367
+8	93 N	0.7254	Oakland	fish	0.62	football	0.8348	0.47	0.3757	Computer Engineering	508 m^3	0.4937	0.4242	ice hockey	456
+1	332 N	0.6714	Los Angeles	cat	0.8536	TENNIS	0.8664	0.6124	0.6285	Applied Mathematics	887 m^3	0.8822	0.8285	running	413
+6	-64 N	0.0808	Moreno Valley	dog	0.7175	running	0.3685	0.9096	0.8621	Computational Media	116 m^3	0.3157	0.4152	TENNIS	693
+5	248 N	0.317	Santa Ana	hamster	0.5156	soccer	0.0725	-0.0575	0.8337	Data Science	260 m^3	0.3697	-0.041	track & field	499
+6	490 N	0.0377	Moreno Valley	dog	0.4576	running	0.4386	0.7763	0.8474	Computational Media	-18 m^3	0.1805	0.3987	tennis	783
+2	917 N	1.0029	Chula Vista	rat	0.2427	track & field	0.6734	0.3894	0.2748	Technology and Information Management	1095 m^3	0.7557	0.6867	badminton	980
+3	468 N	0.2758	Bakersfield	chicken	n/a	motor sports	0.0531	0.1124	0.3177	Human Computer Interaction	84 m^3	0.165	0.136	baseball	886
+5	457 N	0.2325	Riverside	hamster	0.3561	soccer	0.2104	0.0278	0.9601	Electrical Engineering	n/a	0.4279	0.0131	track & field	673
+5	430 N	0.2914	Riverside	hamster	0.4556	soccer	0.1459	-0.0542	0.8298	Games and Playable Media	290 m^3	0.53	-0.1068	track & field	655
+0	707 N	0.3657	San Bernardino	ferret	0.6244	basketball	0.2135	0.8605	0.0871	Computer Science	954 m^3	0.7937	0.8813	boxing	184
+4	718 N	0.7029	Anaheim	bird	0.1127	baseball	0.5156	0.6279	0.62	Computer Game Design	341 m^3	0.4856	1.0076	boxing, volleyball	110
+5	299 N	0.3512	Riverside	Hamster	0.2761	SOCCER	0.1701	-0.0037	0.9765	Games and Playable Media	386 m^3	0.3805	-0.0497	running	600
+2	875 N	0.8611	Chula Vista	rat	0.2605	track & field	0.697	0.3301	0.314	Electrical Engineering	991 m^3	0.5769	0.6756	football	802
+0	730 N	0.5084	Irvine	ferret	0.5625	basketball	0.2177	0.9686	0.0608	Computer Science	744 m^3	0.8593	0.7959	golf	78
+6	-47 N	0.0884	Moreno Valley	guinea pig	0.627	volleyball	0.4051	0.8415	0.9628	Bioengineering	-48 m^3	0.2803	0.461	tennis	769
+3	527 N	0.2326	Stockton	chicken	1.0152	motor sports	0.0576	0.1246	0.2246	Human Computer Interaction	-148 m^3	0.0322	0.1306	ice hockey	787
+1	344 N	0.6094	Los Angeles	cat	0.7151	tennis	0.6235	0.6877	0.7844	Applied Mathematics	897 m^3	0.9506	0.8325	running	283
+6	21 N	0.1208	Moreno Valley	guinea pig	0.8469	running	0.3663	0.8867	0.955	Computational Media	150 m^3	0.3321	0.6092	tennis	792
+1	331 N	0.685	Los Angeles	cat	0.5004	tennis	0.7916	0.5429	0.5653	Human Computer Interaction	977 m^3	0.7848	0.8081	running	427
+6	75 N	-0.0078	Moreno Valley	guinea pig	0.5888	running	0.2466	0.9771	0.9595	Computational Media	17 m^3	0.2669	0.3969	tennis	919
+6	54 N	0.0716	Moreno Valley	dog	0.6212	running	0.3784	1.1298	0.8195	Computational Media	213 m^3	0.2286	0.4105	tennis	725
+8	NULL	0.7817	Oakland	reptile	0.695	badminton	0.9055	0.5515	0.3107	Natural Language Processing	673 m^3	0.4861	0.3125	ice hockey	623
+0	584 N	0.4767	Fresno	ferret	0.2974	football	0.3158	0.9401	0.0399	Computer Science	886 m^3	0.8966	0.8316	basketball	344
+7	934 N	0.1772	San Francisco	bird	0.4781	track & field	0.9151	0.2815	0.3805	Bioinformatics	674 m^3	0.0486	0.3459	soccer	334
+4	853 N	0.8129	Anaheim	rabbit	0.2065	baseball	0.4246	0.6863	0.6069	Computer Game Design	7 m^3	0.6619	1.0035	baseball	54
+7	1093 N	0.3015	Fresno	Pig	0.4178	golf	0.8935	0.3482	0.4937	Bioinformatics	649 m^3	-0.0503	0.063	soccer	254
+6	-58 N	0.1112	Moreno Valley	dog	0.6094	volleyball	0.3193	0.9054	0.9347	Bioengineering	63 m^3	0.4311	0.6347	tennis	793
+4	735 N	0.728	Anaheim	rabbit	0.0036	baseball	0.3346	0.7577	0.5215	Computer Game Design	118 m^3	0.4937	1.0027	motor sports	189
+3	422 N	0.2213	Bakersfield	chicken	0.9977	motor sports	0.0847	0.0835	0.253	Human Computer Interaction	-22 m^3	N/A	0.1026	baseball	823
+4	733 N	0.7491	Anaheim	rabbit	0.0559	track & field	0.6061	0.828	0.546	Computer Game Design	215 m^3	0.6368	0.7967	volleyball, motor sports	12
+1	118 N	0.6469	Los Angeles	cat	0.6579	tennis	0.8397	0.604	0.7589	APPLIED MATHEMATICS	956 m^3	0.8181	0.7423	golf	403
+2	1005 N	0.9214	San Jose	rat	0.0027	track & field	0.6434	0.3081	0.2989	APPLIED MATHEMATICS	949 m^3	0.7238	0.5841	badminton	992
+7	953 N	0.3341	Long Beach	bird	0.4195	golf	1.0082	0.208	0.481	Bioinformatics	352 m^3	0.1103	0.205	soccer	143
+5	N/A	0.3609	Santa Ana	hamster	0.4922	soccer	0.1137	0.0236	0.9522	Robotics Engineering	400 m^3	0.5013	0.19	track & field	565
+8	171 N	0.6423	Sacramento	reptile	0.4411	baseball	0.7963	0.5192	0.4483	Natural Language Processing	425 m^3	0.4869	0.37	ice hockey	424
+8	203 N	0.7893	Fremont	fish	0.5818	football	0.9509	0.4343	0.5018	Computer Engineering	644 m^3	0.5958	0.2687	ice hockey	N/A
+2	831 N	0.8841	Los Angeles	rat	0.2095	track & field	0.4935	0.372	0.2727	Statistics	1254 m^3	0.6553	0.4737	football	1023
+5	399 N	0.4487	Riverside	NULL	0.5076	soccer	0.2255	-0.0242	0.7019	Electrical Engineering	197 m^3	0.356	0.2732	track & field	649
+1	198 N	0.6444	Los Angeles	cat	0.7945	tennis	0.7401	0.6665	0.6142	Applied Mathematics	663 m^3	0.9231	0.741	golf	209
+1	256 N	0.7576	Los Angeles	ferret	0.823	tennis	0.792	0.5236	0.7614	Applied Mathematics	691 m^3	0.836	0.8647	golf	481
+4	542 N	0.4592	Anaheim	hamster	0.1946	soccer	0.5549	0.5661	0.6261	Computer Game Design	41 m^3	0.5593	1.1147	MOTOR SPORTS, VOLLEYBALL	119
+4	775 N	0.7028	Anaheim	rabbit	0.0096	baseball	0.5737	0.7565	0.5702	Computer Game Design	None	0.4943	1.0933	motor sports	204
+3	287 N	0.0831	Stockton	chicken	1.0186	track & field	0.0778	0.0085	0.1275	Human Computer Interaction	-3 m^3	0.1213	0.3484	baseball	911
+3	265 N	0.1072	Stockton	chicken	0.8608	motor sports	0.0158	0.0346	0.2124	Human Computer Interaction	-112 m^3	0.1073	0.2056	baseball	878
+0	577 N	0.4874	San Bernardino	ferret	0.5416	badminton	0.1077	0.858	0.1456	Computer Science	855 m^3	1.0072	0.6859	basketball	250
+8	78 N	0.7844	Modesto	reptile	0.7136	soccer	0.9286	0.3926	0.4505	Natural Language Processing	596 m^3	0.5101	0.3798	ice hockey	322
+4	747 N	0.7122	Santa Clarita	rabbit	-0.0681	baseball	0.4617	0.6547	0.5656	Computer Game Design	493 m^3	0.52	?	volleyball	88
+0	709 N	0.4901	San Bernardino	hamster	n/a	basketball	0.403	0.8556	0.0107	Computer Science	679 m^3	1.0185	0.68	basketball	279
+8	230 N	0.706	Fremont	ferret	0.7528	badminton	0.9737	0.5338	0.5174	Data Science	621 m^3	0.6721	0.3416	ice hockey	621
+5	182 N	0.3817	Riverside	hamster	0.3344	ice hockey	0.231	0.0614	0.7927	Electrical Engineering	80 m^3	0.4127	0.1012	track & field	891
+8	190 N	0.7093	Los Angeles	fish	0.588	badminton	0.8647	0.5831	0.2657	Data Science	428 m^3	0.599	0.48	ice hockey	512
+2	796 N	1.1277	Chula Vista	rat	0.2187	track & field	0.5574	0.3416	0.2308	Statistics	1081 m^3	0.8709	0.547	badminton	1057
+0	601 N	0.4913	San Bernardino	ferret	0.3869	basketball	0.2503	0.9521	0.0155	Computer Science	760 m^3	0.8827	0.8123	baseball	288
+4	720 N	0.8383	Santa Clarita	rabbit	0.0082	baseball	0.4221	0.7692	0.6094	Computer Game Design	249 m^3	0.5203	1.0379	motor sports	128
+7	1060 N	0.261	Long Beach	bird	0.4539	golf	0.8992	0.1251	0.4647	Bioinformatics	538 m^3	0.1719	0.226	track & field	348
+1	356 N	0.5785	Los Angeles	cat	0.8091	tennis	0.7145	0.6276	0.618	Applied Mathematics	943 m^3	0.8734	0.9185	golf	272
+5	436 N	0.4167	Santa Ana	rabbit	0.307	soccer	-0.0309	-0.0333	0.8906	Games and Playable Media	158 m^3	0.3458	-0.0055	track & field	567
+8	105 N	0.8408	Sacramento	guinea pig	0.5284	football	0.8255	0.3092	0.3305	Bioinformatics	642 m^3	0.6644	0.3403	ice hockey	416
+1	218 N	0.6997	Los Angeles	cat	0.7917	tennis	0.8282	0.6942	0.6707	Applied Mathematics	897 m^3	0.9395	0.8648	boxing	265
+0	717 N	0.5242	Irvine	ferret	0.4496	basketball	0.3435	0.9359	0.1607	Computer Science	932 m^3	0.7436	0.7169	basketball	353
+8	57 N	0.7671	Modesto	hamster	0.7304	motor sports	0.8225	0.3983	0.4392	Natural Language Processing	436 m^3	0.5301	0.6068	ice hockey	472
+7	930 N	0.2882	Moreno Valley	PIG	0.4182	golf	0.913	0.2449	0.4247	Computer Engineering	762 m^3	0.0225	0.282	basketball	181
+2	948 N	0.9168	Chula Vista	rat	0.0005	track & field	0.543	0.3667	0.3726	Technology and Information Management	1026 m^3	0.6849	0.5758	football	1128
+5	561 N	0.3822	Riverside	hamster	0.3179	soccer	0.1901	-0.0217	0.8728	Games and Playable Media	159 m^3	0.4088	-0.1663	track & field	668
+5	278 N	0.3601	Riverside	hamster	0.265	soccer	0.1484	0.0287	0.8791	Electrical Engineering	556 m^3	0.393	0.0891	TRACK & FIELD	695
+6	36 N	0.0637	Moreno Valley	dog	0.477	volleyball	0.2349	0.9256	0.9021	Bioengineering	203 m^3	0.2451	0.4645	tennis	763
+4	853 N	0.7252	Anaheim	rabbit	0.0516	baseball	0.4821	0.6994	0.4013	Computer Game Design	427 m^3	0.6431	0.9742	boxing	-88
+8	152 N	0.8424	Sacramento	rabbit	1.0217	badminton	0.9179	0.5313	0.3448	Data Science	649 m^3	0.4989	0.382	ice hockey	433
+6	174 N	-0.0064	Moreno Valley	GUINEA PIG	0.5377	running	0.5763	0.865	0.9618	Bioengineering	66 m^3	0.3292	0.4075	None	899
+8	138 N	0.8193	Fremont	REPTILE	0.8351	badminton	1.1085	0.4103	0.4914	Bioengineering	472 m^3	0.4684	0.3113	ice hockey	615
+7	902 N	0.3309	San Diego	pig	0.3898	golf	1.1613	0.3007	0.4197	bioinformatics	584 m^3	-0.0454	0.3496	baseball	112
+7	960 N	0.2545	Long Beach	pig	0.46	boxing	0.9254	0.4046	0.4392	BIOINFORMATICS	654 m^3	0.1414	0.2026	soccer	223
+7	1018 N	0.2129	Riverside	bird	0.2704	golf	0.8724	0.2785	0.4929	Bioinformatics	727 m^3	0.1782	0.284	baseball	151
+7	1080 N	0.2002	San Francisco	bird	0.4254	golf	0.9648	0.2802	0.4668	Bioinformatics	445 m^3	0.1472	0.2863	soccer	-45
+2	853 N	0.9398	Anaheim	rat	0.0736	track & field	0.6502	0.4087	0.2538	Computer Game Design	983 m^3	0.7659	0.6674	football	1056
+7	939 N	0.2031	Long Beach	pig	0.4881	golf	0.9805	0.3019	0.4563	Bioinformatics	514 m^3	0.1526	0.2045	soccer	130
+8	39 N	0.7278	Oakland	fish	0.7163	football	0.8605	0.5205	0.3043	Data Science	532 m^3	0.5184	0.4933	ice hockey	386
+3	?	0.2203	Stockton	chicken	0.7433	track & field	-0.0178	0.0918	0.1654	Human Computer Interaction	166 m^3	0.1906	0.2503	baseball	886
+5	362 N	0.3211	Santa Ana	hamster	0.2968	soccer	0.1853	?	0.9376	Games and Playable Media	264 m^3	0.5001	-0.0579	track & field	772
+5	397 N	0.3476	Santa Ana	hamster	0.2614	soccer	0.0823	0.0219	0.7631	Robotics Engineering	229 m^3	0.4898	0.0737	track & field	685
+8	182 N	0.8124	Oakland	reptile	0.8586	badminton	0.8993	0.4933	0.3455	Data Science	517 m^3	0.5013	0.333	ice hockey	546
+2	685 N	0.8261	Riverside	rat	0.1741	track & field	0.6442	0.37	0.2494	Technology and Information Management	1080 m^3	0.7146	0.6691	football	1196
+1	334 N	0.6002	Los Angeles	cat	0.7839	tennis	0.7495	0.7127	0.5212	aPPLIED mATHEMATICS	906 m^3	0.9075	0.7828	golf	174
+3	507 N	0.2661	Bakersfield	chicken	0.8515	ice hockey	0.04	0.1718	0.1402	human computer interaction	-3 m^3	0.1448	0.1731	baseball	803
+1	342 N	0.7071	Bakersfield	cat	0.8903	tennis	0.761	0.7332	0.6006	Applied Mathematics	914 m^3	0.7405	0.8193	golf	393
+8	73 N	0.7161	Fremont	reptile	0.6835	football	0.7856	0.4682	0.4836	Natural Language Processing	312 m^3	0.6052	0.33	ice hockey	620
+6	56 N	-0.0378	Santa Clarita	guinea pig	0.6803	volleyball	0.5487	0.9149	0.9717	Computational Media	90 m^3	0.2467	0.4122	tennis	776
+7	1199 N	n/a	Moreno Valley	bird	0.4098	basketball	1.0113	0.2661	0.4933	Bioinformatics	459 m^3	-0.0306	0.0366	track & field	129
+0	783 N	0.4074	Irvine	ferret	0.5055	basketball	0.0623	0.8074	0.1089	Computer Science	707 m^3	0.9094	0.6364	basketball	426
+2	857 N	0.9842	Fremont	guinea pig	0.2087	track & field	0.6917	0.3449	0.4289	Statistics	1020 m^3	0.7743	0.7167	football	1081
+2	855 N	0.9563	Chula Vista	rat	0.1599	track & field	0.6088	0.5871	0.371	Computational Media	1012 m^3	0.7149	0.4791	track & field	1051
+4	814 N	0.7946	Anaheim	ferret	0.0887	baseball	0.4361	0.6804	0.4638	Computer Game Design	27 m^3	0.6107	1.016	track & field	268
+5	335 N	0.1872	Irvine	hamster	0.3625	running	0.1008	0.0831	0.8539	Electrical Engineering	425 m^3	0.5181	0.0093	track & field	683
+4	645 N	0.7542	Santa Clarita	rabbit	-0.0484	ice hockey	0.277	0.6276	0.6423	Computer Game Design	285 m^3	?	0.8934	boxing	113
+5	599 N	0.3281	Riverside	hamster	0.3612	soccer	0.2916	0.0246	0.8392	Robotics Engineering	281 m^3	0.5273	0.1943	track & field	717
+0	671 N	0.5306	Irvine	ferret	0.5033	basketball	0.2624	0.8951	0.1904	Computer Science	854 m^3	0.6924	0.7306	basketball	313
+7	1099 N	0.2604	Anaheim	pig	0.2962	golf	0.9495	0.3391	0.5931	Bioinformatics	464 m^3	0.0887	0.1272	golf	325
+2	1000 N	0.9312	Chula Vista	rat	0.1378	track & field	0.4615	0.3314	0.2478	Statistics	1133 m^3	0.7295	0.8179	badminton	983
+5	288 N	0.4099	Riverside	hamster	0.498	soccer	0.1908	0.0501	0.8596	Electrical Engineering	388 m^3	n/a	0.0944	track & field	574
+3	479 N	0.2381	Stockton	chicken	0.733	ice hockey	n/a	0.0614	0.2023	hUMAN cOMPUTER iNTERACTION	22 m^3	0.0645	0.2295	baseball	863
+5	345 N	0.4041	Los Angeles	hamster	0.2836	volleyball	0.2141	0.1775	0.8723	Robotics Engineering	525 m^3	0.5407	-0.0139	track & field	688
+1	370 N	0.6493	Los Angeles	cat	0.8556	running	0.7982	0.5197	0.678	Applied Mathematics	922 m^3	0.7013	0.7667	golf	359
+3	458 N	0.1481	Bakersfield	rat	0.8748	motor sports	0.0291	0.0697	0.2409	Biotechnology	130 m^3	0.1657	0.1737	baseball	953
+6	167 N	NULL	Moreno Valley	dog	0.6411	running	0.4013	0.9387	0.9355	Bioengineering	55 m^3	0.3328	0.3967	tennis	743
+4	622 N	0.8025	Anaheim	rabbit	-0.138	baseball	0.3493	0.591	0.5563	Computer Game Design	99 m^3	0.5264	0.9181	motor sports	182
+6	94 N	0.0144	Moreno Valley	dog	0.4681	running	0.525	0.8635	0.9399	Bioengineering	-42 m^3	0.2647	0.4659	tennis	691
+1	169 N	0.5625	Los Angeles	cat	N/A	badminton	0.8004	0.6405	0.7119	Applied Mathematics	668 m^3	0.8402	0.7873	running	310
+7	983 N	0.2502	San Bernardino	pig	0.4209	golf	0.8474	0.2942	0.6025	Bioengineering	447 m^3	0.1305	0.1556	soccer	175
+3	387 N	0.2045	Stockton	chicken	0.8576	motor sports	0.0844	0.0663	0.1335	Biotechnology	82 m^3	0.1331	0.175	baseball	688
+6	103 N	0.0057	Moreno Valley	dog	0.5956	NULL	0.5098	0.8241	0.9024	Computational Media	294 m^3	0.2671	0.5054	Tennis	793
+5	381 N	0.335	Santa Ana	hamster	0.2437	soccer	0.1336	0.1109	0.8252	Robotics Engineering	343 m^3	0.3938	0.0572	track & field	532
+3	617 N	0.2866	Stockton	chicken	0.7891	motor sports	-0.0275	0.2012	0.1383	Human Computer Interaction	168 m^3	0.2359	0.3813	baseball	718
+7	938 N	0.194	San Diego	pig	0.5184	golf	None	0.3746	0.4532	Bioinformatics	457 m^3	0.0512	0.1987	soccer	238
+6	95 N	-0.019	Moreno Valley	dog	0.6245	baseball	0.5281	0.8906	0.9463	Computational Media	155 m^3	0.2115	0.4175	tennis	682
+1	304 N	0.6459	Irvine	CAT	0.7627	tennis	0.7167	0.5678	0.7589	Electrical Engineering	1068 m^3	0.7997	0.7681	running	161
+5	327 N	0.5312	Santa Ana	hamster	0.4545	soccer	0.1933	0.1299	0.895	Bioengineering	645 m^3	0.4024	-0.0474	track & field	728
+3	382 N	0.1042	Bakersfield	chicken	0.7799	ice hockey	0.1662	0.0907	0.0891	Biotechnology	247 m^3	0.0075	0.1071	baseball	901
+7	1078 N	0.1968	Fresno	pig	0.5734	golf	0.8966	0.3572	0.4367	Bioinformatics	582 m^3	-0.0041	0.1821	soccer	292
+7	1085 N	0.2116	Long Beach	hamster	0.4409	golf	1.1666	0.2528	0.5025	Technology and Information Management	446 m^3	-0.0043	0.278	tennis	338
+7	1312 N	0.1468	lONG bEACH	pig	0.4982	GOLF	0.9532	0.3273	0.518	Bioinformatics	502 m^3	0.2552	0.3048	soccer	224
+8	292 N	0.7307	San Jose	ferret	0.8925	badminton	0.8047	0.5084	0.3583	Data Science	306 m^3	0.6048	0.4939	ice hockey	527
+8	47 N	0.709	Fremont	fish	0.6605	tennis	0.8911	0.5498	0.5323	Natural Language Processing	348 m^3	0.514	0.3936	ice hockey	548
+6	204 N	0.1116	Moreno Valley	dog	0.5685	running	0.3788	0.8163	0.9942	Bioengineering	-14 m^3	0.2701	0.5987	football	695
+4	677 N	0.7392	santa clarita	rabbit	0.1371	baseball	0.4582	0.8037	0.6008	Computer Game Design	N/A	0.5412	0.981	ice hockey	27
+8	139 N	0.783	Oakland	reptile	0.7823	football	0.9123	0.5087	0.3841	Natural Language Processing	513 m^3	0.5887	0.3055	ice hockey	451
+5	517 N	0.3181	Santa Ana	dog	0.2961	soccer	0.1296	-0.0708	0.8735	Robotics Engineering	352 m^3	0.5806	-0.0253	track & field	819
+7	860 N	0.2223	San Diego	pig	0.3155	golf	0.9038	0.1206	0.4954	Bioinformatics	697 m^3	0.0942	0.3513	soccer	345
+1	42 N	0.6963	Los Angeles	rabbit	0.5953	tennis	0.6702	0.5739	0.8	Applied Mathematics	764 m^3	NULL	0.6775	running	292
+8	471 N	0.8602	Fresno	fish	0.9023	boxing	0.9188	0.402	0.3589	Natural Language Processing	353 m^3	0.569	0.1976	ice hockey	545
+5	278 N	0.3549	Riverside	hamster	0.1249	?	0.1887	0.0036	0.8547	Robotics Engineering	183 m^3	0.3381	0.1812	track & field	509
+7	N/A	0.2428	Moreno Valley	bird	0.3562	GOLF	1.0829	0.3143	0.4121	Bioinformatics	644 m^3	0.013	0.3017	soccer	71
+3	551 N	0.1379	Bakersfield	chicken	0.8836	ice hockey	0.1326	0.0624	0.1685	Biotechnology	141 m^3	0.1187	0.354	baseball	727
+0	648 N	0.6286	Sacramento	ferret	0.5962	boxing	0.3829	0.9585	0.1523	Computer Science	792 m^3	0.9389	0.6918	basketball	414
+6	10 N	0.0533	Moreno Valley	dog	0.5694	running	0.3602	0.8822	0.8129	Bioengineering	79 m^3	0.2844	0.5569	tennis	719
+1	466 N	0.5771	Los Angeles	cat	0.8542	basketball	0.8312	0.6251	0.7352	Applied Mathematics	793 m^3	0.8396	0.9016	golf	369
+3	363 N	0.0975	Long Beach	chicken	1.0322	motor sports	0.0079	0.0559	0.2183	Human Computer Interaction	-45 m^3	0.1966	0.1635	baseball	783
+3	489 N	0.1059	Stockton	chicken	0.8977	ice hockey	0.2254	0.1475	0.2189	Human Computer Interaction	32 m^3	0.1296	0.2302	basketball	776
+8	222 N	0.7052	Modesto	guinea pig	0.6	badminton	0.9987	0.4938	0.2538	Data Science	531 m^3	0.5802	0.472	ice hockey	466
+2	994 N	0.8496	Riverside	rat	0.2578	running	0.5713	0.5094	0.266	Statistics	850 m^3	0.8111	0.4667	football	1051
+4	699 N	0.6386	Santa Clarita	rabbit	0.1874	baseball	0.5063	0.6852	0.612	Computer Game Design	383 m^3	0.6741	0.9931	volleyball	71
+6	69 N	0.1246	Moreno Valley	dog	0.5444	running	0.3823	0.8977	0.8588	Bioengineering	-14 m^3	0.1804	0.5446	tennis	574
+4	547 N	0.7962	santa clarita	rabbit	0.1894	golf	0.3458	0.671	0.5288	Computer Game Design	56 m^3	0.5881	0.9675	boxing	188
+1	396 N	0.713	Los Angeles	cat	0.805	tennis	0.8629	0.6826	0.7002	Applied Mathematics	931 m^3	0.7496	0.7234	golf	368
+3	657 N	0.2751	Bakersfield	rat	0.8714	motor sports	0.0916	0.0655	0.1726	Biotechnology	245 m^3	0.0887	0.2399	football	969
+1	205 N	0.6919	Los Angeles	cat	0.9169	basketball	0.8422	0.5897	0.7292	Applied Mathematics	947 m^3	0.9396	0.7242	running	308
+8	129 N	0.8694	Modesto	reptile	0.612	badminton	0.8355	0.4659	0.5221	Computer Engineering	225 m^3	0.3722	0.403	ice hockey	572
+1	322 N	0.5987	Los Angeles	cat	0.7151	soccer	0.7416	0.5087	0.6316	Applied Mathematics	963 m^3	0.8456	0.7559	running	248
+8	301 N	0.8353	Oakland	reptile	0.5612	badminton	0.8819	0.3044	0.3643	Natural Language Processing	654 m^3	0.416	0.4169	ice hockey	451
+4	721 N	0.7235	Santa Clarita	rabbit	0.3915	baseball	0.5685	0.682	0.5559	Computer Game Design	287 m^3	0.5896	1.018	volleyball, motor sports	37
+4	577 N	0.9055	Anaheim	rabbit	0.1046	baseball	0.4228	0.7467	0.6046	Computer Game Design	191 m^3	0.494	1.0201	boxing	-70
+3	623 N	0.045	Stockton	chicken	0.781	Ice Hockey	-0.0055	0.0727	0.1882	hUMAN cOMPUTER iNTERACTION	92 m^3	0.0579	0.1891	baseball	1005
+4	656 N	0.7398	Anaheim	rabbit	0.0128	baseball	0.4762	0.6869	0.5718	Computer Game Design	352 m^3	0.5281	1.0063	volleyball	25
+3	387 N	0.1552	Stockton	chicken	1.0672	ice hockey	0.0267	0.0617	0.0856	Biotechnology	64 m^3	0.0149	0.1896	baseball	710
+0	829 N	0.5429	San Bernardino	ferret	0.516	basketball	0.4304	0.9941	0.1591	Computer Science	733 m^3	0.8391	0.6638	basketball	470
+4	985 N	0.6764	Anaheim	rabbit	n/a	baseball	0.6117	0.676	0.5644	Computer Game Design	151 m^3	0.5762	0.943	motor sports	183
+1	249 N	0.6449	Los Angeles	cat	0.8531	tennis	0.8149	NULL	0.5586	Applied Mathematics	863 m^3	0.8903	0.7786	running	399
+7	997 N	0.1928	Long Beach	bird	0.3662	tennis	0.7986	0.2521	0.544	Bioinformatics	455 m^3	0.026	0.1987	soccer	282
+6	n/a	0.1381	Moreno Valley	guinea pig	0.6115	running	0.4256	0.7265	0.9062	Bioengineering	-164 m^3	0.2117	0.4176	tennis	841
+0	711 N	0.3599	Irvine	ferret	0.473	boxing	0.2187	0.9515	0.0905	Computer Science	843 m^3	0.8782	0.6604	motor sports, volleyball	219
+7	1062 N	0.3933	lONG bEACH	pig	0.3352	golf	1.0241	0.2347	0.5728	Bioinformatics	598 m^3	0.06	0.3373	soccer	316
+8	377 N	0.8498	None	fish	0.7147	golf	0.9269	0.4788	0.3224	Computer Engineering	204 m^3	0.5092	0.5068	ice hockey	387
+5	497 N	0.2581	Riverside	hamster	0.197	soccer	0.1435	-0.0271	0.7364	Games and Playable Media	67 m^3	0.4849	-0.0185	track & field	672
+3	539 N	0.2039	Bakersfield	chicken	0.9418	baseball	0.0348	-0.0044	0.1072	Human Computer Interaction	-200 m^3	0.0517	0.305	baseball	817
+1	196 N	0.4732	Los Angeles	cat	0.751	tennis	0.6767	0.5904	0.7454	Applied Mathematics	993 m^3	0.7805	0.9556	running	454
+7	1185 N	0.222	Anaheim	pig	0.4107	motor sports	0.8657	0.3507	0.4878	Computer Engineering	581 m^3	0.0893	0.2693	basketball	296
+7	1151 N	0.2459	San Francisco	pig	0.3265	basketball	0.9773	0.2625	0.3484	Biotechnology	578 m^3	0.1908	0.1244	soccer	380
+3	589 N	0.1774	Stockton	chicken	0.9078	motor sports	0.0689	0.2462	0.2832	Human Computer Interaction	99 m^3	0.2141	0.195	baseball	804
+2	935 N	0.788	San Jose	rat	0.2187	track & field	0.4707	0.3769	0.3212	Technology and Information Management	934 m^3	0.7218	0.4842	badminton	963
+1	98 N	0.7591	Los Angeles	cat	0.7868	badminton	0.76	0.648	0.6664	Applied Mathematics	759 m^3	0.787	0.8338	running	534
+2	1045 N	1.046	San Jose	Rat	0.0215	track & field	0.6434	0.3682	0.4297	Technology and Information Management	1234 m^3	0.8484	0.604	football	941
+4	761 N	0.866	Santa Clarita	rabbit	0.1149	baseball	0.4563	0.8562	0.6249	Computer Game Design	80 m^3	0.5823	1.0194	motor sports	82
+5	408 N	0.2923	Riverside	hamster	0.2475	soccer	0.1929	-0.0146	0.865	Robotics Engineering	265 m^3	0.2993	0.048	track & field	822
+5	523 N	0.3179	Santa Ana	hamster	0.4418	soccer	0.0365	-0.0569	0.929	Robotics Engineering	457 m^3	0.4942	0.0628	track & field	702
+0	662 N	0.5789	Irvine	ferret	0.536	basketball	0.2805	0.8827	0.1115	Computer Science	689 m^3	0.9389	0.5898	basketball	NULL
+0	639 N	0.4318	Irvine	ferret	0.5638	basketball	0.3195	0.9389	0.1022	computer science	n/a	0.9387	0.6187	basketball	251
+6	55 N	0.0901	Moreno Valley	guinea pig	0.6119	running	0.348	0.9036	0.8299	Bioinformatics	-168 m^3	0.2406	0.4161	tennis	792
+0	611 N	0.4112	Riverside	ferret	0.4756	motor sports	0.3257	1.0079	0.1719	Computer Science	790 m^3	0.9745	0.6433	tennis	391
+3	517 N	0.2923	Stockton	chicken	1.033	motor sports	-0.0814	0.0876	0.1202	Biotechnology	207 m^3	0.2617	0.205	baseball	853
+0	752 N	0.4571	Irvine	ferret	0.4975	track & field	0.3433	0.8938	0.097	Computer Science	773 m^3	0.901	0.5442	basketball	259
+6	2 N	0.0521	Moreno Valley	ferret	0.5985	Volleyball	0.3362	0.835	0.8946	Bioengineering	211 m^3	0.2712	0.502	tennis	864
+2	969 N	0.9222	Chula Vista	rat	0.2372	track & field	0.645	0.4657	0.2096	Technology and Information Management	1114 m^3	0.7879	0.6408	football	1088
+2	803 N	0.8885	SAN JOSE	rat	N/A	tennis	0.5902	0.4192	0.3595	Technology and Information Management	1079 m^3	0.7828	0.704	badminton	1073
+2	954 N	0.9989	San Jose	rat	0.1103	track & field	0.7264	0.3291	0.1879	Statistics	1010 m^3	0.7016	0.8207	basketball	1109
+4	715 N	0.7833	Anaheim	bird	0.2121	baseball	0.3193	0.6534	0.5696	Computer Game Design	?	0.5794	0.9126	motor sports	229
+4	682 N	0.71	Santa Clarita	RABBIT	0.1708	baseball	0.4389	0.596	0.6725	Computer Game Design	201 m^3	0.5686	1.0024	motor sports	8
+0	575 N	0.4336	San Bernardino	ferret	0.3871	boxing	0.2886	0.8135	0.0777	Computer Science	753 m^3	0.9726	0.5706	basketball	358
+2	819 N	0.874	Los Angeles	rat	0.2539	track & field	0.7476	0.4825	0.3706	Statistics	1049 m^3	0.6757	0.5431	badminton	956
+2	946 N	0.9431	San Jose	rat	0.0976	track & field	0.6708	0.404	0.2826	Technology and Information Management	991 m^3	0.8281	0.7173	football	994
+4	960 N	0.7524	Anaheim	rabbit	0.1349	baseball	0.3974	0.7744	0.6213	Computer Game Design	296 m^3		0.8956	motor sports, boxing	48
+5	466 N	0.3058	Santa Ana	rat	0.3056	golf	0.3043	-0.0469	0.8704	Robotics Engineering	279 m^3	0.4247	0.0999	BASEBALL	764
+1	286 N	0.7283	Los Angeles	cat	0.7221	tennis	0.8421	0.5599	0.7149	Applied Mathematics	842 m^3	0.7682	0.9393	golf	445
+2	943 N	0.8243	Stockton	rat	0.3176	track & field	0.5528	n/a	0.3321	Statistics	1145 m^3	0.5596	0.5598	badminton	960
+3	318 N	0.1179	Stockton	chicken	0.8287	motor sports	0.1013	-0.0378	0.1955	Human Computer Interaction	229 m^3	-0.0018	0.1459	baseball	1003
+7	855 N	0.2846	Long Beach	bird	0.3555	golf	0.9282	0.4295	0.4599	Bioinformatics	631 m^3	0.123	0.2803	soccer	400
+5	340 N	0.4405	BAKERSFIELD	hamster	0.387	ice hockey	0.1165	-0.0015	0.9408	Robotics Engineering	440 m^3	0.4619	0.1214	track & field	693
+3	411 N	0.1789	Bakersfield	chicken	1.0264	ice hockey	0.0333	0.1324	0.1539	Biotechnology	33 m^3	0.121	0.2733	baseball	929
+5	555 N	0.4589	Santa Ana	hamster	0.1113	soccer	0.1872	-0.0611	0.8439	Games and Playable Media	270 m^3	0.2886	-0.073	soccer	694
+4	624 N	0.712	Anaheim	rabbit	0.0574	baseball	0.3211	0.7275	0.5356	Computer Game Design	288 m^3	0.5644	0.9555	volleyball	201
+0	572 N	0.5292	Riverside	FERRET	0.5899	boxing	0.2418	0.8952	0.0656	Computer Science	650 m^3	0.7864	0.734	basketball	198
+2	892 N	0.9241	Chula Vista	rat	0.0737	soccer	0.6572	0.3607	0.326	Technology and Information Management	1043 m^3	0.8323	0.5594	football	1067
+7	952 N	0.1948	San Francisco	hamster	0.3842	baseball	0.9871	0.1969	0.3564	Bioinformatics	569 m^3	0.1531	0.2284	soccer	113
+2	700 N	0.8451	San Jose	rat	0.2436	tennis	0.686	0.3903	0.3647	Statistics	1030 m^3	0.865	0.6726	football	1053
+0	806 N	0.5866	San Bernardino	ferret	0.5588	basketball	0.1904	1.0214	0.1025	Computer Science	843 m^3	0.877	0.7063	basketball	489
+5	365 N	0.298	Santa Ana	hamster	0.286	volleyball	0.0986	0.1174	0.8698	robotics engineering	301 m^3	0.4261	0.2606	basketball	N/A
+8	226 N	0.8996	N/A	fish	0.5763	baseball	0.9628	0.4612	0.5013	Data Science	494 m^3	0.5297	0.3757	ice hockey	448
+1	346 N	0.712	Los Angeles	pig	0.7156	tennis	0.7336	0.628	0.7788	Applied Mathematics	916 m^3	0.8629	0.9833	golf	290
+2	754 N	0.8014	San Jose	rat	-0.0132	track & field		0.3017	0.2341	Statistics	1001 m^3	0.7877	0.4998	badminton	933
+1	-27 N	0.5816	Los Angeles	cat	0.6995	running	0.7474	0.4098	0.6793	Applied Mathematics	990 m^3	0.8872	0.9864	golf	311
+5	354 N	0.349	Santa Ana	hamster	0.261	soccer	0.0732	0.1094	0.8377	Computer Game Design	474 m^3	0.4939	-0.0679	track & field	817
+0	510 N	0.4533	Irvine	ferret	0.658	golf	0.3443	n/a	0.0782	Computer Science	755 m^3	0.8111	0.7892	basketball	217
+2	934 N	0.8957	San Jose	rat	0.2721	golf	0.6301	0.2361	0.1657	Technology and Information Management	884 m^3	0.6077	0.6217	football	1007
+0	739 N	0.5883	Anaheim	ferret	0.6144	basketball	0.1435	0.986	0.0465	Computer Science	877 m^3	0.9927	0.6748	tennis	333
+6	84 N	0.0538	Moreno Valley	guinea pig	0.5602	volleyball	0.4631	0.9272	0.7901	Computational Media	-43 m^3	0.1911	0.4696	tennis	808
+0	535 N	0.5077	San Bernardino	ferret	0.3751	baseball	0.2245	0.8676	0.1377	Computer Science	644 m^3	0.8041	0.6849	golf	251
+3	575 N	0.2691	Bakersfield	guinea pig	0.9712	motor sports	0.1312	0.139	0.1542	Biotechnology	115 m^3	0.2212	0.1383	baseball	826
+6	177 N	0.0853	Moreno Valley	chicken	0.7027	volleyball	0.3567	0.9233	0.9187	Bioengineering	0 m^3	0.298	0.3656	tennis	824
+1	358 N	0.6787	Los Angeles	cat	0.8045	tennis	0.7068	0.6846	0.7772	Applied Mathematics	868 m^3	0.6433	0.7721	Running	279
+0	566 N	0.4966	Anaheim	ferret	0.5522	boxing	0.3724	0.9669	0.1302	Computer Science	873 m^3	0.9771	0.6802	basketball	235
+5	303 N	0.2873	Santa Ana	rat	0.2536	soccer	0.2668	0.0944	0.8467	Electrical Engineering	573 m^3	0.4469	0.0105	track & field	498
+6	21 N	0.0208	Moreno Valley	dog	0.7582	tennis	0.4615	0.955	0.7482	Computational Media	92 m^3	0.2376	n/a	tennis	835
+1	247 N	0.6617	Riverside	CAT	0.6665	tennis	0.7316	0.5818	0.5877	APPLIED MATHEMATICS	869 m^3	0.7385	0.8083	golf	370
+2	880 N	0.8242	Chula Vista	rat	0.248	motor sports	0.4818	0.3383	0.4344	Statistics	1125 m^3	0.6334	0.5587	football	1014
+3	474 N	0.1354	Bakersfield	chicken	0.9281	ice hockey	0.0647	0.1497	0.2423	Biotechnology	-215 m^3	0.0996	0.2153	ice hockey	755
+7	1063 N	0.2903	San Francisco	pig	0.3445	golf	0.8608	0.2819	0.5085	Applied Mathematics	735 m^3	0.1131	0.2993	soccer	212
+7	968 N	0.2364	Fresno	pig	0.4821	track & field	0.9545	0.3448	0.4882	Bioinformatics	None	-0.0229	0.288	soccer	189
+8	505 N	0.6067	Oakland	fish	0.6752	badminton	0.8362	0.4203	0.5184	Natural Language Processing	224 m^3	0.4943	0.3441	ice hockey	494
+1	209 N	0.7071	Los Angeles	cat	0.5665	tennis	0.8458	0.6742	0.776	Applied Mathematics	864 m^3	0.8269	0.7982	golf	402
+1	378 N	0.6515	San Bernardino	rabbit	0.6654	tennis	0.667	0.7504	0.6511	Applied Mathematics	667 m^3	0.8233	0.6707	running	202
+8	71 N	0.8745	Sacramento	hamster	0.6847	badminton	0.879	0.3509	0.4561	Data Science	383 m^3	0.3468	0.4189	ice hockey	488
+7	915 N	0.1896	Long Beach	bird	0.498	golf	0.9472	0.2664	0.4907	Bioinformatics	633 m^3	0.0433	0.2734	soccer	175
+5	415 N	0.3608	Riverside	hamster	0.2409	soccer	0.2465	-0.0047	0.9096	Electrical Engineering	320 m^3	0.3814	0.0781	baseball	715
+4	599 N	n/a	Oakland	rabbit	0.2292	baseball	0.5192	0.7567	0.5456	Natural Language Processing	243 m^3	0.4642	0.9339	motor sports	-69
+1	245 N	0.7799	Los Angeles	N/A	0.7192	tennis	0.7695	0.653	0.6446	Computer Game Design	799 m^3	0.8802	0.8261	golf	344
+8	127 N	0.8091	San Bernardino	fish	0.7114	badminton	0.9535	0.408	0.4001	Data Science	232 m^3	0.4293	0.3818	volleyball, boxing	653
+5	344 N	0.4615	Riverside	hamster	0.2095	soccer	0.2939	-0.1109	0.9393	Electrical Engineering	296 m^3	0.475	-0.0242	track & field	630
+7	1086 N	0.1623	San Diego	bird	0.3316	golf	1.0434	0.35	0.5758	Bioinformatics	767 m^3	0.0614	0.3573	soccer	237
+5	404 N	0.315	Riverside	rat	0.3	track & field	-0.0889	-0.0302	0.6687	Human Computer Interaction	449 m^3	0.4542	0.0057	track & field	883
+0	489 N	0.6147	San Bernardino	ferret	0.6526	basketball	0.2646	0.9514	0.0946	Computer Science	772 m^3	0.8829	0.6238	volleyball, motor sports	317
+0	746 N	0.4536	San Bernardino	ferret	0.6483	volleyball	0.3157	n/a	0.2775	Computer Game Design	737 m^3	0.8959	0.6827	basketball	373
+8	83 N	0.7874	Sacramento	Fish	0.8556	motor sports	0.9054	0.5402	0.3692	Natural Language Processing	519 m^3	0.5235	0.2916	ice hockey	497
+6	188 N	0.1069	Moreno Valley	guinea pig	0.5792	track & field	0.362	0.8075	1.105	Computer Engineering	-48 m^3	0.2073	0.5568	soccer	748
+3	?	0.2623	Bakersfield	chicken	0.9553	motor sports	0.0837	0.0842	0.0736	Biotechnology	51 m^3	0.1685	0.1733	baseball	839
+0	601 N	0.55	San Bernardino	ferret	0.4659	basketball	0.2052	0.8768	-0.0339	Computer Science	850 m^3	0.8677	0.5438	baseball	185
+2	897 N	0.992	Chula Vista	rat	0.1892	track & field	0.6436	0.4293	0.2156	Statistics	959 m^3	0.6727	0.5684	Football	1024
+3	562 N	0.3288	Stockton	chicken	0.9724	ice hockey	0.0351	0.2159	0.2585	Biotechnology	72 m^3	0.0686	0.2397	baseball	845
+2	974 N	0.9713	Chula Vista	rat	0.2067	tennis	0.5548	0.3853	0.3817	Technology And Information Management	1057 m^3	0.8491	0.4772	football	950
+2	817 N	0.8654	Stockton	rat	0.1625	golf	0.6527	0.4988	0.4002	Statistics	915 m^3	0.7355	0.6605	football	1036
+6	182 N	0.0788	Moreno Valley	guinea pig	0.6298	volleyball	0.3901	0.8987	0.9132	Computer Science	150 m^3	0.1943	0.4793	track & field	671
+8	143 N	0.8671	Oakland	fish	0.7398	badminton	1.0503	0.4771	0.3032	Computer Engineering	466 m^3	0.4712	0.3615	ice hockey	432
+8	174 N	0.866	Oakland	fish	0.7364	football	0.8367	0.359	0.3868	Natural Language Processing	?	0.5741	0.3331	ice hockey	576
+5	366 N	0.3792	Santa Ana	HAMSTER	0.3903	ICE HOCKEY	0.155	0.0536	0.7843	Human Computer Interaction	332 m^3	0.47	-0.0417	basketball	781
+5	316 N	0.3231	Santa Ana	hamster	0.3416	soccer	0.1212	-0.0382	0.7491	Games and Playable Media	359 m^3	0.3672	0.0401	track & field	600
+1	474 N	0.6548	San Jose	cat	0.6626	tennis	0.72	0.578	0.8997	Applied Mathematics	856 m^3	0.9254	0.7585	running	397
+5	460 N	0.3092	Riverside	hamster	0.2665	tennis	0.1116	0.0373	0.8509	Electrical Engineering	527 m^3	0.4256	0.0882	track & field	767
+3	611 N	0.2327	Irvine	hamster	0.9894	basketball	-0.049	0.0392	0.1234	Biotechnology	46 m^3	0.0693	0.1058	baseball	859
+2	988 N	0.8109	San Jose	dog	0.1742	track & field	0.6569	0.414	0.3099	Technology and Information Management	1032 m^3	0.7378	0.7049	football	1039
+2	787 N	0.8609	Chula Vista	rat	0.2251	Track & Field	0.633	0.4395	0.4088	Biotechnology	1056 m^3	0.6613	0.639	badminton	1284
+8	151 N	0.893	Sacramento	fish	0.7509	badminton	0.9536	0.4501	0.4866	Data Science	471 m^3	0.5843	0.4567	Track & Field	606
+3	432 N	0.169	San Bernardino	chicken	0.8065	motor sports	0.1927	0.0361	0.1193	Bioinformatics	77 m^3	0.1257	0.0636	baseball	868
+1	176 N	0.6413	Los Angeles	cat	0.6722	tennis	0.6425	0.586	0.7409	Applied Mathematics	1005 m^3	0.9453	0.8108	running	317
+4	757 N	0.735	Santa Clarita	rabbit	0.1479	baseball	0.5115	0.7407	0.6357	Bioengineering	274 m^3	0.6018	1.0196	volleyball, motor sports	159
+6	116 N	0.0758	Moreno Valley	fish	0.6509	golf	0.2098	0.9408	0.9387	Bioengineering	73 m^3	0.3331	0.4579	tennis	720
+8	-84 N	0.7941	Sacramento	fish	0.6922	football	0.9288	0.5083	0.4039	Data Science	384 m^3	0.4523	0.3423	ice hockey	589
+4	856 N	0.7346	Los Angeles	rabbit	-0.0473	baseball	0.3707	0.5538	0.6816	Computer Game Design	488 m^3	0.5046	1.0202	boxing	260
+4	712 N	0.8038	Fresno	fish	0.3104	baseball	0.435	0.6647	0.5256	Computer Game Design	263 m^3	0.6135	0.8805	track & field	129
+7	1067 N	0.2368	San Francisco	pig	0.6287	golf	1.0706	0.4136	0.4729	Bioinformatics	488 m^3	-0.0353	0.1276	soccer	265
+6	9 N	0.0761	Moreno Valley	guinea pig	0.6087	running	0.4284	0.929	0.7817	Bioengineering	-41 m^3	0.2976	0.2935	tennis	785
+2	687 N	0.9311	San Jose	rat	0.2376	track & field	0.6209	0.3054	0.2633	Technology and Information Management	857 m^3	0.6049	0.5749	badminton	1023
+8	-55 N	0.7298	Fremont	fish	0.4905	football	0.9346	0.5747	0.4484	Natural Language Processing	640 m^3	0.5799	0.2397	ice hockey	568
+5	504 N	0.3074	Santa Ana	hamster	0.2879	soccer	0.0478	0.0336	0.8764	Games and Playable Media	408 m^3	0.41	0.0985	track & field	568
+6	148 N	0.0354	Moreno Valley	dog	0.7685	boxing	0.4306	0.9354	0.8661	Computational Media	161 m^3	0.3458	0.3629	tennis	804
+0	470 N	0.4782	Irvine	hamster	0.4097	TENNIS	0.274	0.9174	0.1001	Computer Science	990 m^3	0.8408	0.712	basketball	153
+3	656 N	0.2039	Stockton	chicken	1.0687	motor sports	0.1355	0.1458	-0.0282	Human Computer Interaction	234 m^3	0.0997	0.1317	baseball	1014
+3	467 N	0.4101	Bakersfield	chicken	0.9689	ice hockey	0.0124	0.0593	0.1212	Human Computer Interaction	113 m^3	0.144	0.3105	baseball	837
+8	3 N	0.9143	Oakland	reptile	0.7678	badminton	0.8753	0.4529	0.4486	Data Science	386 m^3	0.6156	0.3904	ice hockey	728
+0	844 N	0.5749	Santa Clarita	ferret	0.5644	track & field	0.3222	1.0407	0.1046	Computer Science	785 m^3	0.869	0.5797	basketball	392
+6	256 N	0.0179	Moreno Valley	dog	0.6767	volleyball	0.3657	0.933	0.7516	Bioengineering	-52 m^3	0.3864	0.3848	tennis	719
+5	None	0.3376	Santa Ana	hamster	0.2979	soccer	0.1641	-0.1062	0.8302	Games and Playable Media	271 m^3	0.3459	-0.1056	track & field	593
+6	251 N	0.1546	Moreno Valley	dog	0.8186	running	0.3173	0.8114	0.8665	Computer Game Design	68 m^3	0.2797	0.4941	tennis	609
+4	684 N	0.7717	Anaheim	rabbit	-0.0174	baseball	0.4825	0.6621	0.6007	Computer Game Design	257 m^3	0.7467	0.9313	volleyball, boxing	33
+3	425 N	0.1651	Stockton	chicken	0.9765	ICE HOCKEY	-0.0127	-0.0089	0.2227	Biotechnology	45 m^3	-0.0165	0.1839	baseball	694
+4	597 N	0.776	Anaheim	chicken	0.0436	baseball	0.4791	0.6228	0.6565	Computer Game Design	188 m^3	0.5532	1.1128	motor sports	105
+4	715 N	0.8481	Anaheim	rabbit	0.0516	motor sports	0.309	0.6307	0.57	Computer Game Design	204 m^3	0.6353	1.0427	golf	111
+6	10 N	-0.0403	Moreno Valley	dog	0.6235	NULL	0.3752	0.8796	0.7582	Computational Media	203 m^3	0.2783	0.4275	tennis	704
+3	350 N	0.1438	San Francisco	chicken	0.9925	motor sports	-0.0005	0.1335		Biotechnology	176 m^3	0.0638	0.2012		817
+5	346 N	0.3204	Riverside	hamster	0.1672	soccer	0.0709	0.0555	0.8988	Games and Playable Media	360 m^3	0.3059	0.2135	track & field	621
+8	48 N	0.6678	Sacramento	?		boxing	0.7132	0.4245	0.3288	cOMPUTER eNGINEERING	348 m^3	0.602	0.4302	ice hockey	289
+7	1138 N	0.2671	San Francisco	bird	0.258	golf	1.1261	0.4153	0.6054	Bioinformatics	586 m^3	0.1961	0.2484	soccer	352
+2	933 N	0.9636	Stockton	rat	0.1874	soccer	0.4717	0.4468	0.3061	Statistics	988 m^3	0.6595	0.4942	football	1086
+6	108 N	0.1503	Moreno Valley	guinea pig	0.578	volleyball	0.4661	0.8678	0.9448	Computational Media	-46 m^3	0.2394	0.3593	tennis	615
+2	642 N	0.954	San Jose	rat	0.1612	track & field	0.6411	0.3963	0.2559	Statistics	1147 m^3	0.6342	0.6438	badminton	939
+5	476 N	0.3505	Santa Ana	hamster	0.4922	soccer	0.1077	-0.0303	0.7569	?	46 m^3	0.3045	-0.0377	track & field	828
+6	-17 N	0.0864	Moreno Valley	guinea pig	0.6104	volleyball	0.4209	0.8888	0.8207	Computational Media	195 m^3	0.2759	0.5556	tennis	817
+3	454 N	0.1837	Bakersfield	chicken	0.8945	track & field	0.0727	0.0232	0.239	Human Computer Interaction	137 m^3	0.1425	0.1599	baseball	858
+4	905 N	0.8142	San Bernardino	rabbit	0.1796	baseball	0.4741	0.7178	0.4385	Computer Game Design	434 m^3	0.6151	0.9909	boxing, motor sports	50
+0	730 N	0.604	San Bernardino	hamster	0.3636	boxing	0.1844	0.9315	0.0479	Computer Science	893 m^3	0.8987	0.7883	track & field	222
+2	871 N	0.8872	San Jose	rat	0.1196	track & field	0.5854	0.3958	0.2317	Statistics	1030 m^3	0.7449	0.6008	badminton	976
+8	223 N	0.7987	Fremont	REPTILE	0.7303	football	0.803	0.5325	0.4519	bIOENGINEERING	494 m^3	0.3955	0.4144	Ice Hockey	471
+6	126 N	-0.0276	Moreno Valley	dog	0.705	running	0.5023	0.8719	0.8689	Bioengineering	122 m^3	0.1477	0.5175	tennis	684
+6	21 N	0.0379	Moreno Valley	guinea pig	0.5889	running	0.3731	0.9086	0.8697	Computational Media	-45 m^3	0.2224	0.5253	ice hockey	949
+6	258 N	0.0632	Moreno Valley	pig	0.6636	running	0.3918	0.9069	0.8516	Computational Media	56 m^3	0.0853	0.3978	tennis	722
+7	893 N	0.1433	Long Beach	pig	0.7062	golf	1.0226	0.2269	0.3627	Bioinformatics	503 m^3	0.1702	0.2597	soccer	185
+2	748 N	0.7883	Chula Vista	rat	0.2079	track & field	0.5779	0.3918	0.422	Technology and Information Management	981 m^3	0.7851	0.5892	football	1107
+2	787 N	0.9423	San Jose	ferret	0.2046	track & field	0.6312	0.4213	0.363	N/A	983 m^3	0.7315	0.4777	badminton	968
+0	687 N	0.4645	Irvine	ferret	0.6187	boxing	0.3058	0.8829	-0.052	Computer Science	649 m^3	0.9403	0.6895	basketball	224
+7	663 N	0.3308	San Diego	pig	0.4073	baseball	0.9443	0.3831	0.4392	Bioinformatics	764 m^3	0.1959	0.2022	soccer	385
+1	225 N	?	Los Angeles	cat	0.8516	tennis	0.7124	0.5408	0.5898	Applied Mathematics	1149 m^3	0.9002	0.7764	running	458
+7	1104 N	0.2186	Fresno	pig	0.4987	golf	0.911	0.2466	0.4673	Bioinformatics	593 m^3	0.1288	0.0799	soccer	64
+8	105 N	0.7337	Oakland	fish	0.7499	badminton	0.7968	0.4189	0.3533	Statistics	596 m^3	0.5954	0.4558	ice hockey	561
+0	672 N	0.6173	San Bernardino	ferret	0.6773	volleyball	0.1813	0.8904	-0.0005	Computer Science	660 m^3	0.9797	0.7742	basketball	308
+6	130 N	-0.0559	Moreno Valley	dog	0.5034	volleyball	0.484	0.8598	0.8926	Computational Media	148 m^3	0.2566	0.6048	ice hockey	802
+0	693 N	0.4867	Irvine	rabbit	0.644	boxing	0.1891	0.9554	0.0436	Computer Science	882 m^3	NULL	0.7729	basketball	373
+2	895 N	0.7639	San Jose	hamster	0.4544	running	0.7612	0.3635	0.2562	Technology and Information Management	1093 m^3	0.6345	0.5663	badminton	1094
+8	217 N	0.7748	Fremont	reptile	0.7926	badminton	0.8746	0.453	0.3248	Data Science	443 m^3	0.4501	0.3421	ice hockey	405
+6	84 N	-0.0389	Moreno Valley	dog	0.627	tennis	0.4105	0.7923	0.8094	Bioengineering	55 m^3	0.2385	0.4369	tennis	742
+8	329 N	0.8553	Fremont	fish	0.7359	football		0.4496	0.3306	Data Science	294 m^3	0.4859	0.393	ice hockey	418
+5	345 N	0.1926	Riverside	hamster	0.2295	soccer	0.1914	-0.0586	0.8475	Electrical Engineering	73 m^3	0.5188	0.0412	track & field	564
+3	566 N	0.3296	Stockton	chicken	0.7754	ice hockey	0.1862	0.1213	0.0158	Biotechnology	61 m^3	0.1241	0.2473	baseball	782
+0	594 N	0.4672	Irvine	ferret	0.438	boxing	0.2108	0.8967	0.1953	Computer Science	662 m^3	0.9096	0.8141	basketball	366
+6	186 N	-0.0064	Moreno Valley	Dog	0.737	track & field	0.4138	0.8067	0.81	Computational Media	54 m^3	0.2522	0.5555	baseball	640
+0	730 N	0.6242	Irvine	ferret	0.2716	Basketball	0.1803	0.9187	0.2693	Bioinformatics	841 m^3	0.9563	0.752	basketball	337
+7	1011 N	0.2582	Long Beach	bird	0.5079	golf	1.0011	0.4664	0.5169	Bioinformatics	490 m^3	0.1934	0.1996	soccer	167
+2	825 N	0.8731	Chula Vista	rat	0.1572	motor sports	0.5958	0.3952	0.3486	Technology and Information Management	1089 m^3	0.7039	0.6432	badminton	933
+5	349 N	0.4289	Santa Ana	hamster	0.3576	soccer	0.0474	0.0767	0.875	Games and Playable Media	349 m^3	0.3262	0.0089	track & field	771
+0	575 N	0.5833	San Bernardino	ferret	0.4206	golf	0.256	0.9986	0.0684	Computer Science	917 m^3	0.8843	0.6732	basketball	426
+0	629 N	0.5846	San Bernardino	ferret	0.457	basketball	0.1764	0.8845	0.0907	Computer Science	826 m^3	0.9395	0.594	basketball	161
+0	527 N	0.5571	Irvine	ferret	0.3997	basketball	0.1986	1.028	-0.0278	Computer Science	681 m^3	0.9492	0.7282	basketball	103
+2	911 N	0.9278	San Jose	rat	0.0711	track & field	0.605	0.4583	0.2317	Statistics	1011 m^3	0.7741	0.576	football	1048
+0	712 N	0.5634	San Bernardino	ferret	0.699	boxing	0.3263	0.8719	0.101	Computer Science	783 m^3	0.8703	0.7877	basketball	220
+8	72 N	0.8098	Sacramento	fish	0.674	badminton	0.8707	0.5018	0.4388	Natural Language Processing	511 m^3	0.4843	0.4674	ice hockey	778
+6	13 N	0.1812	Moreno Valley	Guinea Pig	0.6995	running	0.5004	?	0.7947	Computational Media	188 m^3	0.1932	0.3423	tennis	827
+1	326 N	0.5917	Los Angeles	cat	0.7032	tennis	0.7214	0.6436	0.7026	aPPLIED mATHEMATICS	914 m^3	0.8248	0.847	running	560
+2	910 N	0.8863	Moreno Valley	rat	-0.0402	track & field	0.5671	0.3865	0.293	Applied Mathematics	1046 m^3	0.6931	0.6339	football	1084
+2	886 N	0.9597	San Jose	rat	0.1672	golf	0.7676	0.4544	0.3277	Statistics	1111 m^3	0.6666	0.6135	badminton	913
+5	411 N	0.2481	Riverside	rabbit	0.3256	Motor Sports	0.1079	0.0031	0.8438	Robotics Engineering	356 m^3	n/a	0.1033	track & field	683
+6	127 N	0.0559	Moreno Valley	dog	0.698	volleyball	0.3497	0.9308	0.922	Bioengineering	35 m^3	0.2452	0.5657	tennis	731
+8	38 N	0.6585	Modesto	reptile	0.7185	GOLF	0.9771	0.4606	0.4007	Natural Language Processing	428 m^3	0.4657	0.378	soccer	582
+4	843 N	0.807	Anaheim	bird	-0.0112	baseball	0.2714	0.6702	0.5323	Computer Game Design	112 m^3	0.6475	0.9103	track & field	2
+2	1022 N	0.8743	Anaheim	rat	0.2991	None	0.5964	0.334	0.3842	Bioinformatics	1032 m^3	0.6975	0.49	Badminton	932
+0	793 N	0.542	San Bernardino	ferret	0.5227	golf	0.3066	0.934	0.1847	cOMPUTER sCIENCE	945 m^3	0.9948	0.7266	basketball	207
+1	252 N	0.6098	San Bernardino	cat	0.8114	running	0.784	0.6365	0.8052	Applied Mathematics	949 m^3	0.9837	0.8061	golf	419
+7	1115 N	0.2374	Fresno	pig	0.4903	golf	0.8204	0.31	0.534	Bioinformatics	690 m^3	0.1064	0.1004	soccer	376
+5	N/A	0.3146	Riverside	hamster	0.2681	soccer	0.1045	0.0089	0.7929	ROBOTICS ENGINEERING	166 m^3	0.2918	0.1311	soccer	727
+7	1148 N	0.3607	San Francisco	bird	0.5381	boxing	0.9379	0.3372	0.5369	Bioinformatics	744 m^3	-0.008	0.1399	soccer	NULL
+7	990 N	0.307	San Francisco	pig	0.5437	golf	0.9424	0.3146	0.4917	Bioinformatics	661 m^3	0.2017	0.1168	soccer	257
+5	441 N	0.3329	Santa Ana	None	0.2974	soccer	0.1437	0.0822	0.708	electrical engineering	492 m^3	0.4051	-0.0142	running	631
+4	823 N	0.7319	Santa Clarita	rabbit	0.0194	baseball	0.4533	0.6691	0.4743	Bioinformatics	92 m^3	0.5785	0.8902	TENNIS	16
+0	610 N	0.3988	Irvine	?	0.5103	boxing	0.294	0.9082	0.0552	Computer Science	670 m^3	0.8678	0.5867	basketball	357
+2	752 N	0.9974	San Jose	rat	0.0186	soccer	0.7099	0.3504	0.1531	Statistics	772 m^3	0.7747	0.5619	football	1007
+7	910 N	0.2206	lONG bEACH	pig	0.4032	golf	0.7425	0.1731	0.4854	Bioinformatics	677 m^3	0.1293	0.0964	soccer	145
+5	595 N	0.2271	Riverside	hamster	0.4063	soccer	0.1946	0.0282	0.7779	Robotics Engineering	382 m^3	0.3397	0.0653	track & field	468
+2	806 N	0.9245	Chula Vista	rat	0.1918	baseball	0.6075	0.2738	0.3109	Statistics	1044 m^3	0.761	0.574	motor sports	966
+7	1040 N	0.1212	long beach	bird	0.6334	golf	0.8303	0.2712	0.5795	Bioinformatics	654 m^3	0.0989	0.1258	tennis	165
+0	693 N	0.585	Irvine	ferret	0.7011	boxing	0.364	0.9806	0.0878	Computer Science	894 m^3	0.8338	0.6876	basketball	240
+5	313 N	0.3348	Santa Ana	hamster	0.3692	soccer	0.1763	0.0503	0.796	Robotics Engineering	318 m^3	0.561	0.0075	track & field	601
+2	962 N	0.9899	Chula Vista	rat	0.2109	track & field	0.507	0.4634	0.285	Biotechnology	975 m^3	0.7645	0.4939	volleyball, boxing	946
+3	633 N	0.2859	Stockton	chicken	1.0829	football	0.0777	0.1575	0.2081	Applied Mathematics	224 m^3	0.1101	0.2369	tennis	827
+7	853 N	0.3053	San Francisco	BIRD	0.4187	golf	1.1075	0.3233	0.4223	Bioinformatics	621 m^3	0.0275	0.2486	soccer	338
+1	299 N	0.7675	Bakersfield	cat	0.8216	tennis	0.8765	0.5613	0.6397	Applied Mathematics	869 m^3	0.821	0.7563	running	339
+0	607 N	0.5737	San Bernardino	ferret	0.6253	basketball	0.2482	0.9266	0.1776	Computer Science	698 m^3	1.0019		basketball	188
+0	610 N	0.4726	NULL	ferret	0.4564	basketball	0.1978	1.0365	0.1143	Computer Science	836 m^3	0.8748	0.5356	basketball	319
+6	21 N	N/A	Moreno Valley	dog	0.4663	n/a	0.4914	0.8894	1.0108	Computational Media	41 m^3	0.2029	0.4149	tennis	703
+2	915 N	0.9767	Chula Vista	rat	0.3905	track & field	0.5206	0.3999	0.3884	Statistics	790 m^3	0.702	0.6785	football	847
+1	50 N	0.6144	Los Angeles	cat	0.6754	tennis	0.8111	0.6683	0.6709	Applied Mathematics	962 m^3	0.9121	0.7165	golf	242
+5	382 N	0.3683	Riverside	hamster	0.2647	soccer	0.0717	0.1831	0.9739	Games and Playable Media	513 m^3	0.4907	0.0492	track & field	668
+4	737 N	0.8253	Modesto	rabbit	0.1812	baseball	0.6179	0.6796	0.5532	Computer Game Design	391 m^3	0.5412	1.0451	boxing	131
+0	657 N	0.6166	Irvine	ferret	0.3791	Boxing	0.3583	1.0609	0.2653	Computer Science	703 m^3	0.9025	0.5603	basketball	343
+1	346 N	0.5767	Anaheim	cat	0.7546	tennis	0.8228	0.6617	0.646	Applied Mathematics	679 m^3	0.6694	0.9615	running	299
+1	454 N	0.724	Los Angeles	cat	0.6709	baseball	0.7604	0.5957	0.7201	Applied Mathematics	1009 m^3	0.8261	0.5435	golf	378
+0	658 N	0.5868	Irvine	ferret	0.6306	golf	0.3383	0.8415	-0.0068	Computer Science	820 m^3	0.8544	0.6205	basketball	261
+7	1004 N	0.1611	San Diego	pig	0.4461	Running	1.1917	0.4427	0.4852	Computer Science	680 m^3	0.0646	0.2343	soccer	386
+0	492 N	0.4983	Irvine	pig	0.479	basketball	0.2251	0.8935	0.0826	Computer Science	866 m^3	0.8127	0.6748	?	256
+5	358 N	0.4254	Santa Ana	hamster	0.1432	soccer	0.0683	0.0263	0.8272	Games and Playable Media	349 m^3	0.569	0.0055	track & field	593
+6	84 N	-0.1484	Moreno Valley	guinea pig	0.6745	running	0.4202	0.9047	1.0353	Bioengineering	57 m^3	0.402	0.4087	volleyball, motor sports	873
+6	322 N	0.1293	Moreno Valley	guinea pig	0.5041	running	0.4668	0.9812	0.8118	Bioengineering	125 m^3	0.195	0.5622	tennis	884
+8	142 N	0.7129	Fremont	fish	0.6832	football	0.9472	0.462	0.4932	Computer Engineering	301 m^3	0.5118	0.2731	ice hockey	575
+2	1016 N	0.9172	San Jose	rat	0.2102	running	0.5556	0.3945	0.2846	Statistics	1169 m^3	0.6929	0.3904	football	1052
+0	507 N	0.6071	San Bernardino	ferret	0.5591	golf	0.1898	0.8521	0.2248	Bioinformatics	787 m^3	0.8987	0.7995	basketball	209
+1	462 N	0.7498	Los Angeles	cat	0.6967	tennis	0.7962	0.6436	0.9048	Applied Mathematics		0.8255	0.7699	golf	181
+1	318 N	0.6779	Santa Ana	cat	0.6775	tennis	0.7658	0.7072	0.6553	Applied Mathematics	?	0.7828	0.7438	running	424
+8	213 N	0.6503	Modesto	reptile	0.6926	football	0.9562	0.5437	0.3867	Natural Language Processing	538 m^3	0.6093	0.3217	ice hockey	531
+6	-72 N	0.0158	Moreno Valley	dog	0.7047	running	0.5158	0.845	0.9321	Bioengineering	75 m^3	0.0135	0.4579	tennis	813
+3	609 N	0.0848	Stockton	chicken	1.0302	soccer	0.0888	0.0319	0.2	Human Computer Interaction	36 m^3	0.1629	0.2081	baseball	970
+7	1097 N	0.2097	Stockton	bird	0.4555	golf	1.0214	0.3568	0.5769	Bioinformatics	750 m^3	0.0853	0.2087	soccer	212
+7	970 N	0.2416	Fresno	bird	0.4709	golf	0.9623	0.3242	0.5674	Bioinformatics	629 m^3	0.0568	0.2728	soccer	194
+4	788 N	0.8663	Anaheim	rabbit	-0.024	baseball	0.6953	0.7046	0.5525	Computer Game Design	294 m^3	0.6721	1.0877	boxing, motor sports	-116
+2	838 N	0.9043	STOCKTON	pig	-0.0439	track & field	0.6734	0.3702	0.4753	Technology and Information Management	1007 m^3	0.7848	0.6272	badminton	997
+3	523 N	0.18	Oakland	chicken	0.9514	motor sports	0.11	0.0695	0.072	Human Computer Interaction	51 m^3	0.1203	0.0641	baseball	858
+5	413 N	0.3036	santa ana	hamster	0.2422	soccer	0.1953	-0.0442	0.8118	Games and Playable Media	370 m^3	0.4541	0.1358	track & field	609
+1	422 N	0.7432	Los Angeles	cat	0.8184	soccer	0.7343	0.5529	0.8568	Applied Mathematics	1190 m^3	0.9059	0.7101	golf	330
+5	397 N	0.2021	Santa Ana	hamster	0.2949	soccer	0.0317	0.0327	0.7767	Computer Game Design	460 m^3	0.4027	0.1137	track & field	598
+7	1140 N	0.3341	San Diego	dog	0.3366	golf	0.9725	0.374	0.3985	Bioinformatics	560 m^3	0.1126	0.471	soccer	227
+1	322 N	0.684	Los Angeles	cat	0.8478	football	0.7907	0.5321	0.6856	Applied Mathematics	965 m^3	0.7806	0.7954	running	327
+5	365 N	0.4146	Santa Ana	hamster	0.5166	soccer	0.25	0.0298	0.8393	Electrical Engineering	386 m^3	0.4388	0.0976	track & field	673
+8	154 N	0.7758	Oakland	hamster	0.6583	football	0.9517	0.5654	0.3557	Natural Language Processing	267 m^3	0.5363	0.4637	ice hockey	388
+1	130 N	0.7131	Los Angeles	cat	0.7631	tennis	0.7794	0.5421	0.7693	Bioengineering	899 m^3	0.7195	0.7559	golf	442
+5	437 N	0.2992	Riverside	hamster	0.3372	soccer	0.0232	-0.0334	0.8404	Robotics Engineering	356 m^3	0.3694	0.0634	track & field	622
+6	221 N	0.0599	Los Angeles	rat	0.303	baseball	0.4899	0.8971	0.9686	Bioengineering	99 m^3	0.2193	0.255	tennis	761
+0	473 N	0.4452	irvine	ferret	0.6175	boxing	0.2102	0.9925	0.0386	Computer Science	727 m^3	0.8702	0.7378	basketball	453
+4	N/A	0.7308	Anaheim	rabbit	0.1399	baseball	0.521	0.6226	0.5229	Computer Game Design	212 m^3	0.5151	0.9407	boxing	12
+7	962 N	0.2759	Fresno	Pig	0.4879	golf	0.9229	0.3921	0.51	Technology and Information Management	641 m^3	0.0845	0.2192	soccer	33
+3	428 N	0.1498	Stockton	rat	0.9098	ICE HOCKEY	0.3152	0.0478	N/A	Biotechnology	-20 m^3	0.1918	0.1404	baseball	871
+0	779 N	0.535	Moreno Valley	ferret	0.3011	boxing	0.2494	1.0291	0.0254	Computer Science	635 m^3	0.7863	0.7088	basketball	178
+6	192 N	0.0742	Moreno Valley	guinea pig	0.5567	running	0.3662	0.9758	0.8546	NULL	491 m^3	0.2926	0.4835	tennis	675
+2	953 N	0.9007	CHULA VISTA	rat	0.3548	track & field	0.6532	0.3874	0.3789	Computational Media	1000 m^3	0.6379	0.6309	football	1084
+8	426 N	0.7512	sACRAMENTO	fish	0.6705	badminton	0.7672	0.4931	0.4172	Natural Language Processing	522 m^3	0.6131	0.1979	ice hockey	619
+6	148 N	0.0658	Moreno Valley	dog	0.4883	running	0.2812	0.7825	0.909	COMPUTATIONAL MEDIA	38 m^3	0.3663	0.4241	ice hockey	836
+8	240 N	0.7443	Oakland	fish	0.5944	badminton	0.8824	0.4838	0.331	NATURAL LANGUAGE PROCESSING	496 m^3	0.5215	0.2662	ice hockey	726
+8	18 N	0.7586	Modesto	fish	0.8064	badminton	0.9387	0.4627	0.2775	Data Science	N/A	0.5423	0.5556	ice hockey	680
+8	207 N	0.8127	Sacramento	reptile	0.7128	football	1.0537	0.5432	0.4878	Natural Language Processing	456 m^3	0.5621	0.4252	ice hockey	
+0	634 N	0.561	Irvine	FERRET	0.3034	basketball	0.2636	0.8598	0.1107	Computer Science	932 m^3	0.9207	0.4502	basketball	324
+8	-140 N	0.8826	Oakland	chicken	0.7557	badminton	1.1318	0.51	0.4319	Computer Engineering	201 m^3	0.6564	0.4125	ice hockey	542
+7	1190 N	0.2278	Fresno	bird	0.5532	golf	1.0557	0.2627	0.4041	Bioinformatics	579 m^3	0.151	0.367	SOCCER	260
+6	-57 N	0.0997	Moreno Valley	dog	0.6116	volleyball	0.6214	0.8735	0.9177	cOMPUTATIONAL mEDIA	35 m^3	0.1742	0.4214	tennis	745
+0	516 N	0.4906	San Bernardino	ferret	0.4197	boxing	0.2997	1.0373	0.0097	Computer Science	787 m^3	1.0001	0.5766	basketball	348
+7	1044 N	0.2643	Fresno	pig	0.6426	soccer	0.9884	0.2477	0.4197	Bioinformatics	497 m^3	0.1069	0.274	soccer	386
+1	302 N	0.541	Los Angeles	cat	0.7926	tennis	0.7577	0.5447	0.6509	Applied Mathematics	875 m^3	1.0267	0.6171	golf	413
+6	-124 N	0.0993	Moreno Valley	dog	0.4227	volleyball	0.4748	0.9335	0.8607	Computational Media	314 m^3	0.2531	0.4285	tennis	687
+4	501 N	0.75	Santa Clarita	rabbit	0.0895	baseball	0.4901	0.6448	0.5099	Computer Game Design	31 m^3	0.5998	1.0133	motor sports	-138
+2	799 N	0.8789	Chula Vista	rat	0.0225	motor sports	0.4367	0.393	0.3101	Technology and Information Management	999 m^3	0.738	0.4938	badminton	1173
+3	487 N	0.1259	Stockton	reptile	0.8924	ice hockey	0.0969	0.1897	0.1815	Human Computer Interaction	-82 m^3	0.0821	0.1635	baseball	746
+3	355 N	0.1544	Stockton	rabbit	0.9235	motor sports	0.0568	0.1064	0.1337	Human Computer Interaction	-97 m^3	0.0223	0.2585	baseball	860
+8	120 N	0.85	Fremont	reptile	0.7719	badminton		0.4132	0.436	Computer Engineering	556 m^3	0.478	0.3943	ice hockey	459
+4	844 N	0.8893	Santa Clarita	bird	0.0315	track & field	0.3795	0.6664	0.6211	Computer Game Design	24 m^3	0.652	0.9553	boxing	31
+8	-81 N	0.837	Chula Vista	fish	0.7917	football	0.9001	0.4139	0.3648	Computer Engineering	402 m^3	0.3721	0.3606	ice hockey	395
+6	-7 N	0.0492	Moreno Valley	guinea pig	0.7805	running	0.3697	0.8851	0.8276	Computational Media	-47 m^3	0.1658	0.4705	tennis	679
+4	898 N	0.7498	Anaheim	rabbit	0.1129	baseball	0.437	0.6287	0.6532	Computer Game Design	300 m^3	0.6288	1.0632	volleyball	59
+0	581 N	0.4872	San Bernardino	FERRET	0.4715	boxing	0.1915	0.9651	0.1945	Bioinformatics	908 m^3	0.9527	0.6179	basketball	450
+4	506 N	0.7902	Santa Clarita	rabbit	0.0908	boxing	0.5163	0.6452	0.5976	BIOINFORMATICS	225 m^3	0.6038	0.9719	boxing	67
+1	371 N	0.6526	Los Angeles	cat	0.743	soccer	0.7896	None	0.6982	Computer Science	878 m^3	0.9066	0.9194	volleyball	441
+7	911 N	0.2703	San Francisco	pig	0.5856	golf	0.9185	0.1791	0.5491	Bioinformatics	554 m^3	0.0667	0.0962	ice hockey	66
+1	476 N	0.6136	Los Angeles	cat	0.8558	tennis	0.9103	0.7308	0.6182	Applied Mathematics	950 m^3	0.8448	0.8412	running	303
+4	768 N	0.7558	Santa Clarita	RABBIT	-0.0264	baseball	0.6528	0.6255	0.4765	Computer Game Design	287 m^3	0.6297	0.999	motor sports	100
+0	684 N	0.6428	San Bernardino	ferret	0.4336	basketball	0.424	0.9362	0.1369	Computer Science	814 m^3	0.9398	0.4997	running	243
+4	810 N	0.8636	Anaheim	rabbit	0.0157	baseball	0.5059	0.844	0.4419	Computer Game Design	186 m^3	0.5425	0.9899	ice hockey	72
+5	330 N	0.2811	Santa Ana	hamster	0.3284	motor sports	0.2073	-0.0344	0.8831	Games and Playable Media	121 m^3	0.4321	-0.1197	track & field	734
+2	891 N	0.8931	SAN JOSE	rat	0.2652	track & field	0.6526	0.275	0.332	Technology and Information Management	1005 m^3	0.5705	0.6621	track & field	1137
+0	638 N	0.5044	Irvine	ferret	0.5946	tennis	0.2616	0.9001	0.0528	Computer Science	755 m^3	0.8859	0.6977	basketball	132
+2	817 N	1.0683	Chula Vista	rat	0.2594	track & field	0.5024	0.258	0.2634	Statistics	1022 m^3	0.794	0.5468	football	N/A
+8	83 N	0.7509	Modesto	fish	0.9581	badminton	0.846	0.5121	0.3432	Natural Language Processing	312 m^3	0.6257	0.2411	baseball	385
+3	528 N	0.2004	Stockton	chicken	0.8887	motor sports	0.0143	0.069	0.2412	Biotechnology	-22 m^3	0.1251	0.1676	baseball	873
+1	340 N	0.5926	Los Angeles	cat	0.7983	motor sports	0.7837	0.6275	0.7165	Applied Mathematics	880 m^3	0.7134	0.8647	golf	321
+8	49 N	0.8048	Stockton	reptile	0.711	football	0.8145	0.3841	0.3866	Data Science	451 m^3	0.632	0.4221	ice hockey	421
+4	534 N	0.5989	Santa Clarita	rabbit	0.1394	baseball	0.432	0.7222	0.5642	Computer Game Design	196 m^3	NULL	1.0514	motor sports, volleyball	243
+1	177 N	0.5767	Chula Vista	cat	0.7035	tennis	0.6957	0.5925	0.5566	Applied Mathematics	848 m^3	0.9077	0.7973	ice hockey	350
+6	166 N	0.0802	Moreno Valley	guinea pig	0.3328	running	0.4308	0.9475	0.8513	Computational Media	169 m^3	0.3877	0.3475	tennis	681
+8	101 N	0.8267	Oakland	fish	0.6349	badminton	0.7583	0.4755	0.2557	Data Science	573 m^3	0.6369	0.2671	ice hockey	560
+8	186 N	0.7224	Modesto	reptile	0.6989	badminton	0.8565	0.5594	0.4157	Natural Language Processing	672 m^3	0.5301	0.2792	ice hockey	558
+1	310 N	0.7267	None	cat	0.6887	volleyball	0.755	0.6255	0.6666	Applied Mathematics	931 m^3	0.8733	0.8774	tennis	376
+6	-95 N	0.0498	Moreno Valley	dog	0.6333	running	n/a	0.8471	0.7869	Computational Media	81 m^3	0.2609	0.5329	tennis	778
+1	210 N	0.6359	Los Angeles	cat	0.9615	VOLLEYBALL	0.6446	0.6251	0.6045	n/a	916 m^3	0.8232	0.9073	running	462
+5	460 N	0.4496	Riverside	chicken	0.1492	baseball	0.1251	0.0021	0.9008	Games and Playable Media	296 m^3	0.496	-0.1151	track & field	557
+5	456 N	0.3626	Santa Ana	rat	0.3003	soccer	0.1415	-0.062	0.9152	Games and Playable Media	200 m^3	0.4855	0.2078	track & field	676
+8	127 N	0.8789	Los Angeles	reptile	0.7279	track & field	0.7911	0.3793	0.4256	data science	496 m^3	0.7498	0.5042	ice hockey	492
+5	370 N	0.3598	Santa Ana	ferret	0.2996	TENNIS	0.0807	0.1487	0.8366	Games and Playable Media	419 m^3	0.3452	0.073	track & field	711
+5	396 N	0.3997	Riverside	hamster	0.2945	soccer	0.0478	0.1725	0.7195	Electrical Engineering	385 m^3	0.4483	0.1074	track & field	639
+5	325 N	0.33	riverside	hamster	0.4155	soccer	0.2138	0.127	1.0267	Electrical Engineering	429 m^3	0.4042	-0.0812	track & field	569
+3	667 N	0.0747	Bakersfield	chicken	1.1098	Motor Sports	0.0242	0.0422	0.2858	Bioinformatics	62 m^3	0.1318	0.2297	baseball	735
+3	601 N	0.247	Bakersfield	chicken	1.0163	tennis	-0.2391	0.0583	0.1391	Biotechnology	53 m^3	0.0727	0.1869	baseball	874
+4	758 N	0.7387	Anaheim	rabbit	0.1896	baseball	0.4545	0.6954	0.6119	Computer Game Design	152 m^3	0.5239	0.8133	boxing	70
+4	624 N	0.7535	Santa Clarita	rabbit	0.1866	baseball	0.4089	0.7735	0.5884	Computer Game Design	426 m^3	0.5593	1.174	track & field	35
+6	48 N	0.0134	Moreno Valley	dog	0.7496	RUNNING	0.4868	0.8003	1.0527	Bioengineering	-129 m^3	0.1721	0.5766	tennis	693
+8	54 N	0.7748	Los Angeles	fish	0.8687	badminton	0.7888	0.53	0.4081	Natural Language Processing	338 m^3	0.5271	0.2213	ice hockey	454
+2	723 N	0.9161	Chula Vista	rabbit	0.1311	track & field	0.6533	0.4011	0.3395	Technology and Information Management	927 m^3	0.7331	0.4582	badminton	1005
+0	578 N	0.4401	Irvine	ferret	0.5173	basketball	0.3348	0.9438	0.207	Computer Science	621 m^3	0.913	0.7919	basketball	307
+6	69 N	0.0883	Moreno Valley	dog	0.5016	running	0.4084	0.8816	0.8637	Computational Media	40 m^3	0.3404	0.5538	tennis	789
+0	454 N	0.4378	Irvine	ferret	0.4735	boxing	0.1993	0.8913	0.1984	Computer Science	640 m^3	0.8875	0.7952	basketball	358
+1	292 N	0.7666	Los Angeles	cat	0.6792	golf	0.8599	0.6359	0.5824	Applied Mathematics	814 m^3	0.8231	0.7527	running	267
+4	675 N	0.8448	Santa Clarita	rabbit	0.0108	baseball	0.4776	0.6921	0.5132	Computer Game Design	395 m^3	0.5188	0.9549	boxing	107
+0	546 N	0.5839	San Bernardino	ferret	0.4701	boxing	0.1347	0.9729	0.0142	Computer Science	936 m^3	0.9572	0.7012	tennis	219
+1	273 N	0.6318	Los Angeles	cat	0.8913	tennis	0.8264	0.6488	0.7796	Applied Mathematics	873 m^3	0.7729	0.7903	running	320
+0	573 N	0.5095	San Bernardino	ferret	0.5358	Ice Hockey	0.1156	1.0033	0.0871	Computer Science	662 m^3	0.882	0.7121	basketball	232
+0	526 N	0.4562	Irvine	ferret	0.4866	baseball	0.2586	0.9203	0.1923	Computer Science	822 m^3	0.8056	0.5852	basketball	412
+5	534 N	0.2505	SANTA ANA	hamster	0.2982	tennis	0.0977	0.0248	0.7541	Electrical Engineering	369 m^3	0.3109	0.1074	track & field	654
+0	683 N	0.5209	Irvine	ferret	0.5589	basketball	0.1976	0.9835	0.1185	Computer Science	790 m^3	0.9079	0.7482	basketball	79
+4	781 N	0.751	Anaheim	RABBIT	0.2104	baseball		0.7951	0.4775	Computer Game Design	221 m^3	0.4926	0.9886	motor sports, volleyball	-32
+1	432 N	0.5162	Los Angeles	cat	0.9478	track & field	0.7745	0.6169	0.5412	Applied Mathematics	1040 m^3	0.8427	0.7677	running	261
+8	10 N	0.7538	Fremont	fish	0.5735	badminton	0.8728	0.5341	0.3615	Data Science	352 m^3	0.5679	0.4034	ice hockey	522
+2	878 N	0.828	Irvine	rat	0.4607	track & field	0.656	0.4119	0.259	Statistics	1180 m^3	0.781	0.5564	football	1147
+7	796 N	0.3701	San Diego	bird	0.527	golf	0.7736	0.2141	0.5097	Bioinformatics	570 m^3	0.1928	0.1525	soccer	136
+7	883 N	0.3949	San Francisco	bird	0.3925	golf	0.9479	0.2443	0.5852	Bioinformatics	477 m^3	0.0761	0.3241	baseball	253
+0	703 N	0.575	Irvine	ferret	0.5488	boxing	0.2193	0.9151	0.0719	Computer Science	736 m^3	0.7733	0.5104	basketball	316
+2	970 N	0.8682	Chula Vista	rabbit	0.1068	track & field	0.4969	0.2989	0.25	Statistics	1076 m^3	0.6598	0.5163	badminton	942
+4	695 N	0.8645	Santa Clarita	rabbit	0.2478	tennis	0.4975	0.6449	0.5862	Computer Game Design	246 m^3	0.4474	0.9709	volleyball, boxing	14
+6	200 N	-0.039	Moreno Valley	guinea pig	0.6898	golf	0.4252	0.8486	0.9186	BIOENGINEERING	207 m^3	0.2725	0.4266	tennis	811
+7	932 N	0.2222	San Diego	bird	0.5503	golf	1.0143	0.4061	0.4272	Electrical Engineering	623 m^3	0.143	0.2251	soccer	160
+4	832 N	0.8041	Anaheim	rabbit	0.0601	baseball	0.2936	0.7365	0.6401	Computer Game Design	380 m^3	0.6039	0.9993	motor sports	61
+3	283 N	0.2217	Stockton	chicken	1.0158	ice hockey	0.0714	0.1073	0.2115	Human Computer Interaction	-25 m^3	0.0873	0.2073	baseball	909
+8	379 N	0.7966	Oakland	reptile	0.612	badminton	0.9485	0.4834	0.3475	Computer Engineering	544 m^3	0.6051	0.2488	ice hockey	341
+2	957 N	0.9376	San Jose	rat	0.1245	track & field	0.493	0.4528	0.2289	Technology and Information Management	1303 m^3	0.7319	0.6407	football	1044
+0	629 N	0.4634	Irvine	ferret	0.4225	tennis	0.0647	0.9832	0.0465	Computer Science	732 m^3	0.8894	0.6551	basketball	368
+2	967 N	0.9771	Chula Vista	rat	0.3097	baseball	0.6845	0.4738	0.1619	Technology and Information Management	1064 m^3	0.7615	0.5208	boxing, volleyball	902
+3	490 N	0.2172	Bakersfield	chicken	0.9462	ice hockey	0.0495	0.1526	0.0796	Human Computer Interaction	-221 m^3	0.1511	0.2616	baseball	826
+4	928 N	0.7994	Anaheim	rabbit	0.0712	baseball	0.435	N/A	0.5701	Computer Game Design	367 m^3	0.5696	0.9299	boxing, motor sports	147
+3	510 N	0.1026	Oakland	chicken	0.7401	motor sports	0.1132	0.2254	0.2195	Human Computer Interaction	-110 m^3	0.1477	0.2182	baseball	969
+2	910 N	0.9535	San Jose	rat	0.0926	track & field	0.6118	0.2708	0.3691	Technology and Information Management	1081 m^3	0.5962	0.5842	soccer	1096
+7	800 N	0.2678	Long Beach	bird	0.2007	golf	1.0121	0.4095	0.5446	Bioinformatics	468 m^3	0.0152	0.2486	soccer	213
+1	256 N	NULL	Los Angeles	cat	0.7788	tennis	0.7373	0.6678	0.8041	Applied Mathematics	1004 m^3	0.7068	0.6957	running	287
+7	1020 N	?	San Diego	rabbit	0.4095	basketball	0.8369	0.2566	0.4868	Bioinformatics	474 m^3	0.159	0.3807	soccer	272
+7	1032 N	0.2902	San Francisco	bird	0.3408	golf	0.8616	0.3873	0.5831	Bioinformatics	743 m^3	0.0744	0.2346	soccer	263
+0	739 N	0.5689	San Bernardino	ferret	0.5056	boxing	0.1752	1.1082	-0.0144	NULL	674 m^3	0.9687	0.8214	basketball	367
+0	564 N	0.602	Irvine	ferret	0.6745	ice hockey	0.4409	1.0186	0.0693	Applied Mathematics	762 m^3	0.9877	0.6899	basketball	377
+3	579 N	0.2338	Stockton	chicken	1.0286	ice hockey	0.03	0.062	0.1811	Biotechnology	35 m^3	0.1427	0.1537	baseball	716
+5	193 N	0.271	Riverside	hamster	0.3802	soccer	0.0695	0.1249	0.7745	Electrical Engineering	392 m^3	0.3545	0.0314	track & field	663
+7	1179 N	0.4095	Long Beach	bird	0.4678	golf	1.0317	0.2273	0.4135	Bioinformatics	772 m^3	0.1536	0.1121	soccer	241
+3	596 N	0.2132	Bakersfield	chicken	0.8909	ice hockey	-0.0129	0.2776	0.0433	Human Computer Interaction	31 m^3	0.0723	0.2996	baseball	717
+3	482 N	0.1875	Bakersfield	chicken	1.034	motor sports	0.0073	0.0749	0.1804	Biotechnology	207 m^3	0.1082	0.1409	baseball	859
+5	344 N	0.2681	Oakland	HAMSTER	0.5562	football	0.2808	-0.0273	0.8131	Robotics Engineering	337 m^3	0.4177	0.0271	track & field	665
+4	875 N	0.712	los angeles	rabbit	0.169	baseball	0.4924	0.726	0.622	Computer Game Design	426 m^3	0.5777	0.9335	badminton	41
+5	476 N	0.375	San Bernardino	hamster	0.2738	soccer	0.1912	-0.0243	0.9815	Electrical Engineering	390 m^3	0.4183	0.1791	track & field	782
+5	115 N	0.3552	Santa Ana	hamster	0.1607	soccer	0.1494	0.0695	0.7186	Games and Playable Media	275 m^3	0.5748	0.0916	track & field	?
+5	518 N	0.3354	Santa Ana	hamster	0.4319	soccer	0.1008	0.2286	0.8857	Games and Playable Media	259 m^3	0.4723	-0.0115	track & field	582
+7	?	0.0972	Fresno	rabbit	0.3289	golf	0.8632	0.3181	0.5031	bIOINFORMATICS	584 m^3	-0.0331	-0.0135	soccer	187
+4	590 N	0.7482	Sacramento	rabbit	0.2402	baseball	0.4267	0.7129	0.478	Computer Game Design	406 m^3	0.5983	0.9225	volleyball	-210
+8	25 N	0.7042	Sacramento	reptile	0.7926	football	0.7818	0.5812	0.4392	Data Science	406 m^3	0.5488	0.3474	ICE HOCKEY	614
+6	167 N	-0.0351	Moreno Valley	guinea pig	0.4594	football	0.426	0.9183	0.8926	Computational Media	22 m^3	0.1218	0.5564	motor sports	692
+2	1032 N	0.9273	San Jose	rat	0.2694	track & field	0.6004	0.4704	0.1811	Technology and Information Management	1087 m^3	0.7757	0.697	football	1066
+6	50 N	0.0091	Moreno Valley	guinea pig	0.6257	running	0.3588	0.9155	0.9429	Bioengineering	-16 m^3	0.2729	0.5491	tennis	913
+4	538 N	N/A	Santa Clarita	rabbit	0.1377	football	0.3919	0.6629	0.6757	Computer Game Design	264 m^3	0.5233	0.9092	basketball	-8
+3	590 N	0.2288	Stockton	chicken	0.8241	basketball	-0.0352	0.0501	0.141	Biotechnology	-80 m^3	0.2006	0.2706	Baseball	924
+3	383 N	0.1341	Fresno	chicken	0.7508	BADMINTON	0.2025	0.2402	0.2304	Human Computer Interaction	248 m^3	0.1885	0.0875	baseball	876
+2	903 N	0.9171	San Jose	rat	0.1199	volleyball	0.768	0.202	0.4102	Statistics	843 m^3	0.6777	0.6001	badminton	1113
+3	366 N	0.2198	Stockton	chicken	0.8792	ice hockey	0.1147	0.0827	0.1589	Biotechnology	-66 m^3	0.115	0.137	baseball	799
+1	318 N	0.69	Los Angeles	cat	0.8312	tennis	0.7069	0.7016	0.7332	Statistics	807 m^3	0.7889	0.8643	running	292
+5	349 N	0.2671	Riverside	hamster	0.3036	soccer	0.137	-0.0119	0.9927	Robotics Engineering	252 m^3	0.4701	-0.12	track & field	565
+3	458 N	0.212	Bakersfield	chicken	0.9353	soccer	-0.0518	0.1074	0.1669	Biotechnology	-59 m^3	0.2314	0.1603	baseball	957
+7	880 N	0.3138	San Francisco	pig	0.4052	golf	0.9883	0.2521	0.3748	Bioinformatics	463 m^3	0.0957	0.1572	soccer	212
+2	620 N	1.0077	San Jose	rat	0.254	track & field	0.6818	0.4691	0.2159	Statistics	1063 m^3	0.7124	0.5779	football	951
+7	1137 N	0.3041	San Francisco	pig	0.4871	boxing	0.7532	0.3928	0.3575	Bioinformatics	646 m^3	0.0418	0.2526	soccer	247
+6	194 N	0.1083	Moreno Valley	guinea pig	0.6831	running	0.4217	0.8149	0.911	Bioengineering	61 m^3	0.2281	0.5881	tennis	697
+7	1098 N	0.2178	San Francisco	bird	0.3864	baseball	0.9292	0.3382	0.4806	Bioinformatics	599 m^3	0.0231	0.2059	soccer	224
+1	517 N	0.5833	Los Angeles	cat	0.6342	tennis	0.726	0.6411	0.6241	Applied Mathematics	768 m^3	0.7505	0.8582	running	398
+7	909 N	0.3369	Fresno	pig	0.3055	GOLF	0.89	0.2818	0.4635	Bioinformatics	702 m^3	0.125	0.3007	soccer	160
+2	747 N	0.9779	Chula Vista	rat	0.2593	track & field	0.6854	0.2998	0.2855	Technology and Information Management	1021 m^3	0.6795	0.7079	football	1169
+3	490 N	0.1051	Stockton	chicken	0.9613	ice hockey	-0.0091	0.0133	0.2004	Biotechnology	158 m^3	0.1191	0.2133	Baseball	735
+4	648 N	0.7872	Anaheim	rabbit	0.0346	baseball	0.3768	0.7011	0.5391	Bioengineering	150 m^3	0.6446	1.0021	boxing	22
+5	221 N	0.3805	Riverside	hamster	0.1743	soccer	0.0804	0.092	0.8211	Games And Playable Media	57 m^3	0.4909	0.0545	track & field	502
+7	926 N	0.3565	Fremont	pig	0.3484	track & field	0.8444	None	0.5723	Bioinformatics	624 m^3	0.006	0.3558	soccer	371
+1	5 N	0.6896	Los Angeles	cat	0.7858	tennis	0.8918	0.5358	0.6457	Applied Mathematics	902 m^3	0.8222	0.7258	running	200
+0	508 N	0.535	Irvine	ferret	0.5115	boxing	0.1835	1.0157	0.1735	Computer Science	646 m^3	0.8679	0.6003	basketball	284
+0	559 N	0.4512	San Bernardino	ferret	0.4133	basketball	0.408	1.0359	0.1604	Computer Science	689 m^3	0.9073	0.7294	track & field	226
+4	724 N	0.7566	Anaheim	rabbit	0.0495	baseball	0.5914	0.6538	0.523	Computer Game Design	276 m^3	0.5369	1.0987		190
+0	652 N	N/A	Irvine	ferret	0.4413	basketball	0.3582	0.9558	0.1811	Computer Science	882 m^3	0.7767	0.6819	basketball	435
+7	1033 N	0.3318	Bakersfield	pig	0.4385	golf	1.0375		0.4916	Bioinformatics	786 m^3	0.1077	0.3696	soccer	-44
+6	411 N	0.0869	Moreno Valley	guinea pig	0.5321	running	0.5642	0.8591	0.957	N/A	274 m^3	0.2231	0.5779	tennis	666
+4	783 N	0.6044	Santa Clarita	rabbit	None	baseball	0.5213	0.726	0.5388	Computer Game Design	369 m^3	0.4914	1.0013	volleyball, boxing	-34
+5	426 N	0.4028	Santa Ana	hamster	0.2594	soccer	-0.0094	0.015	0.7583	Electrical Engineering	269 m^3	0.4179	-0.0198	track & field	667
+4	867 N	0.6822	Santa Clarita	rabbit	0.0577	track & field	0.3912	0.7523	0.6157	Computer Game Design	315 m^3	0.6098	1.0545	volleyball, motor sports	206
+6	-77 N	0.1661	Moreno Valley	guinea pig	0.7464	volleyball	0.4149	None	0.8479	Computational Media	254 m^3	0.2605	0.584	tennis	807
+7	974 N	0.1962	San Francisco	pig	NULL	baseball	0.8264	0.3164	0.555	Bioinformatics	574 m^3	0.1159	0.3023	soccer	292
+3	470 N	0.2206		chicken	1.0244	motor sports	0.1924	0.1701	0.207	Biotechnology	96 m^3	0.1311	0.4324	baseball	857
+2	993 N	0.9752	chula vista	rat	0.2371	None	0.6661	0.413	0.2463	Statistics	975 m^3	0.9653	0.6231	badminton	917
+0	712 N	0.5748	San Bernardino	ferret	0.5821	basketball	0.1531	N/A	0.1087	Computer Science	779 m^3	0.9881	0.6455	basketball	417
+6	-150 N	0.0239	Moreno Valley	dog	0.7892	football	0.3373	0.8451	0.8749	Computational Media	177 m^3	0.3447	0.4127	tennis	771
+0	706 N	0.4546	Irvine	ferret	0.5439	basketball	0.3301	0.968	0.0611	Data Science	731 m^3	0.8107	0.6903	basketball	293
+3	443 N	0.1745	Bakersfield	rat	1.1282	soccer	-0.0707	0.2519	0.1809	Biotechnology	10 m^3	0.2115	0.1476	BASEBALL	921
+4	726 N	0.9127	Santa Clarita	rat	0.241	baseball	0.3572	0.824	0.5979	Computer Game Design	188 m^3	0.7152	0.9643	Volleyball, Motor Sports	315
+7	810 N	0.3697	Fresno	pig	0.5589	running	0.8943	0.3466	0.6024	Bioinformatics	716 m^3	0.0293	0.3907	soccer	227
+0	502 N	0.5108	Irvine	ferret	0.3083	soccer	0.3213	0.9571	-0.0055	Computer Science	872 m^3	0.9125	0.6239	basketball	365
+8	92 N	0.6106	Fremont	cat	0.7005	running	0.9803	0.473	0.4216	Natural Language Processing	285 m^3	0.5122	0.3673	ice hockey	609
+5	182 N	0.2578	Santa Ana	hamster	0.1043	motor sports	0.1704	-0.0562	0.7826	Robotics Engineering	190 m^3	0.3349	0.0655	track & field	631
+5	501 N	0.3055	Riverside	hamster	0.3023	soccer	0.1329	0.0023	0.8702	Games and Playable Media	356 m^3	0.3242	0.1623	track & field	922
+4	698 N	0.889	Santa Clarita	rabbit	-0.0413	baseball	0.4474	0.5766	0.6354	Computer Game Design	311 m^3	0.5587	0.8707	volleyball, boxing	84
+7	1123 N	0.3595	San Francisco	rabbit	0.5923	golf	0.9534	0.4316	0.4981	Bioinformatics	520 m^3	0.1118	0.3739	soccer	392
+4	742 N	0.7666	Anaheim	rabbit	0.2085	soccer	0.4659	0.7122	0.5838	Computer Game Design	121 m^3	0.4761	1.0866	boxing	81
+2	852 N	0.9792	Santa Clarita	rat	0.1418	soccer	0.5784	0.4053	0.2934	Technology and Information Management	843 m^3	0.909	0.5855	badminton	1107
+5	?	0.3823	Santa Ana	hamster	0.121	soccer	0.2119	0.0268	0.8498	Electrical Engineering	516 m^3	0.4537	0.0586	track & field	803
+7	857 N	0.2585	Fresno	bird	0.4072	golf	0.8924	0.3704	None	Bioinformatics	486 m^3	0.0896	0.2988	soccer	26
+5	355 N	0.2958	Santa Ana	hamster	0.0796	soccer	0.2171	-0.0167	0.8134	Robotics Engineering	357 m^3	0.3306	-0.042	track & field	658
+8	248 N	0.7611	Sacramento	reptile	0.6993	badminton	0.7185	0.5174	0.4062	Natural Language Processing	637 m^3	0.5233	0.5082	ice hockey	514
+3	363 N	0.205	Stockton	Chicken	0.9136	motor sports	-0.0135	0.135	0.2583	Computer Science	5 m^3	0.092	0.3717	baseball	775
+3	453 N	0.191	Bakersfield	chicken	0.8815	motor sports	0.0448	0.1464	0.2295	Statistics	164 m^3	0.2979	0.2753	baseball	845
+4	844 N	0.8262	Anaheim	rabbit	0.1486	baseball	0.4974	0.6383	0.5197	Computer Game Design	159 m^3	0.471	0.9748	boxing	2
+7	1095 N	0.1897	San Francisco	bird	0.2969	badminton	0.8804	0.2717	0.5604	Bioinformatics	511 m^3	0.1551	0.1156	soccer	236
+5	339 N	0.2862	Riverside	hamster	0.3005	soccer	0.0591	-0.0851	0.8278	Games and Playable Media	346 m^3	0.4556	0.0597	track & field	714
+6	-3 N	0.1135	Moreno Valley	guinea pig	0.582	running	0.3894	0.9584	0.9182	Bioengineering	58 m^3	0.2016	0.524	tennis	741
+1	343 N	0.6902	Los Angeles	ferret	0.8563	tennis	0.7708	0.4673	0.6707	Applied Mathematics	949 m^3	0.8318	0.9424	golf	375
+3	400 N	0.0943	Bakersfield	chicken	0.9877	ice hockey	None	-0.0185	0.1747	Human Computer Interaction	-112 m^3	0.0621	0.1246	baseball	853
+2	905 N	1.0242	san jose	rat	0.2074	volleyball	0.5943	0.3168	0.3583	Statistics	859 m^3	0.764	0.5219	football	904
+1	126 N	0.6424	Los Angeles	cat	0.791	tennis	NULL	0.5374	0.5168	Applied Mathematics	768 m^3	0.8173	0.9157	golf	342
+1	231 N	0.6039	Los Angeles	cat	0.8415	basketball	0.7221	0.6665	0.6342	Applied Mathematics	906 m^3	0.8552	0.7837	soccer	273
+1	434 N	0.6442	Los Angeles	cat	0.8021	Golf	0.6693	0.5933	0.8321	Applied Mathematics	797 m^3	0.7466	0.7699	golf	226
+7	997 N	0.1691	San Diego	bird	0.5166	golf	0.9191	0.2644	0.4331	Bioinformatics	577 m^3	-0.054	0.0834	soccer	141
+2	808 N	1.0862	Stockton	rat	0.1791	track & field	0.5599	0.3415	0.2348	Statistics	1032 m^3	0.7609	0.5862	track & field	1044
+5	336 N	0.3389	Riverside	hamster	0.2392	track & field	0.0499	0.0844	0.8172	Robotics Engineering	574 m^3	0.4688	0.1205	track & field	704
+7	1111 N	0.0789	Fresno	BIRD	0.4831	golf	0.9905	0.3343	0.567	Bioinformatics	674 m^3	0.1549	0.2771	SOCCER	296
+8	-26 N	0.8939	Sacramento	REPTILE		football	0.9882	0.4708	0.4751	Natural Language Processing	502 m^3	0.4639	0.2563	ice hockey	525
+7	920 N	0.1645	Fresno	bird	0.3655	golf	1.0477	0.3741	0.5021	Bioinformatics	757 m^3	-0.0162	0.3752	Soccer	186
+6	-54 N	0.076	None	guinea pig	0.6007	tennis	0.4802	0.8747	0.8694	Computational Media	122 m^3	0.2135	0.682	golf	632
+2	795 N	0.7649	Chula Vista	rat	0.2694	track & field	0.5699	0.3154	0.2195	Technology and Information Management	910 m^3	0.7711	0.6187	badminton	999
+2	842 N	0.9091	Chula Vista	rat	0.228	baseball	0.6589	0.1695	0.2855	Statistics	989 m^3	0.8519	0.577	football	1037
+0	578 N	0.3847	Irvine	ferret	0.4978	basketball	0.2433	0.9361	-0.0153	Computer Science	678 m^3	0.7506	0.6025	basketball	226
+7	1004 N	0.2773	Long Beach	bird	0.4442	golf	0.9517	0.3782	0.332	Bioinformatics	528 m^3	-0.0128	0.1909	soccer	132
+5	265 N	0.2374	Riverside	Hamster	0.3894	volleyball	0.2602	-0.032	0.8448	Games and Playable Media	268 m^3	0.4468	-0.0193	track & field	766
+7	1193 N	0.3048	San Francisco	pig	0.261	golf	0.7563	0.3423	0.3447	Bioinformatics	365 m^3	0.0485	0.1534	soccer	180
+0	612 N	0.5328	Los Angeles	ferret	0.3784	boxing	0.3623	0.979	0.0064	Computer Science	830 m^3	0.9182	0.6421	basketball	340
+1	479 N	0.7152	Los Angeles	cat	0.7424	tennis	0.7198	0.6289	0.7284	Applied Mathematics	834 m^3	0.749	0.7883	golf	404
+6	99 N	0.1338	Moreno Valley	guinea pig	0.5951	volleyball	0.3345	0.8505	0.9621	Computational Media	45 m^3	0.0844	0.481	badminton	837
+3	385 N	0.2025	Anaheim	chicken	0.9859	ice hockey	0.2518	0.1825	0.2134	Bioinformatics	145 m^3	0.1824	0.1523	soccer	808
+0	835 N	0.63	irvine	ferret	0.4401	basketball	0.2733	0.9302	0.0883	Computer Science	829 m^3	0.8321	0.5578	basketball	421
+5	459 N	0.3391	Riverside	hamster	0.3992	soccer	0.1783	-0.019	0.7419	Robotics Engineering	218 m^3	0.4595	0.0454	track & field	695
+0	641 N	0.4976	Riverside	ferret	0.5569	football	0.2803	0.793	0.2371	Computer Science	840 m^3	0.8806	0.7437	basketball	278
+2	790 N	0.9424	Moreno Valley	rat	0.1028	track & field	0.641	0.3351	0.3209	Technology and Information Management	812 m^3	0.7372	0.5169	football	973
+3	405 N	0.159	Stockton	ferret	0.7231	golf	0.0772	0.0379	0.0954	Human Computer Interaction	-33 m^3	0.1558	0.1716	baseball	932
+8	44 N	0.7455	Sacramento	fish	0.5867	track & field	0.948	0.5511	0.5161	Computer Engineering	555 m^3	0.5353	0.3321	ice hockey	?
+6	171 N	0.173	Moreno Valley	dog	0.5493	volleyball	0.4279	0.9624	0.8239	Computational Media	-48 m^3	0.3145	0.4461	tennis	710
+0	585 N	0.4426	San Bernardino	ferret	0.567	basketball	0.2693	0.9079	0.1446	Computer Science	643 m^3	0.894	0.6565	basketball	293
+0	668 N	0.5645	Anaheim	ferret	0.372	boxing	0.3139	0.8966	0.0007	Computer Science	684 m^3	0.9083	0.6546	track & field	430
+6	-148 N	0.0366	Moreno Valley	guinea pig	0.6011	track & field	0.4684	0.9421	0.9623	Computational Media	236 m^3	0.1587	0.461	tennis	806
+8	162 N	0.7482	Fremont	fish	0.7349	tennis	0.937	0.4913	0.55	Data Science	503 m^3	0.7126	0.2044	ice hockey	489
+8	77 N	0.7306	Modesto	reptile	0.7677	track & field	0.8905	0.5903	0.4298	Natural Language Processing	459 m^3	0.5625	0.3755	tennis	429
+8	79 N	0.7842	None	reptile	0.7213	track & field	0.9304	0.4439	0.4395	Natural Language Processing	734 m^3	0.5561	0.3856	ice hockey	704
+0	782 N	0.5301	San Bernardino	ferret	0.3629	basketball	0.2959	1.0416	0.2064	Computer Science	966 m^3	0.9214	0.4974	basketball	431
+5	310 N	0.2979	San Bernardino	hamster	0.2242	tennis	0.2394	-0.0023	0.9129	Robotics Engineering	446 m^3	0.3758	-0.0225	track & field	674
+8	69 N	0.8456	Modesto	reptile	0.5496	FOOTBALL	0.84	0.4695	0.3071	Natural Language Processing	593 m^3	0.6502		ice hockey	450
+6	71 N	-0.0077	Moreno Valley	dog	0.6678	volleyball	0.4471	0.8588	0.9726	Computational Media	200 m^3	0.2351	0.5956	tennis	850
+4	840 N	0.6748	Anaheim	rabbit	-0.0768	baseball	0.3473	0.659	0.6651	Computer Game Design	283 m^3	0.5671	1.0234	motor sports, boxing	160
+3	676 N	0.1088	Stockton	chicken	0.9324	track & field	0.0111	0.0107	0.1993	Human Computer Interaction	81 m^3	0.1619	0.1196	baseball	845
+0	777 N	0.5448	San Bernardino	ferret	0.4132	basketball	0.231	0.9069	0.0081	Computer Science	841 m^3	0.9587	0.8248	basketball	280
+8	-83 N	0.7635	Modesto	fish	0.9346	badminton	0.8147	0.4769	0.1929	Computer Engineering	445 m^3	0.5829	0.4223	ice hockey	581
+4	849 N	0.8622	San Diego	rabbit	0.0498	baseball	0.489	0.6324	0.4695	Computer Game Design	200 m^3	0.5981	0.8926	boxing	218
+7	1006 N	0.2094	San Francisco	pig	0.4883	golf	0.9503	0.2965	0.493	Bioinformatics	511 m^3	0.2543	0.163	soccer	132
+8	184 N	0.7879	Fremont	fish	0.6524	football	1.0175	0.5219	0.2988	Computer Engineering	497 m^3	0.4012	0.2771	ice hockey	555
+0	725 N	0.5256	San Bernardino	ferret	0.466	basketball	0.1415	0.9621	0.0139	Computer Science	789 m^3	0.9616	0.6559	basketball	359
+5	449 N	0.3088	Riverside	hamster	n/a	golf	0.3028	0.0833	0.8326	Games and Playable Media	186 m^3	0.442	0.0151	golf	663
+7	917 N	0.2452	San Diego	pig	0.421	golf	1.0156	0.4392	0.5953	Bioinformatics	757 m^3	-0.0162	0.2077	soccer	257
+3	544 N	0.2005	Bakersfield	chicken	1.0017	ice hockey	0.0312	0.0567	0.0985	Human Computer Interaction	10 m^3	0.1466	0.2593	baseball	922
+0	769 N	0.5248	San Bernardino	ferret	0.3836	boxing	0.2365	0.899	0.0387	Computer Science	679 m^3	0.9047	0.7156	basketball	246
+3	470 N	0.3105	Bakersfield	rat	1.1115	motor sports	0.0519	0.1224	0.172	Human Computer Interaction	68 m^3	0.0119	0.1597	baseball	953
+3	523 N	0.2215	Bakersfield	chicken	0.9267	motor sports	0.1599	0.0663	0.1366	Human Computer Interaction	271 m^3	0.102	0.1894	baseball	781
+7	1079 N	0.2968	San Diego	pig	0.6226	golf	1.0314	0.3735	0.4525	Bioinformatics	688 m^3	-0.0128	0.2122	tennis	153
+4	680 N	0.8197	Santa Clarita	rabbit	0.1789	baseball	0.4296	0.7529	0.5566	Computer Game Design	177 m^3	0.5411	1.0528	motor sports, volleyball	90
+0	886 N	0.533	San Bernardino	ferret	0.4795	boxing	0.1354	1.0907	0.0068	Computer Science	791 m^3	0.7983	0.6586	basketball	352
+2	755 N	0.9356	Anaheim	rat	0.2162	track & field	0.635	0.3376	0.2949	Statistics	1020 m^3	0.736	0.6615	football	1086
+2	970 N	0.9564	San Jose	rat	0.1529	track & field	0.4347	0.3207	0.3897	Technology and Information Management	997 m^3	0.7475	0.7248	football	1045
+0	626 N	0.567	Irvine	ferret	0.6285	basketball	0.109	1.03	0.1304	Computer Science	645 m^3	0.827	0.8013	football	407
+1	241 N	0.7278	Los Angeles	cat	0.9086	tennis	0.8539	0.507	0.8693	Applied Mathematics	857 m^3	0.7477	0.9081	running	452
+3	690 N	0.0975	Stockton	chicken	0.8807	motor sports	-0.0406	0.1215	0.1821	Biotechnology	30 m^3	0.1373	0.2437	ice hockey	859
+0	673 N	0.4551	Irvine	ferret	0.416	boxing	0.2776	0.8941	0.0403	Computer Science	750 m^3	0.7402	0.6999	BASKETBALL	359
+0	805 N	0.5301	San Bernardino	hamster	0.6161	basketball	0.3223	0.9952	-0.0416	Computer Science	930 m^3	0.872	0.5889	basketball	244
+1	259 N	0.6779	Fremont	cat	0.7932	tennis	0.7409	0.5533	0.8717	Applied Mathematics	902 m^3	0.8035	0.7428	golf	235
+2	1008 N	0.872	Chula Vista	ferret	0.4443	basketball	0.5781	0.443	0.3529	tECHNOLOGY AND iNFORMATION mANAGEMENT	954 m^3	0.6393	0.5976	volleyball, boxing	813
+8	191 N	0.6994	Oakland	REPTILE	0.4388	baseball	0.7601	0.3746	0.2999	Natural Language Processing	361 m^3	0.4442	0.3718	ice hockey	563
+3	600 N	0.166	Bakersfield	chicken	0.9755	baseball	-0.0081	0.1039	0.201	Biotechnology	6 m^3	0.1156	0.2744	BASEBALL	1031
+3	485 N	0.1883	Santa Ana	pig	0.9055	ice hockey	-0.0036	-0.0402	0.1179	Human Computer Interaction	140 m^3	0.0348	0.2479	Baseball	887
+5	398 N	0.2692	Santa Ana	hamster	0.3919	running	0.023	0.0544	0.7239	Computer Science	435 m^3	0.5364	0.1153	golf	631
+1	194 N	0.5834	Los Angeles	cat	0.9519	tennis	0.6181	0.6041	0.6823	Applied Mathematics	1161 m^3	0.9364	0.8301	running	N/A
+3	448 N	0.1767	Bakersfield	rabbit	0.8921	motor sports	-0.0419	0.2403	0.0925	Biotechnology	71 m^3	0.1844	0.3295	tennis	647
+2	626 N	0.8641	San Jose	rat	0.1443	track & field	0.6177	0.3231	0.3425	Technology and Information Management	1006 m^3	0.7033	0.7906	badminton	N/A
+5	514 N	0.3284	Moreno Valley	hamster	0.326	soccer	0.0016	-0.0544	0.8791	Electrical Engineering	348 m^3	0.5388	-0.0134	badminton	702
+7	1029 N	0.2072	San Diego	bird	0.4581	golf	0.9197	0.1926	0.598	Bioinformatics	553 m^3	0.0893	0.13	soccer	140
+4	667 N	0.8929	Anaheim	rabbit	0.0922	baseball	0.3868	0.5922	0.52	Computer Game Design	460 m^3	0.712	0.9481	boxing, volleyball	141
+5	429 N	0.3403	Santa Ana	hamster	0.3137	soccer	0.1684	0.0013	0.89	Robotics Engineering	299 m^3	0.3663	0.2229	track & field	851
+1	309 N	0.6703	Los Angeles	cat	0.8347	tennis	0.6172	0.511	0.5363	Applied Mathematics	933 m^3	0.9029	0.6409	running	406
+6	165 N	0.176	Moreno Valley	dog	0.5515	running	0.4532	0.9829	0.9823	Computational Media	329 m^3	0.1921	0.4021	tennis	762
+2	875 N	1.0523	Chula Vista	rat	0.3614	track & field	0.6806	0.3064	0.313	Statistics	1010 m^3	0.6219	0.511	track & field	934
+3	519 N	0.1006	Stockton	chicken	0.7863	ice hockey	-0.0055	0.1779	0.2119	Biotechnology	257 m^3	0.1694	0.1641	baseball	812
+4	710 N	0.7379	sANTA cLARITA	rabbit	0.0323	baseball	0.4219	0.6496	0.4908	Computer Game Design	319 m^3	0.4461	0.9852	volleyball	243
+7	1080 N	0.2398	lONG bEACH	dog	0.4486	golf	1.0281	0.3578	0.5405	Bioinformatics	606 m^3	0.168	0.1877	soccer	290
+0	585 N	0.4346	Irvine	ferret	0.6327	basketball	0.4227	0.8746	0.1393	Computer Science	683 m^3	0.8656	0.695	ice hockey	324
+1	125 N	0.7534	Los Angeles	cat	0.8154	tennis	0.8306	0.6507	0.8794	Applied Mathematics	863 m^3	0.7829	0.6851	golf	363
+3	466 N	0.1085	Bakersfield	chicken	1.2063	running	-0.0098	-0.0067	0.0805	Human Computer Interaction	62 m^3	0.1734	0.113	baseball	815
+4	479 N	0.728	Anaheim	rabbit	0.0393	baseball	0.4191	0.6209	0.7325	Computer Game Design	142 m^3	0.6158	0.8681	Boxing, Volleyball	137
+1	406 N	0.6096	Los Angeles	cat	0.7002	tennis	0.7221	0.5784	0.6128	Applied Mathematics	813 m^3	0.8244	0.9215	running	335
+5	336 N	0.2789	Riverside	hamster	0.3575	soccer	0.2267	0.1401	0.7665	Electrical Engineering	356 m^3	0.3268	-0.0497	track & field	NULL
+8	92 N	0.7736	Oakland	reptile	0.827	volleyball	1.025	0.3501	0.2469	Data Science	217 m^3	0.6712	0.4487	ice hockey	372
+3	432 N	0.2191	Stockton	chicken	1.0386	ice hockey	0.0255	0.2682	0.2055	Biotechnology	128 m^3	0.1365	0.2313	baseball	818
+8	?	0.7625	Modesto	reptile	0.4897	baseball	0.9307	0.4308	0.4124	Data Science	531 m^3	0.5187	0.3699	ice hockey	422
+7	794 N	0.2773	San Diego	bird	0.3161	golf	0.9798	0.3375	0.5242	Bioinformatics	349 m^3	0.1612	0.2923	soccer	179
+3	341 N	0.1795	Stockton	chicken	0.7898	motor sports	0.0698	0.1345	0.1295	Biotechnology	45 m^3	0.1047	0.2655	N/A	928
+5	259 N	0.4102	Santa Ana	hamster	0.3016	soccer	0.0518	0.1413	0.8702	Games and Playable Media	75 m^3	0.4912	-0.049	track & field	582
+7	956 N	0.2784	San Francisco	BIRD	0.4755	golf	0.9909	0.3311	0.5759	Computer Game Design	693 m^3	-0.0082	0.2315	track & field	115
+8	237 N	0.8597	Oakland	reptile	0.9018	soccer	0.9043	0.604	0.4099	Natural Language Processing	469 m^3	0.5573	0.3615	motor sports, boxing	307
+5	295 N	0.2988	Santa Ana	chicken	0.3139	soccer	0.2313	0.012	0.7858	Electrical Engineering	212 m^3	0.3855	-0.0814	track & field	508
+6	-41 N	0.0328	Irvine	DOG	0.7183	track & field	0.3305	0.8305	0.9999	Bioengineering	117 m^3	0.1665	0.4409	tennis	819
+2	500 N	0.8716	San Jose	rat	0.238	track & field	0.5257	0.3553	0.2018	Statistics	926 m^3	0.5505	0.5469	football	947
+6	181 N	0.1211	Moreno Valley	guinea pig	0.4874	running	0.5361	0.9221	0.8555	Bioengineering	34 m^3	0.1781	0.5558	golf	868
+5	518 N	N/A	Riverside	hamster	0.3394	soccer	0.2997	0.0344	0.8004	Electrical Engineering	392 m^3	0.3302	-0.0796	track & field	756
+4	624 N	0.7119	Chula Vista	rabbit	-0.1833	baseball	0.5766	0.654	0.5255	Computer Game Design	NULL	0.604	1.0574	boxing, volleyball	28
+5	419 N	0.3371	Santa Ana	hamster	0.4513	soccer	0.1532	0.0169	0.8982	Robotics Engineering	542 m^3	0.4113	-0.0884	track & field	631
+1	345 N	0.6968	Los Angeles	cat	0.7823	basketball	0.8268	0.5902	0.6465	applied mathematics	834 m^3	0.9103	0.7168	running	276
+7	1001 N	0.2954	San Diego	bird	0.4656	golf	0.9132	0.3313	0.5787	Bioinformatics	548 m^3	-0.0634	0.3571	soccer	223
+7	1191 N		San Diego	pig	0.4818	golf	0.8589	0.4092	0.4621	Bioinformatics	711 m^3	0.205	0.2567	baseball	
+2	915 N	0.7682	Chula Vista	rat	0.1313	track & field	0.7134	0.4046	0.2496	Statistics	776 m^3	0.867	0.7397	football	1065
+8	32 N	n/a	Oakland	reptile	0.6765	football	0.9367	0.3803	0.5238	Computer Engineering	335 m^3	0.5877	0.4559	ice hockey	651
+3	504 N	0.0488	Bakersfield	chicken	0.9684	motor sports	0.0446	0.104	0.2592	Human Computer Interaction	43 m^3	0.2278	0.1784	baseball	782
+2	1080 N	0.8097	Chula Vista	rat	0.3549	track & field	0.5622	0.3949	0.2819	Statistics	1120 m^3	0.6318	0.5449	football	1059
+8	120 N	0.7323	Sacramento	reptile	0.8101	badminton	0.8564	0.5113	0.4399	Bioinformatics	316 m^3	0.4053	0.4619	ice hockey	375
+0	581 N	0.5332	Irvine	NULL	0.4724	basketball	0.2276	1.014	0.1282	Computer Science	851 m^3	n/a	0.6753	basketball	353
+6	-92 N	-0.031	Moreno Valley	dog	0.5409	volleyball	0.1868	0.8474	0.8262	Computational Media	-60 m^3	0.2212	0.4529	tennis	863
+6	160 N	0.0743	Moreno Valley	guinea pig	0.5669	running	0.421	0.9427	0.932	Bioengineering	222 m^3	0.1527	0.2961	tennis	732
+7	1039 N	0.3487	San Diego	pig	0.313	golf	1.06	0.2608	0.4273	Bioinformatics	655 m^3	0.0809	0.2837	Soccer	125
+3	547 N	0.1744	Stockton	chicken	0.7958	motor sports	-0.0242	0.1041	0.2208	Biotechnology	-61 m^3	0.1416	0.1795	baseball	1031
+2	911 N	0.9149	San Jose	rat	0.3197	track & field	0.7477	0.4725	0.1763	Statistics	924 m^3	0.7967	0.5702	tennis	1127
+8	18 N	0.8506	Fremont	fish	0.7541	football	0.8111	0.5688	0.47	Data Science	476 m^3	0.4973	0.2451	ice hockey	594
+1	200 N	0.683	Los Angeles	cat	0.9556	tennis	0.8092	0.5722	0.6633	Applied Mathematics	981 m^3	0.8863	0.8407	golf	336
+6	40 N	0.0617	?	guinea pig	0.6307	running	0.4357	0.9424	0.9292	Bioengineering	254 m^3	0.3848	0.3803	tennis	579
+7	867 N	0.3259	San Diego	bird	0.5847	golf	0.9471	0.3918	0.5384	Bioinformatics	556 m^3	0.0635	0.1527	volleyball	299
+8	88 N	0.7764	Fremont	fish	0.7567	football	0.7939	0.5449	0.3997	Data Science	441 m^3	0.4412	0.4034	ice hockey	448
+4	664 N	0.6621	Anaheim	rabbit	0.2152	baseball	0.5761	0.5871	0.6756	Computer Game Design	289 m^3	0.6723	0.995	boxing	81
+5	380 N	0.2665	Riverside	hamster	0.3699	soccer	0.1072	0.0429	0.9151	Games and Playable Media	419 m^3	0.2891	0.055	track & field	563
+4	847 N	0.6687	ANAHEIM	None	0.0043	baseball	0.278	0.6775	0.5232	Computer Game Design	400 m^3	0.543	1.0513	boxing, motor sports	-160
+3	353 N	0.1045	Stockton	chicken	0.7783	track & field	0.0789	0.1926	0.184	Human Computer Interaction	270 m^3	-0.0172	0.3669	baseball	953
+2	812 N	0.9896	Chula Vista	rat	0.1017	track & field	0.6046	0.3394	0.1549	Statistics	1157 m^3	0.7823	0.7743	badminton	1048
+4	599 N	0.8332	Anaheim	rabbit	0.0597	baseball	0.4256	0.6502	0.5799	Computer Game Design	77 m^3	0.5266	0.9017	volleyball, motor sports	75
+0	365 N	0.4297	Irvine	hamster	0.7847	boxing	0.375	0.8394	0.0303	Computer Science	919 m^3	0.7715	0.8619	ice hockey	219
+1	322 N	0.5904	Los Angeles	cat	0.7497	tennis	0.8954	0.575	0.7097	Statistics	1016 m^3	0.9141	0.9622	golf	240
+5	314 N	0.281	Riverside	hamster	0.3402	soccer	0.1163	-0.0387	0.7259	Robotics Engineering	354 m^3	0.5303	0.0748	ice hockey	615
+6	182 N	0.2042	Moreno Valley	guinea pig	0.4613	tennis	0.5706	0.819	0.8733	Computational Media	20 m^3	0.3249	0.2825	tennis	705
+0	768 N	0.3929	Irvine	ferret	0.5266		0.4077	1.0485	-0.0678	Computer Science	747 m^3	0.9229	0.7764	basketball	451
+1	286 N	0.7122	Los Angeles	cat	0.8779	tennis	0.768	0.6027	0.6193	applied mathematics	1047 m^3	0.9429	0.7819	golf	424
+6	75 N	-0.0128	Moreno Valley	dog	0.6892	golf	0.4763	0.777	0.8226	Computational Media	283 m^3	0.2943	0.505	tennis	610
+3	638 N	0.1732	Stockton	chicken	0.9042	ice hockey	0.0982	0.2052	0.1517	Human Computer Interaction	30 m^3	0.1473	0.205	ice hockey	956
+1	311 N	0.7291	Los Angeles	cat	0.6312	tennis	0.7422	0.6109	0.6786	Applied Mathematics	963 m^3	0.7647	0.8232	running	515
+2	759 N	0.8675	San Jose	rat	0.2288	track & field	0.6532	0.3212	0.3498	Statistics	980 m^3	0.8505	0.6715	tennis	966
+8	146 N	0.7667	Sacramento	fish	0.6021	badminton	0.8308	0.3522	0.2483	Natural Language Processing	406 m^3	0.5814	0.3979	ice hockey	423
+6	276 N	0.0123	Moreno Valley	dog	0.766	baseball	0.4383	0.8872	0.9375	Bioengineering	159 m^3	0.2328	0.3891	tennis	797
+1	208 N	0.6305	Los Angeles	cat	0.8069	tennis	0.787	0.513	0.593	Applied Mathematics	1195 m^3	0.9889	0.8787	golf	204
+1	382 N	0.709	Los Angeles	cat	0.7652	tennis	1.0143	0.7083	0.7863	Applied Mathematics	710 m^3	0.8022	0.8093	running	383
+0	791 N	0.5231	Stockton	ferret	0.6417	track & field	0.2981	1.0552	-0.0274	Computer Science	747 m^3	0.9117	0.7124	basketball	294
+6	47 N	0.1061	Moreno Valley	guinea pig	0.6829	volleyball	0.4491	0.9429	0.8116	Applied Mathematics	-14 m^3	0.2305	0.5064	tennis	770
+2	734 N	1.0293	Chula Vista	rat	0.1769	soccer	0.6067	0.2711	0.2241	Statistics	1114 m^3	0.7409	0.6007	badminton	1084
+1	172 N	0.7352	Los Angeles	cat	0.8111	running	0.8046	0.5387	0.5326	Applied Mathematics	877 m^3	0.8554	0.7513	ice hockey	429
+6	153 N	0.0752	Moreno Valley	dog	0.6347	running	0.404	0.8266	1.0471	Bioengineering	182 m^3	0.2397	?	soccer	696
+8	309 N	0.7983	Oakland	reptile	N/A	badminton	0.8127	0.6311	0.341	Computer Engineering	575 m^3	0.3908	0.2485	ice hockey	514
+6	67 N	0.0258	Moreno Valley	dog	0.4901	motor sports	0.535	0.8756	?	Computational Media	-40 m^3	0.2189	0.3515	tennis	811
+7	907 N	0.3134	Long Beach	pig	0.3727	golf	0.9718	0.3706	0.4468	Bioinformatics	556 m^3	0.114	0.1706	soccer	123
+2	773 N	0.88	San Jose	rat	0.2137	baseball	0.6235	0.3615	0.3052	Human Computer Interaction	1190 m^3	0.7469	0.5083	Badminton	1008
+7	1091 N	0.2792	San Francisco	bird	0.3579	tennis	0.8749	0.3509	0.5416	Bioinformatics	784 m^3	0.0456	0.1871	soccer	246
+6	70 N	-0.0128	Moreno Valley	guinea pig	0.5699	volleyball	0.4595	0.8878	0.9114	Technology and Information Management	91 m^3	0.2014	0.4357	tennis	787
+8	69 N	0.8619	Modesto	fish	0.5413	tennis	0.7753	0.4602	0.3355	Natural Language Processing	576 m^3	0.4982	0.4184	ice hockey	649
+4	626 N	0.713	Anaheim	rabbit	0.0573	baseball	0.454	0.6725	0.5813	Computer Game Design	282 m^3	0.5121	1.0882	golf	253
+3	514 N	0.1454	Bakersfield	chicken	1.0872	motor sports	0.1054	0.1445	0.1002	Biotechnology	276 m^3	0.1131	0.1058	baseball	867
+3	490 N	0.269	Bakersfield	chicken	0.9541	running	0.0327	0.19	0.1778	Biotechnology	21 m^3	0.0628	0.4447	BASEBALL	976
+6	-47 N	0.0589	Moreno Valley	dog	0.7218	running	0.5151	0.8753	0.8195	bioengineering	117 m^3	0.3246	0.4241	tennis	588
+3	333 N	0.1289	Bakersfield	chicken	0.8293	n/a	0.2377	0.1048	0.1806	Human Computer Interaction	-92 m^3	0.1185	0.2956	baseball	955
+8	126 N	0.8468	None	reptile	0.7046	badminton	0.8199	0.516	0.4682	Natural Language Processing	565 m^3	0.4807	0.388	ice hockey	494
+6	9 N	0.1283	San Jose	guinea pig	0.755	golf	0.4303	0.9438	0.8893	Computational Media	188 m^3	0.2595	0.4889	tennis	761
+2	902 N	1.0023	Santa Clarita	rat	0.3104	track & field	0.5861	0.3375	0.4278	Statistics	1109 m^3	0.7662	0.5413	motor sports, boxing	1163
+5	350 N	0.3834	Santa Ana	hamster	0.1359	soccer	0.1061	-0.1044	0.8329	Games and Playable Media	468 m^3	0.5566	0.0421	track & field	537
+5	259 N	0.3025	Santa Ana	hamster	0.1847	golf	-0.0915	0.0059	0.8863	Robotics Engineering	437 m^3	0.3275	0.1085	track & field	780
+0	711 N	0.4318	San Bernardino	ferret	0.6229	basketball	0.1935	0.8635	-0.0558	Computer Science	728 m^3	0.8821	0.8939	basketball	305
+7	939 N	0.3963	Fresno	bird	0.4355	golf	0.9862	0.2244	0.5508	Bioinformatics	636 m^3	0.0565	0.2972	soccer	291
+7	906 N	0.3449	San Diego	rat	0.5311	golf	1.0456	0.2739	0.5484	Bioinformatics	435 m^3	0.1278	0.3736	soccer	312
+7	992 N	0.2144	Long Beach	bird	0.42	golf	0.8021	0.3409	0.4657	Bioinformatics	884 m^3	0.0617	0.3108	ice hockey	208
+5	221 N	0.2909	Riverside	hamster	0.2102	tennis	0.1429	-0.0125	0.7273	Electrical Engineering	197 m^3	0.358	-0.0374	track & field	814
+2	1011 N	0.8581	San Jose	rat	0.3386	track & field	0.518	0.3519	0.235	Electrical Engineering	1066 m^3	0.7255	0.6836	badminton	1147
+4	642 N	0.8282	Anaheim	rabbit	0.2215	baseball	0.3958	0.6901	0.6525	Computer Game Design	143 m^3	0.5019	0.8389	VOLLEYBALL	203
+4	678 N	0.8432	San Jose	rabbit	0.0351	baseball	0.2849	0.7507	0.5909	Computer Game Design	490 m^3	0.6846	0.9381	motor sports	81
+4	582 N	0.6624	Anaheim	rabbit	0.2345	baseball	0.4622	0.6062	0.5663	Computer Game Design	259 m^3	0.5227	1.0833	boxing, motor sports	163
+0	750 N	0.5557	Irvine	ferret	0.442	boxing	0.1977	0.9989	-0.0225	COMPUTER SCIENCE	728 m^3	1.0167	0.7034	BASKETBALL	400
+8	106 N	0.8633	Modesto	ferret	0.649	badminton	0.8718	0.3686	0.4759	Natural Language Processing	498 m^3	0.4883	0.2344	ice hockey	548
+6	-4 N	0.0576	Moreno Valley	dog	0.5897	motor sports	0.4439	0.9051	0.8712	Bioengineering	275 m^3	0.2593	0.6114	tennis	654
+3	277 N	0.1263	Bakersfield	chicken	0.8394	motor sports	0.0079	0.1443	0.1391	Human Computer Interaction	49 m^3	0.2259	0.1717	football	815
+2	883 N	1.131	Chula Vista	fish	0.3009	TRACK & FIELD	0.4411	0.4337	0.2648	Statistics	760 m^3	0.6586	0.5905	football	1186
+5	223 N	0.3521	Santa Ana	hamster	0.4422	soccer	0.239	-0.0626	0.7932	Games and Playable Media	435 m^3	0.3496	0.093	track & field	642
+1	445 N	0.6177	Santa Clarita	Cat	0.6742	tennis	0.9152	0.591	0.5895	Applied Mathematics	865 m^3	0.8278	0.8336	golf	286
+4	820 N	0.7421	Santa Clarita	rabbit	0.2288	baseball	0.3401	0.8019	0.5041	Computer Game Design	261 m^3	0.6908	0.969	boxing, motor sports	160
+2	833 N	0.8394	Chula Vista	rat	0.1454	track & field	0.5238	0.3828	0.3218	Statistics	1031 m^3	0.6961	0.6041	badminton	1001
+8	?	0.8133	?	reptile	0.6963	football	0.9915	0.4375	0.2355	Natural Language Processing	515 m^3	0.5269	0.3233	ice hockey	411
+2	898 N	0.8629	Chula Vista	rat	0.079	track & field	0.4969	0.3979	0.3451	Statistics	851 m^3	0.6344	N/A	badminton	1121
+6	-21 N	0.1014	Moreno Valley	guinea pig	0.7085	volleyball	0.4239	0.9061	1.0128	Computational Media	-48 m^3	0.2311	0.3118	tennis	710
+3	465 N	0.2445	Bakersfield	chicken	0.7755	motor sports	0.0687	0.0547	0.0577	Biotechnology	-7 m^3	0.3108	0.1524	baseball	664
+5	262 N	0.2996	Riverside	hamster	0.2259	soccer	0.1792	0.131	0.7684	Games and Playable Media	383 m^3	0.371	N/A	track & field	627
+4	701 N	0.7069	Anaheim	rabbit	0.0653	baseball	0.5397	0.8143	0.5587	Computer Game Design	302 m^3	0.5584	1.0693	motor sports	378
+6	206 N	0.0482	Moreno Valley	DOG	0.588	running	0.4115	0.8353	0.9848	Bioengineering	282 m^3	0.1956	0.3855	tennis	829
+7	1003 N	0.2537	Fresno	pig	0.3614	golf	0.8912	0.4077	0.5503	Bioinformatics	495 m^3	0.1279	0.2344	soccer	129
+0	638 N	0.4153	Irvine	ferret	0.5155	boxing	0.3517	0.9792	0.2112	Computer Science	743 m^3	0.8512	0.5785	basketball	329
+8	282 N	0.6736	Modesto	fish	0.595	badminton	0.8577	0.4725	0.4067	Natural Language Processing	293 m^3	0.6091	0.4688	ice hockey	567
+3	250 N	0.2129	Stockton	chicken	0.8413	ice hockey	0.1138	0.0916	0.2975	Biotechnology	135 m^3	0.0323	0.1611	baseball	965
+5	285 N	0.432	Riverside	hamster	0.2788	soccer	0.1739	-0.0756	0.7253	Games and Playable Media	458 m^3	0.4248	0.1181	track & field	797
+0	675 N	0.626	San Bernardino	ferret	0.4165	boxing	0.3364	0.8549	0.1984	Computer Science	795 m^3	0.8696	0.5645	basketball	322
+4	671 N	0.7911	Santa Clarita	rabbit	0.1367	baseball	0.6255	0.7424	0.63	Computer Game Design	285 m^3	0.6424	0.9973	boxing, motor sports	42
+1	275 N	0.5515	Los Angeles	cat	0.7868	tennis	0.6523	0.5773	0.6335	Applied Mathematics	1123 m^3	0.9033	0.7462	golf	160
+1	395 N	0.6582	Los Angeles	cat	0.7376	soccer	0.924	0.7592	0.617	Applied Mathematics	853 m^3	0.817		ice hockey	276
+0	824 N	0.5238	Irvine	ferret	0.5489	boxing	0.2299	0.8252	0.0439	Computer Science	816 m^3	0.8001	0.5852	BASKETBALL	285
+7	1052 N	0.2978	Moreno Valley	pig	0.4395	motor sports	0.921	0.2365	0.5132	Bioinformatics	538 m^3	0.074	0.1556	soccer	297
+6	167 N	0.1196	Moreno Valley	chicken	0.6793	volleyball	0.4781	1.0005	0.8595	Computational Media	63 m^3	0.2939	0.5581	ice hockey	810
+4	729 N	0.6417	Santa Clarita	rabbit	0.0354	baseball	0.4325	0.7867	0.5364	Computer Game Design	125 m^3	0.6513	0.9882	motor sports, boxing	60
+6	114 N	-0.0222	Moreno Valley	guinea pig	0.6599	baseball	0.4665	0.94	0.9558	Bioengineering	23 m^3	0.242	0.4837	tennis	808
+7	1168 N	0.2058	Fresno	bird	0.3384	baseball	1.058	0.3646	0.4941	Bioinformatics	698 m^3	0.1944	0.1932	soccer	329
+2	824 N	0.9061	San Jose	Rat	0.125	track & field	0.6338	n/a	0.3067	Technology and Information Management	1171 m^3	0.6957	0.5574	badminton	949
+2	946 N	0.9573	Chula Vista	rat	0.1233	track & field	0.5014	0.4729	0.2383	Statistics	990 m^3	0.8428	0.64	football	938
+2	946 N	0.9651	Chula Vista	rat	0.2527	track & field	0.588	0.3258	0.3541	Technology and Information Management	938 m^3	0.6205	0.6638	badminton	1164
+5	305 N	0.4296	Irvine	bird	0.4155	soccer	0.1716	-0.0882	0.8676	Electrical Engineering	415 m^3	0.3809	0.0332	track & field	534
+7	1152 N	0.1565	San Diego	chicken	0.3232	golf	1.0504	0.3633	0.5958	Bioinformatics	292 m^3	0.1564	0.0883	soccer	255
+1	389 N	0.5359	Los Angeles	cat	0.8267	tennis	0.7584	0.5955	0.6873	Applied Mathematics	865 m^3	0.7887	0.8007	tennis	380
+6	-75 N	0.0598	Moreno Valley	dog	0.5985	volleyball	0.4455	0.9165	0.9048	Bioengineering	156 m^3	0.1566	0.4836	tennis	713
+0	605 N	0.557	San Bernardino	ferret	0.5925	boxing	0.2621	0.8529	-0.005	Computer Science	657 m^3	0.7984	0.5736	basketball	333
+0	750 N	0.6159	Irvine	pig	0.5101	motor sports	0.2902	0.8935	0.1413	Computer Science	755 m^3	0.987	0.7333	basketball	353
+3	723 N	0.241	Stockton	rabbit	0.7504	motor sports	0.0387	0.0941	0.0991	Human Computer Interaction	75 m^3	0.1614	0.1514	baseball	839
+1	397 N	0.6488	Fremont	cat	0.8596	golf	0.8103	0.6406	0.6407	Applied Mathematics	782 m^3	0.7192	0.7997	baseball	273
+3	552 N	0.2052	Bakersfield	rabbit	0.6898	volleyball	-0.0087	0.1448	0.1615	Biotechnology	29 m^3	0.1255	0.0754	tennis	920
+3	462 N	0.1418	sTOCKTON	chicken	0.8945	ice hockey	-0.0154	0.0563	0.0034	Computational Media	194 m^3	0.222	0.0561	baseball	927
+4	787 N	0.7859	Stockton	rabbit	0.2994	baseball	0.4286	0.7085	0.5274	Computer Game Design	224 m^3	0.6652	1.101	track & field	-74
+3	622 N	0.2998	Stockton	chicken	1.0435	motor sports	-0.0517	0.0511	0.1956	Biotechnology	132 m^3	0.19	0.2941	baseball	891
+7	768 N	0.2005	San Francisco	bird	0.5969	golf	0.9062	0.3242	0.432	Natural Language Processing	710 m^3	0.0409	0.1691	running	154
+3	497 N	0.1963	Bakersfield	chicken	1.0597	ice hockey	-0.1182	0.0692	0.2011	Human Computer Interaction	37 m^3	0.0352	0.3065	baseball	813
+3	282 N	0.1745	Los Angeles	chicken	0.7848	motor sports	0.1131	0.1171	0.2297	Human Computer Interaction	123 m^3	0.0447	-0.0136	baseball	811
+4	834 N	0.7431	Santa Clarita	rabbit	0.1005	baseball	0.3781	0.6766	0.5218	Computer Game Design	257 m^3	0.505	1.0805	boxing	153
+2	1035 N	0.8908	San Jose	rat	0.3996	track & field	0.6292	0.4171	0.1968	Technology and Information Management	1158 m^3	0.7335	0.6511	football	1077
+4	883 N	0.8314	Santa Clarita	rabbit	0.0543	baseball	0.5782	0.7308	0.5691	Computer Game Design	220 m^3	0.592	0.9648	boxing	7
+6	-113 N	0.112	Moreno Valley	dog	0.6792	running	0.6805	NULL	0.8315	Computational Media	138 m^3	0.2106	0.4471	tennis	617
+2	890 N	0.8431	San Bernardino	rat	0.128	running	0.6018	0.311	0.2782	Technology and Information Management	1134 m^3	0.6319	0.5416	badminton	1063
+0	754 N	0.5012	Irvine	ferret	0.434	basketball	0.2626	0.8461	0.1695	Computer Science	671 m^3	0.8116	0.4851	basketball	440
+6	31 N	0.0488	Moreno Valley	dog	0.6134	running	0.4003	0.7962	0.9275	computational media	54 m^3	0.3282	NULL	tennis	699
+2	722 N	1.0216	San Jose	rat	-0.1242	TRACK & FIELD	0.6118	0.263	0.4633	Technology and Information Management	987 m^3	0.6452	0.6073	badminton	963
+7	928 N	0.2373	Los Angeles	pig	0.246	golf	0.8527	0.2951	0.4913	Bioinformatics	632 m^3	0.099	0.0284	soccer	176
+7	992 N	0.231	San Diego	pig	0.2463	golf	1.1831	0.3106	0.4287	BIOINFORMATICS	712 m^3	0.1763	0.2048	golf	297
+5	571 N	0.3077	Riverside	hamster	0.173	tennis	0.1561	0.1358	0.9271	Robotics Engineering	244 m^3	0.4359	-0.0139	track & field	636
+4	891 N	0.7629	Santa Clarita	rabbit	-0.0024	baseball	0.3802	0.6382	0.5374	Computer Game Design	104 m^3	0.6006	0.8589	volleyball	67
+2	999 N	0.9096	San Jose	rat	-0.0097	track & field	0.7314	0.3758	0.221	Technology and Information Management	893 m^3	n/a	0.6537	football	1039
+5	471 N	0.2468	Santa Ana	Hamster	0.258	motor sports	-0.0231	-0.0559	0.8759	Games and Playable Media	240 m^3	0.4048	-0.048	BASEBALL	461
+0	812 N	0.6452	San Bernardino	ferret	0.4729	basketball	0.2103	0.9768	0.0758	Computer Science	752 m^3	0.7873	0.7087	basketball	350
+1	297 N	0.631	LOS ANGELES	cat	0.8536	tennis	0.8118	0.5951	0.6518	Applied Mathematics	856 m^3	0.8281	0.8268	RUNNING	320
+4	787 N	0.769	Anaheim	rabbit	0.097	baseball	0.426	0.6201	0.6726	Computer Game Design	238 m^3	0.7037	0.9895	basketball	96
+5	444 N	0.4486	Santa Ana	hamster	0.1956	football	0.2813	0.0482	0.8431	Robotics Engineering	389 m^3	0.4469	0.112	baseball	507
+6	N/A	0.0552	Moreno Valley	dog	None	volleyball	0.5889	0.9656	0.9451	Bioengineering	265 m^3	0.1952	0.5183	tennis	760
+7	987 N	0.3886	San Francisco	bird	0.6635	golf	0.8546	0.3423	0.3612	Bioinformatics	780 m^3	0.102	0.1662	soccer	256
+3	531 N	0.2474	Stockton	chicken	0.8311	baseball	0.0387	0.1253	0.1059	Human Computer Interaction	69 m^3	0.1249	0.5307	baseball	854
+3	587 N	0.2742	SANTA CLARITA	chicken	0.6861	ice hockey	0.1042	0.0724	0.1229	Human Computer Interaction	-47 m^3	0.1439	0.13	baseball	714
+1	212 N	0.6619	Los Angeles	cat	0.7597	tennis	0.881	0.5334	0.7409	Applied Mathematics	975 m^3	0.7533	0.879	running	272
+6	220 N	0.1532	Moreno Valley	DOG	0.6515	running	0.5962	0.8927	0.8507	Computational Media	247 m^3	0.3721	0.5145	tennis	695
+5	131 N	0.3101	Riverside	hamster	0.1992	soccer	0.1404	0.0245	0.6541	Robotics Engineering	478 m^3	0.4815	0.0228	track & field	696
+2	913 N	0.8522	Chula Vista	rabbit	0.1337	track & field	0.5542	0.5053	0.3969	Technology and Information Management	889 m^3	0.7935	0.5237	golf	1056
+8	67 N	0.7889	Fremont	cat	0.7039	badminton	1.012	0.4891	0.3698	Natural Language Processing	386 m^3	0.6083	0.4132	ice hockey	588
+0	638 N	0.5176	San Bernardino	hamster	0.3647	boxing	0.3596	0.9457	0.0018	Computer Science	851 m^3	0.9046	0.6526	N/A	400
+5	445 N	0.3131	Santa Ana	hamster	0.2916	golf	0.1615	0.149	0.7508	Robotics Engineering	300 m^3	0.4955	-0.0712	TRACK & FIELD	592
+0	727 N	0.4427	San Bernardino	ferret	0.4957	basketball	0.2105	0.8751	0.1408	Computer Science	808 m^3	0.9178	0.5262	football	None
+8	-19 N	0.8473	NULL	reptile	0.518	badminton	0.7682	0.5843	0.2686	DATA SCIENCE	698 m^3	0.5093	0.3902	ice hockey	427
+3	570 N	-0.0155	Bakersfield	chicken	0.888	ice hockey	0.116	0.0819	0.2531	Computer Science	140 m^3	0.045	0.2456	baseball	826
+5	469 N	0.4454	Santa Ana	hamster	0.4511	soccer	0.24	0.0369	0.7761	Electrical Engineering	326 m^3	0.4319	0.089	track & field	749
+6	105 N	0.1754	Moreno Valley	DOG	0.689	running	0.2724	0.798	0.7859	Computational Media	97 m^3	0.1905	0.5041	tennis	752
+4	702 N	0.8952	Anaheim	rabbit	0.0846	baseball	0.5669	0.7107	0.4402	Computer Game Design	314 m^3	0.5865	0.9596	volleyball	31
+4	852 N	0.7625	Santa Clarita	rabbit	0.326	baseball	0.4024	0.635	0.5659	Computer Game Design	336 m^3	0.4993	0.9684	motor sports	43
+4	668 N	0.7756	Anaheim	rabbit	-0.2114	baseball	0.5627	0.5956	0.6237	Computer Game Design	430 m^3	0.6958	0.9257	motor sports, boxing	-126
+6	133 N	-0.0094	Oakland	guinea pig	0.5414	soccer	0.3244	0.769	NULL	Bioengineering	-231 m^3	None	0.4827	tennis	
+1	240 N	0.6034	Los Angeles	cat	0.7375	golf	0.7151	0.666	0.8079	Applied Mathematics	1007 m^3	0.8982	0.8455	golf	344
+8	168 N	0.9047	Oakland	reptile	0.7474	badminton	1.0161	0.4839	0.3284	Computer Engineering	355 m^3	0.6214	0.2518	ice hockey	302
+7	860 N	0.1918	San Francisco	pig	0.4962	golf	0.8655	0.3012	0.5164	Bioinformatics	612 m^3	0.2106	0.1787	soccer	241
+1	358 N	0.7254	Los Angeles	cat	0.6824	tennis	0.7914	0.6567	0.6247	Applied Mathematics	886 m^3	0.7583	0.8897	running	333
+4	688 N	0.7842	Santa Clarita	rabbit	-0.0175	baseball	0.5233	0.6469	0.482	Computer Game Design	245 m^3	0.4668	0.9048	boxing	122
+4	749 N	0.8366	Anaheim	rabbit	-0.0115	baseball	0.4051	0.6415	0.5795	Computer Game Design	111 m^3	0.5691	0.9538	motor sports, boxing	80
+5	240 N	0.3428	Santa Ana	hamster	0.3443	soccer	0.2036	-0.044	0.8851	Electrical Engineering		0.4808	0.1536	Track & Field	720
+4	774 N	0.8245	Anaheim	rabbit	-0.0924	baseball	0.3794	0.6074	0.5999	Computer Game Design	44 m^3	0.5142	1.072	boxing	61
+3	709 N	0.2265	Bakersfield	chicken	0.9961	motor sports	n/a	0.082	0.0399	Biotechnology	-106 m^3	0.1674	0.1786	baseball	869
+7	992 N	0.2273	San Francisco	pig	0.3519	golf	0.906	0.3331	0.61	Bioinformatics	574 m^3	0.0836	0.1945	baseball	242
+8	29 N	0.7414	Sacramento	reptile	0.7072	football	0.8027	0.4184	0.3178	Data Science	520 m^3	0.5998	0.4688	ice hockey	557
+3	686 N	0.1204	San Diego	rat	1.0353	ice hockey	0.0143	0.0665	0.179	Biotechnology	87 m^3	0.1603	0.1451	baseball	834
+4	409 N	0.7361	Anaheim	rabbit	-0.0292	soccer	0.5867	0.8271	0.5454	Computer Game Design	311 m^3	0.6263	1.0332	boxing, volleyball	142
+8	-36 N	0.8789	Oakland	reptile	0.7547	football	0.6841	0.4412	0.39	Computer Engineering	433 m^3	0.6172	0.4343	ice hockey	510
+6	-65 N	0.2412	Los Angeles	guinea pig	0.5558	running	0.4401	0.9809	0.8287	Computational Media	90 m^3	0.3628	0.4999	tennis	931
+6	51 N	0.0414	Moreno Valley	guinea pig	0.506	running	0.375	0.7365	0.7532	Bioinformatics	138 m^3	0.3321	0.2728	tennis	726
+0	602 N	0.5306	Irvine	ferret	0.4125	boxing	0.3851	0.9181	0.2107	Computer Science	752 m^3	0.9473	0.6842	basketball	383
+3	538 N	0.1718	sTOCKTON	chicken	0.7696	golf	-0.078	0.031	0.0577	Biotechnology	-16 m^3	0.2621	0.3294	soccer	1022
+8	160 N	0.7838	Fremont	reptile	0.6705	football	1.0047	0.5057	0.5574	Data Science	649 m^3	0.5034	0.2536	ice hockey	612
+3	422 N	0.1567	Bakersfield	chicken	0.9781	track & field	-0.0119	-0.0105	0.0652	Human Computer Interaction	-7 m^3	0.0916	0.2033	baseball	860
+3	659 N	0.1682	Bakersfield	chicken	0.8187	ice hockey	0.2037	0.1259	0.1105	Human Computer Interaction	-17 m^3	0.2583	0.1766	baseball	759
+1	397 N	0.6787	Los Angeles	cat	0.6854	ice hockey	0.82	0.6762	0.7627	Applied Mathematics	1051 m^3	0.7824	0.9876	golf	356
+7	932 N	0.2579	Long Beach	bird	0.3067	Golf	1.0497	0.337	0.4537	Bioinformatics	657 m^3	0.1804	0.2046	soccer	253
+4	708 N	0.6613	Anaheim	rabbit	0.1765	tennis	0.4243	0.7167	0.7475	Computer Game Design	111 m^3	0.6632	0.8769	basketball	245
+8	-3 N	0.7776	Sacramento	fish	0.7599	baseball	NULL	0.4285	0.4411	Natural Language Processing	418 m^3	0.617	0.3949	ice hockey	669
+8	76 N	0.8526	Sacramento	CAT	0.7853	football	0.7899	0.4774	0.4647	Data Science	349 m^3	0.574	0.2596	tennis	521
+3	589 N	0.1136	Bakersfield	chicken	0.7197	motor sports	0.0221	0.1573	0.1819	Human Computer Interaction	23 m^3	0.1207	0.0988	baseball	796
+2	820 N	0.8401	San Jose	rat	0.1451	track & field	0.6554	0.2961	0.2572	Technology and Information Management	946 m^3	0.745	0.486	badminton	1144
+0	611 N	0.5816	San Bernardino	ferret	0.722	basketball	0.3097	0.958	0.089	Computer Science	618 m^3	0.7711	0.8477	basketball	395
+4	739 N	0.5911	Santa Clarita	rabbit	0.1411	baseball	0.4769	0.8248	0.6143	Computer Game Design	304 m^3	0.5773	0.9465	football	-17
+8	82 N	0.5484	Sacramento	reptile	0.7007	badminton	0.8466	0.4232	0.3739	Computer Engineering	437 m^3	0.5388	0.3317	ice hockey	497
+2	836 N	0.8497	Chula Vista	rat	0.1838	soccer	0.5181	0.456	0.1481	Technology and Information Management	932 m^3	0.6929	0.5386	badminton	921
+5	176 N	0.3935	Riverside	hamster	0.2804	badminton	0.2429	n/a	0.7168	Electrical Engineering	437 m^3	0.376	0.0616	track & field	700
+8	340 N	0.8988	Santa Ana	reptile	0.669	tennis	0.762	0.5182	0.3759	Natural Language Processing	335 m^3	0.5176	0.2501	soccer	481
+3	552 N	0.1703	Bakersfield	chicken	0.7091	soccer	0.0234	0.1385	0.1926	Computational Media	-20 m^3	0.0844	0.2635	baseball	914
+7	1067 N	0.2797	San Francisco	bird	0.2838	golf	1.0437	0.1682	0.4561	Bioinformatics	747 m^3	0.1143	0.1475	soccer	304
+0	761 N	0.6961	Irvine	ferret	0.4295	basketball	0.2942	0.8522	0.1078	Computer Science	885 m^3	0.8039	0.6303	basketball	339
+1	297 N	0.7691	Los Angeles	cat	0.7318	tennis	0.7123	0.7254	0.7489	Applied Mathematics	1010 m^3	0.7951	0.8435	running	279
+8	7 N	0.9145	Sacramento	reptile	0.7811	badminton	0.7416	0.4357	0.4178	Applied Mathematics	448 m^3	0.4901	0.352	ice hockey	325
+8	135 N	0.8144	Fremont	fish	0.8541	football	0.867	0.3711	0.4108	Computer Engineering	417 m^3	0.4865	0.4043	ice hockey	600
+5	410 N	0.345	Santa Ana	HAMSTER	0.5276	soccer	0.1473	0.0404	0.9094	Robotics Engineering	288 m^3	0.4912	0.1026	badminton	667
+8	213 N	0.7318	Fremont	reptile	0.909	Baseball	0.9194	0.4229	0.4354	Computer Engineering	518 m^3	0.6075	0.4167	ice hockey	547
+8	22 N	0.9195	Fremont	fish	0.6437	football	0.7586	0.4532	0.3838	Computer Engineering	348 m^3	0.5597	0.2621	ice hockey	464
+8	106 N	0.8216	Sacramento	reptile	N/A	football	0.8147	0.4901	0.4502	Data Science	423 m^3	0.5147	0.4311	ice hockey	580
+8	113 N	0.709	Sacramento	reptile	0.6424	badminton	0.975	0.4167	0.3209	Computer Engineering	526 m^3	0.4638	0.3286	ice hockey	480
+2	820 N	0.7882	Chula Vista	rat	0.2232	track & field	0.6338	0.369	0.4184	Technology and Information Management	972 m^3	0.816	0.6317	football	1044
+6	47 N	0.1123	Moreno Valley	dog	0.3159	VOLLEYBALL	0.4587	0.8874	0.6942	Computational Media	-63 m^3	0.1515	0.4829	tennis	662
+5	491 N	0.2789	Riverside	hamster	0.2956	soccer	0.2073	-0.0287	0.8628	Robotics Engineering	494 m^3	0.4774	0.1333	track & field	626
+4	578 N	0.698	Anaheim	fish	0.0131	baseball	0.4613	0.7287	0.5166	Computer Game Design	214 m^3	0.3195	0.9642	volleyball	61
+7	1037 N	0.2649	San Francisco	pig	0.4183	golf	0.8936	0.2808	0.5365	Bioinformatics	487 m^3	-0.0437	0.3593	soccer	250
+1	394 N	0.5343	LOS ANGELES	cat	1.0381	tennis	0.7329	0.6344	0.7381	Applied Mathematics	1086 m^3	0.8557	0.6594	golf	399
+1	378 N	0.6814	Los Angeles	cat	0.5572	tennis	0.7933	0.5736	0.6543	Applied Mathematics	869 m^3	0.9016	0.9615	golf	386
+2	959 N	0.8632	Chula Vista	rat	0.1706	track & field	0.5673	0.3145	0.0758	Statistics	963 m^3	0.7658	0.6705	badminton	1119
+6	76 N	0.0864	Moreno Valley	dog	0.5925	volleyball	0.562	0.833	0.8577	Computational Media	109 m^3	0.2753	0.4994	tennis	740
+7	1034 N	0.1583	Long Beach	pig	0.4383		0.83	0.3304	0.5103	BIOINFORMATICS	718 m^3	0.1021	0.2215	soccer	250
+3	622 N	0.2447	Bakersfield	chicken	0.8947	tennis	0.0422	0.0621	0.2954	Biotechnology	225 m^3	0.1169	0.1678	baseball	858
+5	433 N	0.3423	Riverside	hamster	0.2432	soccer	0.1725	0.0746	0.7818	Robotics Engineering	258 m^3	0.4186	0.1252	track & field	762
+8	331 N	0.8486	Sacramento	rabbit	0.7369	badminton	0.8253	?	0.4138	Computer Engineering	446 m^3	0.5957	0.3534	football	380
+3	404 N	0.1178	Bakersfield	chicken	0.8922	running	0.1526	0.1772	0.2787	Biotechnology	-125 m^3	0.1974	0.2132	baseball	917
+4	662 N	0.7064	Santa Clarita	rabbit	0.1799	tennis	0.4285	0.5504	0.5619	Computer Game Design	230 m^3	0.558	1.0014	motor sports	129
+3	493 N	0.2367	Stockton	chicken	0.6777	ice hockey	-0.041	0.0449	0.2403	Human Computer Interaction	-15 m^3	0.066	0.0556	baseball	702
+3	533 N	0.0953	Bakersfield	chicken	1.144	?	0.0776	0.056	0.2855	BIOTECHNOLOGY	-24 m^3	0.242	0.1946	baseball	814
+8	60 N	0.8386	Modesto	fish	0.5972	badminton	0.8481	0.547	0.429	Data Science	450 m^3	0.5894	0.393	ice hockey	584
+1	408 N	0.6033	Los Angeles	cat	0.6569	tennis	0.7667	0.6854	0.7395	Applied Mathematics	951 m^3	0.8236	0.8056	running	382
+4	679 N	0.8314	Irvine	rabbit	NULL	baseball	0.5173	0.7698	0.3621	Computer Game Design	516 m^3	0.6671	1.007	tennis	78
+1	275 N	0.5028	Los Angeles	cat	0.9099	tennis	0.8663	0.6648	0.8675	Applied Mathematics	879 m^3	0.7853	0.8307	golf	447
+5	494 N	0.2657	Riverside	hamster	0.3401	soccer	0.1084	n/a	0.8788	Games and Playable Media	357 m^3	0.429	0.1427	track & field	572
+7	1120 N	0.174	San Francisco	bird	0.4592	golf	0.9719	0.4058	0.4237	Bioinformatics	698 m^3	0.1467	0.0919	ice hockey	62
+1	353 N	0.5448	Los Angeles	CAT	0.8459	baseball	0.76	0.6575	0.6644	Biotechnology	909 m^3	0.7679	0.83	running	207
+7	974 N	0.4272	San Francisco	pig	0.4291	golf	0.9122	0.3804	0.5131	Bioinformatics	398 m^3	0.1601	0.2463	soccer	266
+2	900 N	0.9101	San Jose	NULL	0.0694	track & field	0.5516	0.353	0.4665	Statistics	1084 m^3	0.8714	0.543	football	1112
+3	514 N	n/a	Bakersfield	bird	0.9359	Motor Sports	0.0638	0.2834	0.1629	Human Computer Interaction	-195 m^3	0.1267	0.1621	football	786
+0	719 N	0.5022	Irvine	ferret	0.45	basketball	0.3121	0.9813	0.1083	Computer Science	770 m^3	0.9387	0.796	basketball	365
+5	333 N	0.3404	Riverside	hamster	0.3305	soccer	0.0761	0.0452	0.7887	Games and Playable Media	237 m^3	0.3567	-0.052	track & field	695
+2	894 N	0.9545	San Bernardino	rat	0.1927	ice hockey	0.5838	0.3738	0.3018	Technology and Information Management	922 m^3	0.8047	0.5733	badminton	953
+4	833 N	0.7074	Santa Clarita	rabbit	0.0218	badminton	0.3902	0.778	0.3961	Human Computer Interaction	184 m^3	0.5543	0.9606	volleyball	108
+4	487 N	0.8088	Anaheim	dog	0.0388	baseball	0.3206	0.6545	0.5062	Computer Game Design	266 m^3	0.6066	0.9854	motor sports	151
+4	797 N	0.7055	Anaheim	rabbit	0.014	baseball	0.4581	0.8651	0.5681	Computer Game Design	226 m^3	0.6019	1.1332	ice hockey	72
+8	12 N	0.7737	Modesto	reptile	0.967	football	0.7245	0.4655	0.3269	Data Science	380 m^3	0.5413	0.2222	volleyball	421
+0	760 N	0.555	Irvine	ferret	0.4623	basketball	0.413	0.8694	None	Applied Mathematics	937 m^3	0.9688	0.7118	basketball	389
+1	183 N	0.7473	Los Angeles	cat	0.8162	tennis	0.7994	0.5992	0.7383	Applied Mathematics	940 m^3	0.807	0.814	running	328
+4	519 N	0.7516	Santa Clarita	rabbit	0.2811	baseball	0.4772	0.6883	0.5648	Computer Game Design	261 m^3	0.6273	0.7057	boxing	66
+7	887 N	0.1475	San Diego	bird	0.4574	golf	0.9525	0.3443	0.4233	Bioinformatics	643 m^3	0.0924	0.0958	baseball	36
+1	382 N	0.7045	Los Angeles	cat	0.8474	tennis	0.6856	0.7007	0.6168	Applied Mathematics	936 m^3	0.8611	0.8042	running	424
+0	687 N	0.5526	Irvine	ferret	0.5204	motor sports	0.5062	0.8164	0.0777	Human Computer Interaction	775 m^3	0.9309	0.7728	basketball	365
+2	None	0.9109	Santa Clarita	rat	0.0744	track & field	0.656	0.3862	0.2336	Applied Mathematics	1116 m^3	0.7318	0.5001	football	1134
+0	847 N	0.5043	Irvine	ferret	0.4642	basketball	0.3835	1.1063	0.0534	Computer Science	790 m^3	0.9598	0.6179	basketball	206
+3	620 N	0.1992	Stockton	chicken	0.9782	motor sports	0.174	0.1507	0.1785	Biotechnology	79 m^3	0.0833	0.3082	baseball	835
+7	817 N	0.2392	Long Beach	bird	0.4884	golf	1.036	0.4014	0.4656	Bioinformatics	469 m^3	0.1615	0.1833	soccer	309
+0	628 N	0.5526	San Bernardino	ferret	0.5802	boxing	0.3922	0.8519	0.1857	Computer Science	751 m^3	0.7958	0.6589	basketball	525
+4	585 N	0.7384	Anaheim	rabbit	0.1454	baseball	0.4754	0.6111	0.6485	Computer Game Design	358 m^3	0.634	1.0612	volleyball, motor sports	25
+4	729 N	0.8091	Anaheim	rabbit	0.1239	FOOTBALL	0.5326	0.5885	0.642	Computer Science	251 m^3	0.7016	1.0602	boxing, volleyball	209
+7	1024 N	0.2232	San Diego	chicken	0.4698	golf	1.0253	0.2652	0.4929	Natural Language Processing	691 m^3	0.0129	0.2278	SOCCER	134
+1	249 N	0.6317	Los Angeles	cat	0.7486	TENNIS	0.8055	0.6152	0.6486	Applied Mathematics	837 m^3	0.9654	0.9262	running	389
+6	-79 N	0.0792	mORENO vALLEY	guinea pig	0.7323	volleyball	0.3301	0.8299	0.7648	Bioengineering	71 m^3	0.2461	0.5501	tennis	578
+0	675 N	0.5866	Irvine	ferret	0.3623	basketball	0.3011	0.9474	0.0361	Computer Science	731 m^3	1.0283	0.5986	basketball	207
+8	264 N	0.7935	Oakland	reptile	0.7148	track & field	0.9813	0.3867	0.3711	Computer Engineering	350 m^3	0.5659	0.2819	ice hockey	504
+7	930 N	0.3288	San Diego	pig	0.5915	golf	1.0807	0.3091	0.464	Bioinformatics	685 m^3	0.1665	0.2543	soccer	168
+8	147 N	0.7882	Oakland	rabbit	0.7506	volleyball	0.8956	0.4342	0.2281	Data Science	436 m^3	0.6237	0.3751	ice hockey	515
+4	710 N	0.8363	Anaheim	rabbit	0.0822	baseball	0.2887	0.567	0.5159	Computer Game Design	329 m^3	0.6145	1.0824	volleyball, boxing	222
+5	446 N	0.4147	Riverside	hamster	0.1703	soccer	0.075	0.097	0.7689	Games and Playable Media	298 m^3	0.3367	0.1705	tennis	616
+5	429 N	0.3105	Santa Ana	hamster	0.27	track & field	0.1159	0.1263	0.8808	Robotics Engineering	393 m^3	0.4735	0.1513	badminton	724
+0	732 N	0.5248	San Bernardino	ferret	0.6582	boxing	0.1059	0.9202	0.1962	Computer Science	770 m^3	0.9958	0.761	basketball	127
+5	456 N	0.4127	Santa Ana	HAMSTER	0.3381	soccer	0.1389	0.0056	0.791	Robotics Engineering	338 m^3	0.4074	-0.0195	tennis	769
+8	178 N	0.8313	Stockton	fish	0.4819	badminton	1.0006	0.5458	0.3929	Data Science	286 m^3	0.6438	0.3941	ice hockey	452
+0	652 N	0.5437	los angeles	ferret	0.38	boxing	0.2804	0.9857	0.059	Biotechnology	843 m^3	0.9179	0.5333	basketball	204
+7	1158 N	0.3002	Fresno	bird	0.5269	golf	0.9137	0.3603	0.5243	Bioinformatics	586 m^3	0.1055	0.1023	soccer	26
+3	627 N	0.1146	Chula Vista	chicken	0.8179	badminton	0.2006	0.2711	0.108	Biotechnology	49 m^3	0.1936	0.1194	baseball	791
+8	101 N	0.8704	Modesto	fish	0.7017	football	0.9364	0.4826	0.4532	Applied Mathematics	489 m^3	0.5247	0.2688	badminton	461
+3	324 N	0.101	Stockton	chicken	0.8552	motor sports	-0.0439	0.1857	0.176	Human Computer Interaction	104 m^3	0.1193	0.2713	baseball	958
+7	971 N	0.1762	Long Beach	pig	0.3663	golf	1.0322	0.369	0.4523	Bioinformatics	521 m^3	0.1123	0.2222	soccer	156
+1	249 N	0.6105	Los Angeles	cat		badminton	0.7168	0.6244	0.7181	Applied Mathematics	800 m^3	0.9359	0.9621	running	352
+8	291 N	0.7402	Anaheim	fish	0.8102	badminton	0.9577	0.5296	0.4637	Natural Language Processing	409 m^3	0.4556	0.4218	ice hockey	372
+7	847 N	0.3112	Fresno	pig	0.3421	golf	0.9989	0.2281	0.5334	Bioinformatics	690 m^3	0.0596	0.1043	soccer	268
+1	420 N	0.5989	Los Angeles	cat	0.7795	TENNIS	0.8003	0.5941	0.7227	Applied Mathematics	920 m^3	0.7388	0.8715	RUNNING	409
+4	685 N	0.6895	Santa Clarita	RABBIT	0.037	baseball	0.5111	0.7736	0.4026	Computer Game Design	362 m^3	0.6174	0.9836	boxing	70
+0	714 N	0.3969	San Bernardino	ferret	0.4913	basketball	0.2319	0.8659	0.157	Computer Science	741 m^3	1.006	0.8265	basketball	221
+5	430 N	0.3633	Riverside	hamster	0.2482	soccer	0.1394	-0.0616	0.8553	Electrical Engineering	421 m^3	0.4211	-0.0555	track & field	687
+3	400 N	0.2249	Stockton	chicken	0.9131	baseball	0.1109	0.0502	0.2473	Biotechnology	-46 m^3	0.1414	0.1368	motor sports	942
+5	288 N	0.3984	Riverside	hamster	0.5461	soccer	0.1232	-0.0015	0.6824	Electrical Engineering	234 m^3	0.2685	0.0948	track & field	632
+4	796 N	0.6822	Anaheim	rabbit	0.0213	baseball	0.5673	0.6619	0.6577	Computer Game Design	209 m^3	0.5671	0.764	volleyball, motor sports	191
+2	787 N	0.9582	San Jose	rat	-0.0649	track & field	0.5962	0.2607	0.0976	Technology and Information Management	861 m^3	0.8027	0.4579	badminton	919
+5	539 N	0.3604	Riverside	hamster	0.2642	soccer	0.1323	0.0507	0.6642	Games and Playable Media	410 m^3	0.3749	-0.0574	track & field	570
+1	139 N	0.5091	Los Angeles	cat	0.7799	football	1.0425	0.51	0.6832	Applied Mathematics	919 m^3	0.7886	0.7548	running	339
+3	368 N	0.2497	Stockton	chicken	0.7351	running	0.1222	0.0599	0.1264	Human Computer Interaction	47 m^3	0.2064	0.0138	baseball	870
+5	281 N	0.3541	Santa Ana	chicken	0.3477	soccer	-0.0991	0.0892	0.8508	Robotics Engineering	442 m^3	0.4919	-0.0594	track & field	500
+0	670 N	0.358	Irvine	FERRET	0.3894	boxing	0.1793	0.77	0.0528	Computer Science	896 m^3	0.9616	0.6065	basketball	319
+4	539 N	0.7841	Santa Clarita	rabbit	0.0537	baseball	0.5414	0.7211	0.5781	Computer Game Design	207 m^3	0.3897	0.9515	motor sports	108
+3	475 N	0.1443	Stockton	chicken	0.8245	motor sports	0.2245	0.1191	0.1532	Biotechnology	12 m^3	0.0726	-0.0452	baseball	858
+3	570 N	0.1753	Stockton	chicken	0.8475	motor sports	0.0881	0.1708	0.2643	Biotechnology	109 m^3	0.2169	0.1876	baseball	976
+4	600 N	0.7136	Santa Clarita	rabbit	0.2393	volleyball	0.3749	0.5394	0.4957	Computer Game Design	274 m^3	0.6311	0.9411	motor sports, volleyball	172
+8	225 N	0.8063	Oakland	reptile	0.6924	badminton	0.809	0.5404	0.3188	dATA sCIENCE	389 m^3	0.5854	0.398	ice hockey	447
+4	857 N	0.7311	Santa Clarita	rabbit	0.0019	baseball	0.4933	0.6439	0.6056	Computer Game Design	173 m^3	0.5173	1.0228	boxing, motor sports	75
+0	600 N	0.5733	San Bernardino	ferret	0.3857	boxing	0.1084	1.013	0.0881	Bioinformatics	790 m^3	0.7456	0.8333	basketball	304
+6	24 N	0.0975	?	guinea pig	0.5619	running	0.5511	0.7911	0.7777	Bioengineering	170 m^3	0.162	0.389	tennis	817
+4	716 N	0.747	Anaheim	rabbit	0.1345	baseball	0.412	0.8546	0.6505	Computer Game Design	454 m^3	0.571	0.9747	volleyball	102
+1	455 N	0.5891	Los Angeles	cat	0.8221	tennis	0.7452	0.6022	0.5987	Applied Mathematics	889 m^3	0.8332	0.7921	golf	278
+7	834 N	0.2603	Long Beach	bird	0.4336	motor sports	0.8849	0.266	0.4305	Bioinformatics	759 m^3	0.1201	0.3242	soccer	56
+1	151 N	0.6582	Bakersfield	cat	1.1086	tennis	0.8664	0.5113	0.5439	Applied Mathematics	773 m^3	0.8077	0.9151	running	448
+6	82 N	0.0128	Moreno Valley	dog	0.7374	ice hockey	0.4365	0.8267	0.9728	Bioengineering	306 m^3	0.2108	0.4486	tennis	782
+7	815 N	0.3112	San Diego	reptile	0.3452	baseball	0.9275	0.2064	0.6001	Computational Media	500 m^3	0.1109	0.4161	soccer	324
+5	468 N	0.3135	Riverside	hamster	0.4667	soccer	0.2331	0.0579	0.8878	Robotics Engineering	401 m^3	0.3561	0.0486	volleyball	636
+7	908 N	0.2623	Long Beach	pig	0.6553	golf	1.0758	0.3427	0.4536	Bioinformatics	757 m^3	0.1814	0.2944	soccer	299
+8	109 N	0.6845	Oakland	fish	0.7154	football	0.5549	0.5236	0.4513	Data Science	None	0.4585	0.4939	ice hockey	577
+2	699 N	0.9297	Chula Vista	rat	0.1742	track & field	0.5881	0.1993	0.4573	Technology and Information Management	1092 m^3	0.8172	0.656	badminton	964
+3	424 N	0.1923	Stockton	chicken	0.9744	ice hockey	0.0859	0.0958	0.2738	Human Computer Interaction	19 m^3	0.064	0.1727	baseball	1038
+6	113 N	0.0646	San Diego	ferret	0.5095	volleyball	0.3791	0.8243	0.8458	Bioengineering	51 m^3	0.3636	0.4242	tennis	900
+2	795 N	0.9134	San Jose	rat	0.1052	track & field	0.655	0.5036	0.4408	Technology and Information Management	1215 m^3	0.6675	0.6387	football	1054
+0	550 N	0.3652	Irvine	ferret	0.5037	basketball	0.2064	0.8695	0.0753	Computer Science	747 m^3	0.8362	0.7247	basketball	101
+2	896 N	0.9862	San Jose	RAT	0.0415	track & field	0.6284	0.4399	0.2221	Technology and Information Management	884 m^3	0.7772	0.553	badminton	948
+8	154 N	0.9199	Modesto	chicken	0.6822	badminton	0.9354	0.6017	0.2699	Natural Language Processing		0.6062	0.4581	ice hockey	695
+3	582 N	0.221	Stockton	chicken	0.9751	ice hockey	0.2136	0.2251	0.1328	Biotechnology	210 m^3	0.0196	0.1858	baseball	796
+6	-23 N	-0.1072	Moreno Valley	guinea pig	0.5469	volleyball	0.4335	0.8513	0.8483	Computational Media	89 m^3	0.2398	0.3982	tennis	614
+8	102 N	0.7371	Modesto	dog	0.6318	Track & Field	0.8604	0.5792	0.4947	Natural Language Processing	387 m^3	0.5259	0.2616	ice hockey	352
+5	236 N	0.3928	Santa Ana	hamster	0.3345	volleyball	N/A	0.0363	0.8653	Robotics Engineering	434 m^3	0.3351	0.2218	track & field	590
+3	296 N	0.3108	Fremont	chicken	0.8016	motor sports	-0.0814	0.0643	0.1985	Biotechnology	108 m^3	0.265	0.2505	baseball	804
+2	766 N	0.8927	Chula Vista	rat	0.3002	track & field	0.7193	0.3907	0.3603	Applied Mathematics	1071 m^3	0.8483	0.4907	football	964
+1	279 N	0.6257	Los Angeles	cat	NULL	tennis	0.7043	0.6048	0.5474	Applied Mathematics	847 m^3	0.8184	0.8568	Golf	294
+4	844 N	0.7726	Santa Clarita	rabbit	0.0884	baseball	0.4306	0.5688	0.7267	Computer Game Design	116 m^3	0.5476	0.9179	motor sports	170
+7	996 N	0.3235	Fresno	pig	0.2707	golf	?	0.2305	0.4818	Technology and Information Management	599 m^3	0.0725	0.2045	soccer	304
+5	436 N	0.3433	San Francisco	hamster	0.2359	soccer	0.0317	-0.07	0.8282	Electrical Engineering	290 m^3	0.4506	0.0975	track & field	628
+7	1055 N	0.1737	Long Beach	pig	0.4094	golf	0.8517	0.3758	0.5385	Bioinformatics	675 m^3	0.139	0.1679	soccer	108
+7	869 N	0.2486	San Francisco	dog	0.5232	golf	0.8466	0.2033	0.5862	Bioinformatics	564 m^3	0.0642	0.3501	soccer	204
+2	794 N	1.0062	Chula Vista	rat	0.1431	track & field	0.6471	0.2975	0.2069	STATISTICS	1032 m^3	0.5859	0.5483	badminton	958
+6	79 N	0.1173	N/A	dog	0.482	running	0.3872	0.9406	0.9844	Computational Media	261 m^3	0.2607	0.4772	tennis	733
+7	953 N	0.4056	San Diego	pig	0.4951	golf	1.0414	0.2373	0.5156	Bioinformatics	780 m^3	0.1563	0.4746	Soccer	284
+7	930 N	0.3764	San Diego	bird	0.3188	golf	0.8163	0.2671	0.4925	Bioinformatics	459 m^3	-0.0839	0.1474	soccer	194
+0	721 N	0.4765	Irvine	ferret	0.4038	basketball	0.4456	0.9144	0.1214	Computer Science	916 m^3	0.8812	0.7503	basketball	374
+4	732 N	0.8819	Anaheim	rabbit	0.3541	baseball	0.4267	0.8021	0.5423	Computer Game Design	341 m^3	0.6544	1.0654	volleyball	48
+7	1076 N	0.2246	San Diego	pig	0.3411	badminton	0.9509	0.2518	0.7004	Bioinformatics	771 m^3	0.057	0.2275	soccer	267
+6	107 N	-0.0888	Moreno Valley	dog	0.6157	running	0.3458	0.9128	0.8545	Data Science	116 m^3	0.3326	0.4805	tennis	604
+0	666 N	0.4749	San Bernardino	chicken	0.4887	boxing	0.2656	0.9486	0.0503	Computer Science	712 m^3	0.8221	0.763	volleyball, boxing	330
+0	741 N	0.4719	San Bernardino	ferret	0.4676	tennis	0.3291	0.9333	0.1458	Computer Science	779 m^3	0.9363	0.6452	basketball	391
+7	936 N	0.2869	San Francisco	pig	0.3673	golf	0.9336	0.4053	0.6429	Bioinformatics	601 m^3	0.1475	0.1896	soccer	226
+5	245 N	0.4405	Riverside	hamster	0.2408	soccer	0.1336	0.0283	0.9583	Electrical Engineering	270 m^3	0.4482	0.0004	track & field	593
+1	142 N	0.5919	Fresno	cat	0.7365	baseball	0.8301	0.6979	0.6772	Applied Mathematics	965 m^3	0.9438	0.7619	running	505
+3	326 N	0.1814	Bakersfield	chicken	0.8665	ice hockey	0.1695	0.1253	0.3037	Biotechnology	0 m^3	0.1269	0.279	baseball	972
+8	337 N	0.8199	Modesto	fish	0.6495	football	0.8613	0.5261	0.3822	Human Computer Interaction	336 m^3	0.6924	0.3863	ice hockey	508
+8	209 N	0.8897	Modesto	fish	0.5866	football	0.8915	0.5234	0.3485	Natural Language Processing	443 m^3	0.5746	0.2805	ice hockey	463
+5	595 N	0.1698	riverside	hamster	0.167	soccer	0.2227	0.061	0.8294	Robotics Engineering	268 m^3	0.4882	0.05	soccer	634
+4	782 N	0.658	sANTA cLARITA	rabbit	0.1727	baseball	0.5126	0.7608	0.607	Computer Game Design	205 m^3	0.6017	0.9391	volleyball, boxing	-51
+2	920 N	0.7734	San Jose	rat	0.3685	football	0.5442	0.2606	0.4333	Statistics	976 m^3	0.6564	0.4245	track & field	841
+6	0 N	-0.0231	Moreno Valley	dog	0.7429	volleyball	0.4867	0.8988	0.8424	Bioengineering	350 m^3	0.2597	0.2877	n/a	734
+3	562 N	0.0578	Bakersfield	CHICKEN	0.9705	golf	0.0797	0.1776	0.1774	Bioinformatics	13 m^3	0.1963	0.2527	BASEBALL	752
+5	516 N	0.3109	Santa Ana	hamster	0.3848	soccer	0.1162	0.0332	0.8581	Games and Playable Media	246 m^3	0.4011	0.1495	track & field	741
+7	1220 N	0.2547	Long Beach	BIRD	0.5607	running	0.9493	0.2284	0.4889	Bioinformatics	753 m^3	0.0606	0.2578	soccer	105
+7	1010 N	0.3423	Long Beach	bird	0.4283	golf	1.0504	0.3095	0.4318	Applied Mathematics	541 m^3	0.0365	0.2347	soccer	167
+8	270 N	0.7772	Sacramento	rabbit	0.5816	BADMINTON	0.9057	0.3288	0.4043	Data Science	364 m^3	0.4593	0.2847	ice hockey	479
+2	831 N	1.0089	San Jose	rat	0.1262	track & field	0.4819	0.368	0.3912	Statistics	923 m^3	0.8278	0.5814	badminton	1092
+2	874 N	?	Chula Vista	rat	0.3242	track & field	0.6192	0.2773	0.2942	Statistics	1080 m^3	0.7095	0.4952	football	928
+8	248 N	0.7917	Oakland	reptile	0.5947	soccer	0.7823	0.513	0.4565	Computer Engineering	252 m^3	0.6202	0.2683	ice hockey	596
+1	283 N	0.6446	Los Angeles	cat	0.6984	baseball	0.7859	0.6582	0.743	Applied Mathematics	1048 m^3	0.7571	0.7115	running	331
+5	368 N	0.3217	Riverside	hamster	0.2858	soccer	0.0965	0.0889	0.7429	Electrical Engineering	597 m^3	0.5318	-0.1959	track & field	731
+1	360 N	0.5853	Los Angeles	CAT	0.8916	baseball	0.6129	0.5924	0.7104	Applied Mathematics	985 m^3	0.8031	0.7966	running	355
+2	855 N	0.9623	San Jose	hamster	-0.0192	track & field	0.5331	0.41	0.4616	Statistics	1022 m^3	0.7317	0.4705	football	1026
+3	476 N	0.1168	Bakersfield	chicken	1.1994	ice hockey	-0.084	0.1101	0.1115	Biotechnology	-58 m^3	0.1297	0.3582	baseball	809
+8	235 N	0.9403	n/a	fish	0.9232	football	0.8566	0.3967	0.3708	Natural Language Processing	437 m^3	0.564	0.3309	ice hockey	582
+2	979 N	0.8593	oakland	rat	0.285	track & field	0.6217	0.4857	0.3121	Technology and Information Management	1208 m^3	0.6378	NULL	baseball	985
+7	826 N	0.3227	Long Beach	pig	0.3595	golf	0.9901	0.3575	0.349	Bioinformatics	573 m^3	0.1202	0.0882	soccer	190
+2	874 N	0.9098	San Jose	rat	0.0721	track & field	0.5845	0.4398	0.2065	Technology and Information Management	1073 m^3	0.7387	0.4961	badminton	1080
+2	881 N	1.0301	Chula Vista	rat	0.2179	football	0.5226	0.4564	0.2714	Statistics	1094 m^3	0.8037	0.6764	Football	1022
+3	482 N	0.199	Stockton	chicken	0.8795	motor sports	-0.0687	0.065	0.1491	Biotechnology	209 m^3	0.1979	0.0061	baseball	761
+4	674 N	0.7985	Santa Clarita	rabbit	0.0348	baseball	0.4741	0.6886	0.6519	Computer Game Design	120 m^3	0.5782	1.0249	volleyball, boxing	156
+4	769 N	0.7438	Anaheim	rabbit	0.0958	track & field	0.4756	0.7582	0.6395	Computer Game Design	184 m^3	0.5776	0.9136	volleyball	260
+7	1098 N	0.3336	San Bernardino	bird	0.332	golf	0.9462	0.432	0.4951	Bioinformatics	603 m^3	0.0366	0.1764	soccer	213
+7	1051 N	0.0617	Fresno	bird	0.2615	golf	0.9257	0.2695	0.4623	Bioinformatics	434 m^3	-0.0205	0.2834	soccer	241
+7	1032 N	0.3383	lONG bEACH	bird	0.2925	golf	0.8982	0.3183	0.4933	Bioinformatics	644 m^3	0.0655	0.273	soccer	232
+2	1050 N	0.9795	San Jose	rat	0.3273	track & field	0.506	0.4114	0.4205	Statistics	989 m^3	0.7952	0.5765	badminton	962
+2	871 N	0.862	Chula Vista	rat	0.0984	track & field	0.5927	0.4134	0.334	Statistics	973 m^3	0.7412	0.5021	badminton	998
+0	516 N	0.5966	SAN BERNARDINO	bird	0.6082	boxing	0.2323	1.0278	0.0785	Computer Science	939 m^3	0.7691	0.7428	baseball	285
+4	829 N	0.7802	Anaheim	rabbit	-0.0129	baseball	0.3917	0.7171	0.5146	Computer Game Design	75 m^3	0.5624	1.0735	boxing, motor sports	268
+1	324 N	0.716	Los Angeles	cat	0.8901	football	0.8369	0.5482	0.608	applied mathematics	918 m^3	0.8404	1.0307	running	274
+7	1065 N	0.3323	Long Beach	bird	0.4986	volleyball	1.0069	0.4261	0.4642	Bioinformatics	699 m^3	0.0337	0.127	running	232
+7	1216 N	0.349	Fresno	dog	0.6488	golf	0.9327	0.2574	NULL	Bioinformatics	586 m^3	0.1086	0.2231	soccer	324
+2	656 N	0.9356	Chula Vista	rat	0.1201	track & field	0.6465	0.406	0.2111	Computer Science	957 m^3	0.8208	0.5573	baseball	975
+5	392 N	0.2675	Riverside	hamster	0.388	soccer	-0.0013	-0.053	0.9057	Robotics Engineering	388 m^3	0.3496	-0.0018	track & field	824
+4	744 N	0.6979	Stockton	rabbit	0.1016	baseball	0.4583	0.8401	0.6064	Computer Game Design	276 m^3	0.6047	1.0275	motor sports, volleyball	-77
+4	829 N	0.7312	Santa Clarita	rabbit	0.1122	baseball	0.4356	0.6668	0.606	Computer Game Design	128 m^3	0.5336	1.0033	boxing, volleyball	125
+2	751 N	0.9561	San Jose	rat	0.3647	track & field	0.6671	0.3763	0.2318	Technology and Information Management	1138 m^3	0.6771	0.5978	soccer	1174
+4	653 N	0.8039	Anaheim	rabbit	0.1649	baseball	0.4516	0.6998	0.5483	Computer Game Design	412 m^3	0.5963	0.9882	badminton	110
+6	-10 N	0.0233	Moreno Valley	guinea pig	0.6794	running	0.5295	0.8996	0.8314	Bioengineering	261 m^3	0.283	0.5112	tennis	845
+3	262 N	0.1914	Bakersfield	chicken	0.76	motor sports	-0.0035	0.0546	0.1396	Human Computer Interaction	55 m^3	0.2635	0.086	baseball	759
+2	871 N	0.9246	Chula Vista	rat	0.2482	track & field	0.5904	0.348	0.2719	Statistics	857 m^3	0.5892	0.5317	football	1043
+2	911 N	0.9563	Chula Vista	rat	0.1196	boxing	0.742	0.4427	0.3053	Technology and Information Management	1161 m^3	0.6128	0.3207	badminton	867
+3	516 N	0.2798	Bakersfield	chicken	0.8667	ice hockey	-0.0638	0.0722	0.2605	Human Computer Interaction	27 m^3	0.0365	0.2163	baseball	833
+3	472 N	0.2612	Stockton	CHICKEN	0.7958	?	-0.0292	0.0605	0.1376	Human Computer Interaction	108 m^3	0.0437	0.1763	track & field	964
+3	643 N	0.1207	Bakersfield	chicken	0.9798	motor sports	0.0212	0.0725	0.1598	Human Computer Interaction	51 m^3	0.1556	0.2213	volleyball, motor sports	830
+3	486 N	0.136	STOCKTON	chicken	0.8304	motor sports	0.1132	-0.0502	0.1981	hUMAN cOMPUTER iNTERACTION	238 m^3	0.2275	0.3507	baseball	745
+6	261 N	0.0062	Moreno Valley	dog	0.5929	volleyball	0.3368	0.8846	0.7666	Computational Media	103 m^3	0.1568	0.4618	tennis	764
+6	-25 N	0.0581	Oakland	guinea pig	0.7192	volleyball	0.5625	0.804	0.8545	Bioengineering	77 m^3	0.321	0.4671	tennis	774
+0	674 N	0.533	Irvine	ferret	0.5054	basketball	0.2332	0.8733	n/a	Computer Science	716 m^3	0.9338	0.776	basketball	137
+1	198 N	0.766	los angeles	cat	0.7355	tennis	0.6782	0.5678	0.6502	Applied Mathematics	855 m^3	0.8022	0.8481	golf	180
+3	607 N	0.1077	Stockton	chicken	0.8151	badminton	0.1407	0.0963	0.174	HUMAN COMPUTER INTERACTION	129 m^3	0.1532	0.2154	baseball	783
+3	557 N	0.173	Stockton	chicken	0.9584	tennis	0.0883	0.0728	0.2576	Human Computer Interaction	-204 m^3	0.2443	0.2579	baseball	937
+1	267 N	0.6276	Los Angeles	cat	0.8038	motor sports	0.7545	0.6487	0.7145	Bioinformatics	1021 m^3	0.7912	0.917	golf	400
+3	561 N	0.2624	Bakersfield	rat	1.0575	ice hockey	0.0996	0.2029	0.1901	Biotechnology	-175 m^3	0.0452	0.2222	baseball	885
+1	467 N	0.82	Fremont	cat	0.5288	Tennis	0.7736	0.74	0.7096	Bioengineering	957 m^3	0.8285	0.7144	ice hockey	418
+5	401 N	0.348	RIVERSIDE	hamster	0.3803	soccer	0.1579	-0.033	0.8088	Electrical Engineering	231 m^3	0.4216	0.1539	track & field	544
+6	82 N	0.1297	Moreno Valley	fish	0.65	tennis	0.4421	0.9382	0.8354	Bioengineering	197 m^3	0.3336	0.4861	tennis	663
+7	963 N	0.2604	San Diego	pig	0.5321	golf	0.8064	0.2422	0.4276	Bioinformatics	505 m^3	0.1419	0.3606	soccer	183
+6	78 N	-0.0872	Moreno Valley	dog	0.7551	track & field	0.4587	0.8742	0.9314	Bioengineering	349 m^3	0.228	0.4502	tennis	803
+5	467 N	0.4178	Riverside	bird	0.2455	soccer	0.0564	0.072	0.7149	Games and Playable Media	451 m^3	0.4428	0.042	ice hockey	746
+0	715 N	0.4725	San Bernardino	ferret	0.4875	track & field	0.2902	0.9232	0.0314	Computer Science	688 m^3	0.9222	0.844	basketball	160
+7	1010 N	0.2435	Fresno	pig	0.3674	golf	0.881	0.3076	0.534	Bioinformatics	630 m^3	0.0812	0.2618	soccer	275
+8	133 N	0.8937	Los Angeles	fish	0.8078	badminton	0.9389	0.4282	0.6006	Data Science	439 m^3	0.5172	0.3655	ICE HOCKEY	469
+1	301 N	0.6419	Los Angeles	cat	0.8052	TENNIS	0.8566	0.6232	0.657	Applied Mathematics	964 m^3	0.8244	0.7144	running	281
+7	1134 N	0.1416	San Francisco	pig	0.6112	baseball	0.9958	0.2474	0.3858	Data Science	392 m^3	NULL		soccer	167
+5	430 N	0.264	Santa Ana	hamster	0.3599	soccer	0.1502	0.117	0.9602	Robotics Engineering	195 m^3	0.5607	0.1068	track & field	479
+8	234 N	0.8607	Oakland	fish	0.5366	football	0.7052	0.5069	0.385	Data Science	455 m^3	0.4876	0.4439	ice hockey	512
+0	760 N	0.574	Irvine	ferret	0.565	boxing	0.3042	0.9044	0.1141	Applied Mathematics	806 m^3	0.9109	0.6783	basketball	292
+1	521 N	0.8352	Los Angeles	cat	0.8146	tennis	0.7955	0.5976	0.6269	Applied Mathematics	776 m^3	0.8175	0.8059	GOLF	127
+7	1071 N	0.2055	Long Beach	bird	0.478	basketball	0.9512	0.2067	0.6132	Bioinformatics	838 m^3	0.1806	0.3159	soccer	87
+0	739 N	0.4775	Irvine	reptile	0.4903	basketball	0.2289	1.0228	-0.0206	Computer Science	919 m^3	0.806	0.7393	basketball	301
+6	94 N	0.1681	Moreno Valley	guinea pig	0.6471	badminton	0.393	0.8548	0.8506	Bioengineering	173 m^3	0.0893	0.7141	TENNIS	797
+8	115 N	0.8599	aNAHEIM	reptile	0.9869	tennis	0.9491	0.4336	0.4321	Applied Mathematics	535 m^3	0.433	0.4675	ice hockey	470
+0	839 N	0.415	Irvine	ferret	0.58	basketball	0.4086	1.0076	0.0844	Computer Science	679 m^3	1.0246	0.7073	basketball	468
+7	1159 N	0.2708	Fresno	bird	0.3264	golf	0.964	0.4081	0.3207	Bioinformatics	591 m^3	0.2126	0.2209	ice hockey	298
+0	670 N	0.5249	Irvine	ferret	0.4989	soccer	0.2375	0.9613	0.1956	Computer Science	911 m^3	0.9635	0.8103	golf	219
+2	988 N	0.9259	San Jose	bird	0.1915	track & field	0.5358	0.3192	0.2912	Technology and Information Management	975 m^3	0.8117	0.5964	football	859
+1	264 N	0.6813	Los Angeles	cat	0.6309	golf	0.7817	0.7263	0.6927	Applied Mathematics	993 m^3	0.9286	0.6887	running	407
+7	1126 N	0.3077	Anaheim	bird	0.5989	golf	0.9903	0.213	0.5523	Bioinformatics	857 m^3	0.0147	0.2533	soccer	193
+1	393 N	0.7204	LOS ANGELES	cat	0.6371	tennis	0.8823	0.5731	0.7368	Applied Mathematics	1234 m^3	0.91	0.6969	running	389
+8	2 N	0.7656	San Jose	fish	0.6111	badminton	0.8608	0.5749	0.3928	Data Science	570 m^3	0.5214	0.2663	ice hockey	537
+8	-12 N	0.784	Oakland	fish	0.7703	badminton	0.9956	0.4265	0.3209	Data Science	308 m^3	0.4244	0.2896	ice hockey	498
+8	102 N	0.8241	Fremont	dog	0.9574	football	0.862	0.4767	0.3665	Computer Engineering	374 m^3	0.5051	0.449	ice hockey	704
+5	538 N	0.2478	Riverside	hamster	0.3711	football	0.1837	0.0274	0.7643	Games and Playable Media	286 m^3	0.4445	0.3026	track & field	745
+8	154 N	0.7354	Fremont	reptile	0.6101	tennis	1.0621	0.4604	0.4542	Computer Engineering	344 m^3	0.3515	0.4392	basketball	491
+0	632 N	0.6095	Irvine	ferret	0.4799	badminton	0.2793	0.8554	0.1863	Computer Science	807 m^3	N/A	0.6511	basketball	297
+8	-83 N	0.7004	Fremont	fish	0.7158	badminton	0.8025	0.4108	0.4312	Data Science	558 m^3	0.5194	0.3372	ice hockey	618
+5	613 N	0.2272	San Jose	hamster	0.1289	soccer	0.1273	-0.0524	0.8546	Games and Playable Media	392 m^3	0.415	0.0644	track & field	629
+8	154 N	0.7353	Sacramento	fish	0.7007	football	0.9053	0.4166	0.3824	DATA SCIENCE	424 m^3	0.4909	0.3286	ice hockey	517
+4	680 N	0.757	Anaheim	rabbit	0.0158	baseball	0.3147	0.7064	0.6678	Computer Game Design	238 m^3	0.6156	0.9966	motor sports, volleyball	70
+4	872 N	0.7481	Anaheim	rabbit	0.0332	baseball	0.4782	0.6485	0.6636	Computer Game Design	141 m^3	0.5498	0.9438	boxing, motor sports	54
+5	435 N	0.3605	Santa Ana	hamster	0.426	soccer	0.1981	-0.0485	0.7391	Games and Playable Media	249 m^3	0.5222	0.1075	track & field	750
+8	234 N	0.7774	Sacramento	reptile	0.6529	soccer	0.7549	0.5296	0.3607	Data Science	338 m^3	0.5826	0.2602	ice hockey	433
+8	156 N	0.72	Oakland	fish	0.8526	football	0.762	0.566	0.5423	Natural Language Processing	713 m^3	0.5959	0.3842	ice hockey	481
+3	454 N	0.2622	Modesto	chicken	0.9597	motor sports	0.0093	0.0492	0.1894	Biotechnology	-63 m^3	0.1576	0.3327	baseball	1055
+6	120 N	0.0004	Moreno Valley	dog	0.3816	volleyball	0.4155	0.8872	0.8985	Bioengineering	99 m^3	0.2405	0.3651	tennis	911
+4	614 N	0.7091	Santa Clarita	rabbit	0.1344	baseball	0.4231	0.7356	0.4352	Computer Game Design	232 m^3	0.6195	0.944	VOLLEYBALL, BOXING	158
+0	775 N	0.5811	Irvine	ferret	0.4263	boxing	0.2681	0.8811	0.1014	Computer Science	904 m^3	0.7977	0.7525	basketball	211
+0	770 N	0.509	Irvine	ferret	0.5327	running	0.3812	0.9924	0.2852	Computer Science	890 m^3	0.7798	0.7364	basketball	276
+5	288 N	0.4099	Riverside	hamster	0.2396	Soccer	0.1706	0.1414	0.747	Robotics Engineering	302 m^3	0.3752	0.075	track & field	608
+4	725 N	0.8526	Santa Clarita	rabbit	0.1066	baseball	0.3942	0.7132	0.4841	Electrical Engineering	275 m^3	0.6376	1.0271	motor sports	2
+7	1132 N	0.2229	San Francisco	pig	0.2963	golf	0.914	0.388	0.551	Bioinformatics	515 m^3	0.0786	0.1859	soccer	61
+1	278 N	0.7205	Los Angeles	cat	0.7579	tennis	0.7956	0.6762	0.6154	Applied Mathematics	752 m^3	0.7779	0.6714	golf	393
+6	62 N	0.0231	Moreno Valley	dog	0.7368	running	0.4938	0.6766	0.855	Computational Media	198 m^3	0.2799	0.3985	tennis	670
+2	999 N	0.78		rat	0.1355	track & field	0.6077	0.2974	0.3165	Technology and Information Management	1054 m^3	0.8019	0.4965	football	843
+6	107 N	0.131	Moreno Valley	guinea pig	0.8869	running	0.2397	0.9691	0.9441	Bioengineering	76 m^3	0.258	0.4723	ice hockey	834
+5	528 N	0.3623	Riverside	hamster	0.3192	soccer	0.1419	-0.0403	0.8121	Robotics Engineering	249 m^3	0.3873	0.1827	track & field	701
+0	599 N	0.4419	Irvine	ferret	0.4687	basketball	0.2408	1.0519	0.0636	Computer Science	756 m^3	0.9561	0.7445	basketball	465
+1	277 N	0.5625	Los Angeles	cat	0.9108	tennis	0.7945	0.685	0.5224	Applied Mathematics	900 m^3	0.8418	0.6818	golf	426
+5	19 N	0.2018	Modesto	hamster	0.2523	soccer	0.0499	0.0076	0.8031	Electrical Engineering	290 m^3	0.351	-0.0883	track & field	728
+3	649 N	0.1941	San Jose	chicken	0.8218	ice hockey	0.0627	0.1576	0.1779	Human Computer Interaction	5 m^3	0.1457	0.2346	baseball	814
+8	360 N	0.7777	Modesto	reptile	0.6924	badminton	0.8796	0.5909	0.5919	Data Science	522 m^3	0.4726	0.3098	ice hockey	554
+6	101 N	0.0642	Moreno Valley	dog	0.6178	tennis	0.3326	0.8832	0.7317	Bioengineering	-66 m^3	0.3418	0.4663	tennis	854
+2	944 N	0.9444	Chula Vista	rat	0.2381	track & field	0.5538	0.3029	0.2667	Technology and Information Management	935 m^3	0.7053	0.5361	badminton	952
+2	1014 N	0.9205	Chula Vista	rat	0.228	track & field	0.6156	0.4194	0.273	Technology and Information Management	1161 m^3	0.7227	0.6429	badminton	892
+4	685 N	0.7285	Anaheim	rabbit	0.2537	baseball	0.5626	0.5484	0.4648	Computer Game Design	297 m^3	0.5345	0.999	boxing, volleyball	137
+4	603 N	0.8195	Anaheim	dog	0.1161	baseball	0.5118	0.6751	0.4855	Computer Game Design	257 m^3	0.6149	1.1481	boxing	117
+2	877 N	0.8241	San Jose	rat	0.1667	track & field	0.6616	0.3897	0.3657	Technology and Information Management	1062 m^3	0.6975	0.5613	football	924
+6	193 N	0.1286	Moreno Valley	guinea pig	0.6894	volleyball	0.4773	0.8406	1.0377	Bioengineering	116 m^3	0.1844	0.4658	tennis	890
+2	840 N	0.9787	Anaheim	rat	0.1994	track & field	0.6648	0.3964	0.2449	Technology and Information Management	902 m^3	0.7889	0.5021	football	941
+7	884 N	0.2465	Long Beach	bird	0.1846	GOLF	0.9035	0.3577	0.459	bioinformatics	837 m^3	0.2064	N/A	soccer	282
+4	838 N	0.8014	Anaheim	rabbit	-0.0101	BASEBALL	0.4396	0.6199		Computer Game Design	117 m^3	0.4723	1.1322	boxing	96
+8	18 N	0.7533	Sacramento	REPTILE	0.7397	badminton	0.8959	0.4998	0.2429	Data Science	401 m^3	0.6167	0.3032	ice hockey	588
+3	409 N	0.3018	Chula Vista	chicken	0.9698	motor sports	0.1844	0.0089	0.1207	Biotechnology	-5 m^3	0.0387	0.2641	baseball	969
+0	492 N	0.5735	Santa Ana	ferret	0.6965	basketball	0.2138	0.8684	0.2053	Computer Science	802 m^3	0.8474	0.7948	basketball	295
+1	321 N	0.6063	Los Angeles	cat	0.6607	tennis	0.7649	0.6031	0.7153	Applied Mathematics	738 m^3	0.7683	0.862	running	446
+5	142 N	0.3508	Riverside	hamster	0.2094	track & field	0.0266	-0.0295	0.8174	Electrical Engineering	105 m^3	0.4197	0.1401	track & field	670
+0	708 N	0.4823	Fresno	ferret	0.3451	boxing	0.2496	0.8826	0.1396	Computer Science	810 m^3	1.005	0.7375	basketball	196
+7	1037 N	0.2233	Fresno	bird	0.2768	golf	1.0995	0.2518	0.5588	Bioinformatics	765 m^3	0.0605	0.1915	soccer	313
+7	1042 N	0.2243	Fresno	fish	0.4973	golf	0.85	0.2627	0.4364	Bioinformatics	626 m^3	0.2016	0.2372	soccer	387
+8	36 N	0.8579	SACRAMENTO	reptile	0.8099	football	0.8145	0.4465	0.3419	Computer Engineering	295 m^3	0.6049	0.3742	ice hockey	435
+6	25 N	0.0682	Fremont	dog	0.7316	volleyball	0.4109	0.962	1.0043	Bioengineering	222 m^3	0.2405	0.4192	tennis	832
+5	529 N	0.2689	n/a	hamster	0.1443	track & field	0.2593	-0.0105	0.9196	Electrical Engineering	346 m^3	0.4676	-0.0322	track & field	682
+6	101 N	0.1162	Moreno Valley	NULL	0.7442	volleyball	0.4244	0.9322	0.7236	Computational Media	135 m^3	0.2318	0.4981	tennis	840
+8	222 N	0.8034	Fremont	fish	0.6084	tennis	0.8782	0.551	0.4325	Computer Engineering	470 m^3	0.5865	0.4037	ice hockey	516
+4	945 N	0.8298	Anaheim	rabbit	0.0334	baseball	0.476	0.7795	0.6594	Computer Game Design	304 m^3	0.5392	0.9782	boxing	178
+1	257 N	0.7275	Los Angeles	chicken	0.8544	football	0.686	0.6479	0.6082	Applied Mathematics	1022 m^3	0.8845	0.8902	running	321
+4	646 N	0.6343	Anaheim	RABBIT	0.1151	baseball	0.3748	0.6672	0.6318	Computer Game Design	285 m^3	0.6302	0.9569	boxing, volleyball	154
+0	790 N	0.5114	Irvine	ferret	0.4018	boxing	0.3065	1.087	-0.0246	Computer Science	732 m^3	1.0784	0.7486	basketball	318
+3	711 N	0.2386	Stockton	chicken	0.9716	running	-0.0646	0.1514	0.2724	Human Computer Interaction		0.0668	0.2	baseball	839
+6	-17 N	0.0909	Moreno Valley	dog	0.6674	baseball	0.5745	0.692	0.935	Bioengineering	280 m^3	0.2431	0.4274	tennis	671
+0	799 N	0.5311	Irvine	ferret	0.4655	boxing	0.2377	0.9229	0.1062	Computer Science	941 m^3	0.9567	0.6206	basketball	496
+8	-170 N	0.7152	Modesto	reptile	0.7297	boxing	0.9898	0.4454	0.47	Natural Language Processing	257 m^3	0.5926	0.3188	ice hockey	608
+0	722 N	0.4473	Irvine	ferret	0.5461	boxing	0.3581	0.9297	0.03	Computer Science	666 m^3	1.0283	0.6422	basketball	257
+2	943 N	1.0143	Chula Vista	rat	0.0024	track & field	0.6254	0.3719	0.4034	Statistics	1109 m^3	0.8052	0.6677	badminton	1033
+2	898 N	0.9919	San Jose	pig	0.3137	track & field	0.5817	0.4216	0.3278	Technology and Information Management	865 m^3	0.7808	0.4188	basketball	1070
+1	278 N	0.4973	Los Angeles	cat	0.9228	tennis	0.7595	0.5882	0.6552	Technology and Information Management	696 m^3	0.8194	0.8116	golf	220
+3	n/a	0.2073	Stockton	chicken	0.8154	motor sports	0.0522	0.1064	0.1667	Human Computer Interaction	8 m^3	0.1719	0.2687	baseball	844
+7	873 N	0.3136	San Diego	bird	0.4993	golf	0.8627	0.4007	0.3848	Bioinformatics	757 m^3	0.1327	0.1661	soccer	139
+4	659 N	0.7443	Santa Clarita	rabbit	0.0221	baseball	0.5719	0.7474	0.4843	Computer Game Design	249 m^3	0.5237	0.8732	volleyball	138
+6	197 N	0.0367	Moreno Valley	dog	0.6194	track & field	0.3988	0.8299	0.8631	Bioengineering	94 m^3	0.1052	0.4376	golf	980
+8	247 N	0.7636	Sacramento	reptile	0.768	football	0.9128	0.4274	0.5351	Computer Engineering	418 m^3	0.4826	0.3474	ice hockey	359
+7	1078 N	0.3996	Fresno	bird	0.5263	golf	0.8106	0.4019	0.535	Bioinformatics	560 m^3	0.0709	0.2268	SOCCER	354
+0	701 N	0.5704	Irvine	ferret	0.5678	boxing	0.2383	1.0771	0.134	computer science	817 m^3	0.9166	0.6739	ice hockey	276
+5	444 N	0.3697	Riverside	hamster	0.1019	football	0.2291	N/A	0.8994	Robotics Engineering	457 m^3	0.4023	-0.0023	track & field	655
+8	71 N	0.7334	Modesto	fish	0.7774	football	0.8788	0.5276	0.4296	Data Science	428 m^3	0.5083	0.334	ice hockey	617
+3	371 N	0.2199	Bakersfield	chicken	0.9387	ice hockey	0.1425	0.0157	0.1745	Biotechnology	165 m^3	0.1905	0.0501	Baseball	759
+4	741 N	0.7913	Santa Clarita	rabbit	-0.0661	baseball	0.322	0.7678	0.5476	Computer Game Design	288 m^3	0.6283	0.974	volleyball	129
+4	1091 N	0.7926	Chula Vista	rabbit	0.2115	baseball	0.4529	0.6374	0.6343	Computer Game Design	402 m^3	0.5001	0.9508	volleyball, boxing	75
+5	326 N	0.3672	Riverside	hamster	0.4686	soccer	0.2542	0.0465	0.8226	ROBOTICS ENGINEERING	468 m^3	0.3925	0.1011	basketball	821
+5	291 N	0.3614	Riverside	hamster	0.1838	soccer	0.1751	0.0429	0.802	Games and Playable Media	206 m^3	0.4381	0.094	ice hockey	779
+0	763 N	0.4837	San Bernardino	ferret	0.5422	basketball	0.3273	1.0098	0.0404	Computer Science	678 m^3	0.7658	0.5903	basketball	468
+4	797 N	0.7622	Santa Clarita	rabbit	0.2258	baseball	0.4463	0.7015	0.6136	Computer Game Design	497 m^3	0.7195	0.8797	MOTOR SPORTS, BOXING	257
+6	23 N	-0.0461	Riverside	dog	0.6905	badminton	0.3368	0.7849	0.9492	Bioengineering	63 m^3	0.1792	0.5625	tennis	706
+4	684 N	0.7157	Santa Clarita	rabbit	-0.1638	baseball	0.3667	0.7506	0.5632	Computer Game Design	215 m^3	0.5132	0.9875	motor sports, boxing	82
+5	478 N	0.2994	Riverside	chicken	0.3524	soccer	0.1823	0.0052	0.8906	Robotics Engineering	228 m^3	0.5759	0.078	track & field	686
+8	69 N	1.0029	Sacramento	rat	0.8773	badminton	0.882	0.4007	0.4472	Computer Engineering	306 m^3	0.7057	0.2484	ice hockey	544
+1	237 N	0.6555	Anaheim	cat	0.8892	tennis	0.8244	0.5972	0.6616	Applied Mathematics	666 m^3	0.8092	0.8254	running	260
+8	-89 N	?	Fremont	fish	0.6601	tennis	0.8486	0.4769	0.4545	Computer Engineering	476 m^3	0.5413	0.4054	ice hockey	518
+8	63 N	0.7383	Oakland	fish	0.5894	football	0.817	0.5198	0.3574	Natural Language Processing	395 m^3	0.5109	0.4024	ice hockey	510
+7	1060 N	0.3377	San Francisco	bird	0.5206	golf	0.8447	0.3411	0.5637	Bioinformatics	603 m^3	0.143	0.2281	soccer	192
+5	230 N	0.289	Santa Ana	hamster	0.3962	soccer	0.0323	0.0901	0.9519	Games and Playable Media	369 m^3	0.3802	-0.0703	track & field	677
+1	321 N	0.614	Los Angeles	cat	0.7632	tennis	NULL	0.586	0.6881	Applied Mathematics	899 m^3	0.7453	0.9109	golf	325
+1	604 N	0.6239	Los Angeles	cat	0.6349	tennis	0.7868	0.6423	0.6441	Applied Mathematics	711 m^3	0.8283	0.8797	golf	331
+6	123 N	0.1394	Moreno Valley	dog	0.6826	basketball	0.5427	0.8791	0.9159	Computational Media	146 m^3	0.2328	0.4864	tennis	895
+2	968 N	1.0487	San Jose	rat	0.2329	basketball	0.5693	0.4155	0.3317	Statistics	1119 m^3	0.6624	0.5331	badminton	1065
+5	370 N	0.3453	Santa Ana	hamster	0.1968	soccer	0.1312	0.0905	0.6559	Electrical Engineering	582 m^3	0.4831	-0.0111	track & field	362
+3	619 N	0.2327	Bakersfield	chicken	0.9909	ice hockey	-0.0082	0.1013	None	Human Computer Interaction	158 m^3	0.1671	0.1831	baseball	985
+2	1072 N	0.8785	San Jose	rat	0.073	track & field	0.625	0.4294	0.352	Technology and Information Management	1031 m^3	0.8901	0.6166	football	1045
+4	639 N	0.9098	Anaheim	rabbit	0.0067	baseball	0.4193	0.8378	0.5314	Computer Game Design	264 m^3	0.5409	0.9323	boxing	2
+8	239 N	0.8281	Oakland	NULL	0.6754	football	0.8949	0.5677	0.4214	Computer Engineering	633 m^3	0.395	0.3781	baseball	559
+1	402 N	0.5053	Los Angeles	cat	0.7204	tennis	0.7575	0.7023	0.8067	aPPLIED mATHEMATICS	1008 m^3	0.825	0.7385	running	390
+8	7 N	0.7246	Oakland	reptile	0.7327	football	0.7778	0.5487		Computer Engineering	531 m^3	0.5241	0.575	baseball	667
+1	124 N	0.6434	Los Angeles	cat	0.6904	tennis	0.6774	0.545	0.6428	Applied Mathematics	1023 m^3	0.7991	0.8551	running	242
+8	286 N	0.6959	Santa Clarita	fish	0.7213	football	0.7869	0.5521	0.4147	Natural Language Processing	344 m^3	0.5221	0.3191	badminton	494
+3	336 N	0.1612	Bakersfield	chicken	0.7422	ice hockey	0.0996	0.2561	0.2893	Biotechnology	39 m^3	-0.0114	0.0649	baseball	826
+0	800 N	0.5798	Irvine	ferret	0.602	basketball	0.3141	0.9368	0.0922	Computer Science	696 m^3	0.8796	0.7334	basketball	312
+3	523 N	0.1569	Bakersfield	rabbit	1.0178	soccer	0.0131	0.1718	NULL	Biotechnology	107 m^3	0.0933	0.1044	baseball	915
+1	226 N	0.6682	Los Angeles	cat	0.8795	soccer	0.8366	0.516	0.589	Applied Mathematics	1002 m^3	0.8121	0.9905	golf	385
+7	976 N	0.3097	San Francisco	BIRD	0.4522	golf	0.9484	0.4038	0.4706	Bioinformatics	597 m^3	-0.0031	0.1012	ice hockey	367
+7	1057 N	0.2239	San Francisco	pig	0.4757	golf	1.0207	0.2398	0.5711	Bioinformatics	486 m^3	0.0751	0.1583	soccer	171
+7	938 N	0.1526	San Francisco	bird	0.4007	baseball	0.932	0.2885	0.4689	Bioinformatics	647 m^3	0.0698	0.254	BASKETBALL	290
+0	827 N	0.5003	irvine	ferret	0.63	soccer	0.3442	0.9272	0.2016	Computational Media	639 m^3	0.8613	0.8171	basketball	287
+4	592 N	0.7253	Santa Clarita	rabbit	-0.0338	baseball	0.6239	0.813	0.6307	Computer Game Design	246 m^3	0.7154	0.9084	motor sports, volleyball	89
+0	769 N	0.4576	San Bernardino	ferret	0.6429	boxing	0.2223	0.9465	0.0492	Computer Science	937 m^3	0.8239	0.6954	basketball	278
+2	843 N	0.9387	San Jose	rat	0.3003	soccer	0.5679	0.4409	0.3461	Statistics	1171 m^3	0.7917	0.5679	badminton	1126
+5	215 N	0.2627	Santa Ana	hamster	0.3297	soccer	0.2467	0.0318	0.8616	Robotics Engineering	373 m^3	0.4923	-0.0608	track & field	565
+5	620 N	0.33	Santa Ana	hamster	0.4221	tennis	0.1915	-0.0549	0.8282	Robotics Engineering	204 m^3	0.4771	0.0668	baseball	440
+2	872 N	0.91	san jose	rat	0.0843	track & field	0.623	0.4768	0.37	Technology and Information Management	NULL	0.7268	0.4628	football	992
+7	940 N	0.2574	San Diego	pig	0.4295	golf	0.8698	0.2984	0.4163	Bioinformatics	631 m^3	0.1453	0.2065	soccer	288
+1	175 N	0.7728	Los Angeles	cat	0.8505	tennis	0.6171	0.6479	0.7973	Applied Mathematics	843 m^3	0.7696	0.8696	baseball	224
+1	189 N	0.6256	Los Angeles	cat	0.8103	tennis	0.6625	0.7195	0.6305	Applied Mathematics	1169 m^3	0.778	0.8195	golf	467
+8	283 N	0.7111	Oakland	reptile	0.7527	BADMINTON	0.9397	0.414	0.506	Natural Language Processing	387 m^3	0.4943	0.4816	ice hockey	501
+3	476 N	0.2144	Stockton	chicken	1.0283	ice hockey	0.0787	0.1244	0.1317	Human Computer Interaction	-125 m^3	0.049	0.236	baseball	1050
+7	990 N	0.3312	Fresno	bird	0.543	volleyball	0.903	0.4089	0.5542	Bioinformatics	597 m^3	0.0836	0.154	soccer	275
+6	115 N	0.1067	Moreno Valley	guinea pig	0.4621	volleyball	NULL	0.8889	0.7891	Computational Media	113 m^3	0.1238	0.5972	baseball	904
+6	262 N	0.2298	Moreno Valley	dog	0.5691	basketball	0.4269	1.0231	0.9644	Computational Media	75 m^3	0.315	0.3253	tennis	893
+0	694 N	0.5952	Irvine	ferret	0.4216	basketball	0.3825	0.865	0.0771	Computer Science	855 m^3	0.9071	0.6494	basketball	159
+6	218 N	0.0618	Moreno Valley	guinea pig	0.7286	running	0.5333	0.8837	0.9451	Computational Media	120 m^3	0.2104	0.4994	track & field	865
+5	326 N	0.2781	Santa Ana	hamster	0.3284	soccer	0.1693	0.2037	0.7716	Games and Playable Media	296 m^3	0.4175	0.0403	track & field	686
+0	624 N	0.5633	Irvine	ferret	0.4091	basketball	0.4424	0.9213	0.1866	Statistics	744 m^3	0.8681	0.4831	baseball	248
+0	564 N	0.5557	San Bernardino	ferret	0.5854	boxing	0.2014	0.9276	0.1376	COMPUTER SCIENCE	807 m^3	0.8945	0.6873	basketball	302
+6	142 N	0.0474	Moreno Valley	GUINEA PIG	0.5378	running	0.3875	0.8088	0.9535	Computational Media	144 m^3	0.2665	0.6338	tennis	1052
+4	599 N	0.7289	Santa Clarita	rabbit	-0.095	soccer	n/a	0.6746	0.6343	Computer Game Design	363 m^3	0.5366	0.9702	motor sports, boxing	-198
+0	675 N	0.4038	Irvine	ferret	0.5349	basketball	0.252	0.8236	-0.0023	Computer Science	757 m^3	0.9629	0.6747	basketball	242
+1	270 N	0.7037	Los Angeles	cat	0.8492	tennis	0.7716	0.602	0.7011	Applied Mathematics	n/a	0.7239	0.9273	golf	463
+7	893 N	0.2677	Long Beach	pig	0.2954	golf	1.0715	0.2374	0.3976	None	490 m^3	0.0497	0.1436	soccer	289
+5	443 N	0.2208	Riverside	hamster	0.3216	SOCCER	0.1668	0.099	0.8653	Robotics Engineering	373 m^3	0.4484	0.0104	track & field	627
+6	193 N	0.0353	Moreno Valley	dog	0.6176	volleyball	0.4067	0.9234	1.0115	Computational Media	248 m^3	0.4074	0.6345	tennis	715
+8	127 N	0.708	Modesto	reptile	0.87	football	0.9237	0.4434	0.3931	Natural Language Processing	461 m^3	0.6036	0.1954	ice hockey	409
+2	798 N	0.9409	San Jose	Rat	0.2086	baseball	0.4503	0.26	0.3091	Technology and Information Management	998 m^3	0.7394	0.7509	football	1094
+5	471 N	0.3257	Riverside	hamster	-0.0266	soccer	0.0959	0.0326	0.682	Robotics Engineering	337 m^3	0.5363	0.0334	track & field	874
+7	1133 N	0.2813	Long Beach	bird	0.5321	golf	0.8594	0.3817	0.542	Bioinformatics	663 m^3	0.2388	0.2455	Soccer	203
+3	533 N	0.2346	Stockton	chicken	0.9643	ice hockey	-0.0118	0.1543	0.281	Human Computer Interaction	155 m^3	0.1231	0.1417	baseball	N/A
+4	766 N	0.7383	Anaheim	rabbit	0.0835	baseball	0.5063	0.778	0.4815	Computer Game Design	167 m^3	0.4794	0.9743	tennis	67
+1	387 N	0.6316	Los Angeles	None	0.6964	tennis	0.8147	0.5431	0.6833	Applied Mathematics	969 m^3	1.0123	0.8186	motor sports, boxing	328
+6	60 N	0.089	Moreno Valley	guinea pig	0.5034	volleyball	0.4097	1.0555	0.9227	Computational Media	-65 m^3	0.2162	?	tennis	600
+6	-32 N	-0.004	Fresno	guinea pig	0.7198	golf	0.3998	0.9142	0.8286	Computational Media	118 m^3	0.3628	0.4815	tennis	615
+5	426 N	0.4349	Santa Ana	hamster	0.4092	soccer	0.1218	-0.0495	0.8637	Games and Playable Media	478 m^3	0.3816	0.0785	track & field	580
+0	582 N	0.6068	Irvine	ferret	0.6011	basketball	0.0809	1.0219	0.1846	Computer Science	690 m^3	0.9105	0.7256	basketball	253
+2	1096 N	0.9828	San Jose	cat	0.0096	track & field	0.6206	0.3479	0.268	statistics	1118 m^3	0.7927	0.5318	badminton	905
+5	487 N	0.3868	Moreno Valley	hamster	0.4824	soccer	-0.0208	-0.0317	0.9941	Robotics Engineering	315 m^3	0.446	0.1682	track & field	709
+1	555 N	0.7354	Los Angeles	cat	0.5922	baseball	0.8681	0.7264	0.7123	Applied Mathematics	971 m^3	0.7371	0.7365	golf	426
+1	183 N	0.7543	Los Angeles	cat	0.7637	track & field	0.8401	0.5114	0.8692	Applied Mathematics	1135 m^3	0.9259	0.8298	running	348
+0	803 N	0.4938	Irvine	ferret	0.4021	boxing	0.2971	None	0.182	Computer Science	951 m^3	0.9574	0.6464	basketball	299
+1	503 N	0.6323	Los Angeles	cat	0.9833	tennis	0.7914	0.5614	0.6685	Applied Mathematics	1035 m^3	0.8052	0.815	golf	405
+2	716 N	0.8983	San Jose	rat	NULL	football	0.425	0.4882	0.3577	Technology and Information Management	1188 m^3	0.6409	0.5588	football	1044
+4	598 N	0.8085	Santa Clarita	rabbit	-0.0334	golf	0.5594	0.7724	0.5526	bioengineering	119 m^3	0.4968	0.8253	basketball	72
+5	345 N	0.388	Riverside	hamster	0.3779	soccer	0.0363	0.0581	0.8371	Games and Playable Media	382 m^3	0.3741	0.0525	track & field	560
+6	189 N	0.0053	Moreno Valley	guinea pig	NULL	soccer	0.3409	0.8925	0.9519	Computational Media	147 m^3	0.1359	0.5565	ice hockey	788
+6	329 N	0.1226	Moreno Valley	guinea pig	0.5953	volleyball	0.3437	0.9563	0.9406	Bioengineering	204 m^3	0.2417	0.4653	tennis	668
+5	461 N	0.2753	Santa Ana	hamster	0.1327	soccer	0.2718	0.0164	0.8965	Robotics Engineering	281 m^3	0.4961	0.1615	running	618
+6	270 N	-0.148	Moreno Valley	dog	0.5526	running	0.5094	0.9475	0.8387	Computational Media	215 m^3	0.1335	0.4414	tennis	778
+0	726 N	0.6312	Irvine	ferret	0.5862	boxing	0.283	0.9566	0.0622	Computer Science	874 m^3	1.0117	0.8038	tennis	307
+1	313 N	0.6225	Los Angeles	cat	0.7535	badminton	0.788	0.6087	0.7831	Applied Mathematics	850 m^3	0.8699	0.7773	running	361
+8	197 N	0.8325	Fremont	reptile	0.9	football	0.949	0.5177	0.329	Natural Language Processing	451 m^3	0.387	0.4002	ice hockey	629
+0	494 N	0.5688	Irvine	ferret	0.5751	golf	0.4659	0.8268	0.2867	Technology and Information Management	924 m^3	0.8641	0.666	basketball	283
+1	302 N	0.6752	Los Angeles	cat	0.8024	tennis	0.8804	0.6003	0.7836	Applied Mathematics	707 m^3	0.7714	0.7593	golf	292
+5	366 N	0.3095	Riverside	pig	0.2439	baseball	0.3005	-0.0885	0.8277	Electrical Engineering	269 m^3	0.4344	0.1771	track & field	680
+1	383 N	0.6792	Los Angeles	cat	0.8171	golf	0.642	0.6935	0.6604	Applied Mathematics	880 m^3	0.7736	0.9132	running	599
+3	549 N	0.2533	Bakersfield	chicken	0.9248	motor sports	-0.0938	0.2523	0.2347	Human Computer Interaction	25 m^3	0.2633	0.3481	baseball	835
+7	926 N	0.1983	Long Beach	bird	0.3835	golf	0.859	0.2989	n/a	Bioinformatics	665 m^3	0.1203	0.1701	soccer	197
+6	-43 N	0.1997	Los Angeles	guinea pig	0.71	running	0.3639	0.8281	1.0077	Bioengineering	178 m^3	0.2874	0.3707	boxing, volleyball	674
+2	885 N	0.959	Chula Vista	rat	-0.1306	badminton	0.5956	0.3869	0.3805	Technology and Information Management	1011 m^3	0.7647	0.6117	baseball	1081
+3	480 N	0.189	Stockton	chicken	0.992	motor sports	0.0673	0.043	0.0192	Electrical Engineering	134 m^3	0.179	0.18	baseball	890
+4	651 N	0.6494	Anaheim	hamster	0.0469	baseball	0.455	0.7354	0.6221	Games and Playable Media	149 m^3	0.4988	1.0034	boxing, motor sports	173
+1	297 N	0.6816	Los Angeles	cat	0.6736	tennis	0.6948	0.5497	0.7563	Applied Mathematics	904 m^3	0.8872	0.9077	golf	367
+5	454 N	0.3874	Fresno	hamster	0.2965	basketball	0.3085	-0.0181	0.758	Electrical Engineering	288 m^3	0.4856	0.0809	golf	527
+2	1066 N	0.8853	Chula Vista	rat	0.1929	soccer	0.6612	0.2871	0.3764	Technology and Information Management	1167 m^3	0.8287	0.7568	soccer	994
+4	659 N	0.8558	Anaheim	rabbit	0.0085	baseball	0.2919	0.8014	0.6513	Computer Game Design	384 m^3	0.5441	1.0906	motor sports, volleyball	121
+7	808 N	0.2178	Long Beach	pig	0.4174	golf	0.9563	0.2915	0.4158	Bioinformatics	647 m^3	0.0981	0.4007	soccer	200
+1	243 N	0.6761	Los Angeles	cat	0.7981	tennis	0.7164	0.6386	0.7389	Applied Mathematics	769 m^3	0.8848	0.7929	golf	149
+8	154 N	0.8862	Oakland	fish	0.7579	N/A	0.9615	0.3962	0.2716	Computer Engineering	464 m^3	0.591	0.3778	ice hockey	644
+6	202 N	-0.0159	Riverside	dog	0.5844	VOLLEYBALL	0.4313	0.8218	0.7856	Computational Media	148 m^3	0.3025	0.5485	tennis	916
+3	594 N	0.2129	Bakersfield	ferret	1.0339	motor sports	0.0232	0.1304	0.2957	Human Computer Interaction	-117 m^3	0.1948	0.1814	baseball	1048
+6	44 N	0.0762	Moreno Valley	dog	0.6591	running	0.3155	0.8426	0.931	Bioengineering	473 m^3	0.2425	0.3143	tennis	826
+8	59 N	0.6573	Fremont	reptile	0.7135	football	0.8697	0.4579	0.4381	Data Science	334 m^3	0.3878	0.3218	football	541
+2	762 N	0.8468	Chula Vista	rat	0.0782	track & field	0.5366	0.4498	0.2499	Statistics	883 m^3	0.7509	0.8136	badminton	963
+8	352 N	0.8777	Sacramento	fish	0.6782	BADMINTON	0.8347	0.4906	0.3299	Computer Engineering	500 m^3	0.5961	0.4601	ice hockey	501
+2	1101 N	n/a	Chula Vista	rat	0.2844	track & field	0.557	0.341	0.254	Technology and Information Management	1026 m^3	0.6537	0.5206	football	1071
+7	930 N	0.2487	Long Beach	pig	0.5189	golf	1.0549	n/a	0.4229	Bioinformatics	539 m^3	0.0632	0.2571	soccer	236
+5	388 N	0.4068	Riverside	hamster	0.5548	soccer	0.3062	0.003	0.7899	Computer Game Design	408 m^3	0.36	-0.0153	track & field	821
+6	222 N	0.0208	Fremont	dog	0.5347	volleyball	0.382	0.7868	0.6744	Bioengineering	230 m^3	0.2107	0.4512	tennis	769
+0	528 N	0.5037	IRVINE	FERRET	0.6323	boxing	0.2606	0.9744	0.0121	Computer Science	800 m^3	0.854	0.8097	basketball	225
+0	655 N	0.6155	San Bernardino	ferret	0.6471	basketball	0.2417	0.8639	0.0549	Computer Science	833 m^3	0.9373	0.7179	basketball	305
+1	464 N	0.6816	Los Angeles	cat	0.7185	tennis	0.717	0.5752	0.8058	Applied Mathematics	937 m^3	0.9437	0.8765	golf	376
+0	690 N	0.5795	Irvine	ferret	0.4838	basketball	0.303	0.9878	0.1109	Computer Science	817 m^3	0.7846	0.8575	basketball	337
+8	-20 N	0.8251	Oakland	reptile	0.6097	badminton	0.998	0.4931	0.4295	Data Science	286 m^3	0.4367	0.4	ice hockey	582
+3	534 N	0.2134	Bakersfield	chicken	0.8915	ice hockey	0.1114	0.0226	0.1581	Biotechnology	-33 m^3	0.2565	0.1328	baseball	878
+8	30 N	0.8225	Sacramento	reptile	0.8914	football	0.9391	0.4045	0.4249	Computer Game Design	528 m^3	0.5359	0.2839	ice hockey	553
+6	203 N	0.1202	Moreno Valley	dog	0.7352	volleyball	0.4467	0.9039	0.8266	Bioengineering	77 m^3	0.2005	0.3751	tennis	726
+8	-4 N	0.798	Fremont	fish	0.6874	golf	0.9397	0.4508	0.3336	Data Science	515 m^3	0.4356	0.4766	ice hockey	575
+0	652 N	0.6531	San Bernardino	ferret	0.4084	boxing	0.3063	0.9114	0.0786	Computer Science	797 m^3	0.9001	0.7199	basketball	295
+6	353 N	-0.1195	Moreno Valley	dog	0.6291	running	0.5524	0.8392	0.8627	Bioengineering	226 m^3	0.2997	0.2263	tennis	736
+0	460 N	0.6823	San Bernardino	chicken	0.4969	basketball	0.2989	0.9354	0.1908	Computer Science	692 m^3	0.8694	0.666	basketball	577
+0	693 N	0.5767	Los Angeles	ferret	0.8174	basketball	0.1171	0.9071	0.0558	Computer Science	832 m^3	0.8603	0.8313	basketball	231
+5	375 N	0.3583	Riverside	hamster	0.215	soccer	0.1322	-0.0244	0.9238	Electrical Engineering	381 m^3	0.4337	0.071	track & field	690
+1	280 N	0.7044	Los Angeles	cat	0.822	tennis	0.7598	0.6023	0.7382	Applied Mathematics	742 m^3	0.5804	0.8327	running	459
+1	246 N	0.5919	Los Angeles	ferret	0.9406	tennis	0.7544	0.6002	0.6625	Applied Mathematics	?	0.7999	0.737	golf	371
+0	790 N	0.5458	San Bernardino	ferret	0.4879	basketball	0.2405	0.9339	0.1558	Computer Science	650 m^3	1.0043	0.7381	basketball	395
+4	891 N	0.7029	N/A	rabbit	0.06	baseball	0.6392	0.7185	0.5551	Computer Game Design	369 m^3	0.4693	0.904	volleyball, boxing	14
+2	816 N	1.0764	San Jose	rat	0.316	track & field	0.5194	0.2914	0.392	Technology and Information Management	1121 m^3	0.7889	0.646	football	903
+4	903 N	0.6839	Anaheim	rabbit	0.112	baseball	0.4006	0.6713	0.4797	Computer Game Design	164 m^3	0.7569	0.8364	volleyball	-10
+4	482 N	0.8326	Santa Clarita	rabbit	0.0686	baseball	0.499	0.6994	0.4955	Computer Game Design	49 m^3	0.5945	0.8109	boxing	179
+3	366 N	0.2255	Bakersfield	PIG	1.065	track & field	0.0242	0.0166	0.0886	Human Computer Interaction	23 m^3	0.1051	0.3252	baseball	736
+4	725 N	0.5976	Santa Clarita	rabbit	0.019	baseball	0.4076	0.7344	0.5675	Computer Game Design	369 m^3	0.4973	0.992	boxing	75
+8	65 N	0.8169	Fremont	fish	0.8441	football	0.8877	0.5178	0.4513	Computer Engineering	375 m^3	0.47	0.2567	ice hockey	447
+4	1046 N	0.7285	Anaheim	rabbit	0.0427	baseball	0.5119	0.6703	0.6717	Computer Game Design	196 m^3	0.4094	0.8862	motor sports, volleyball	26
+4	660 N	0.6989	Moreno Valley	rabbit	0.1336	baseball	0.4159	?	0.6399	Computer Game Design	117 m^3	0.5875	0.8923	motor sports	218
+1	93 N	0.6927	Los Angeles	cat	0.7446	tennis	0.8386	0.6383	0.7773	Applied Mathematics	998 m^3	0.8276	0.8948	golf	374
+1	230 N	0.7212	Los Angeles	Cat	0.6951	tennis	0.5663	0.5881	0.6092	Applied Mathematics	767 m^3	0.9627	0.895	running	278
+4	915 N	0.7467	Santa Clarita	rabbit	0.147	baseball	0.3596	0.604	0.4908	Computer Game Design	280 m^3	0.6941	1.0088	boxing	-31
+1	250 N	0.6638	Chula Vista	cat	0.6626	tennis	0.8068	0.536	0.5821	Applied Mathematics	746 m^3	0.6731	0.8578	running	199
+4	672 N	0.8498	Anaheim	rabbit	0.0115	baseball	0.3427	0.6459	0.6498	Computer Game Design	172 m^3	0.556	1.0305	volleyball, boxing	155
+0	519 N	0.4885	San Bernardino	ferret	0.5361	boxing	0.1122	1.01	-0.0187	Computer Science	523 m^3	0.9082	0.8123	basketball	421
+8	119 N	0.8273	Stockton	reptile	0.6863	badminton	0.9	0.4722	0.4476	Natural Language Processing	571 m^3	0.5412	0.2597	ice hockey	568
+7	873 N	0.2137	Long Beach	pig	0.4923	baseball	0.8093	0.3089	0.5253	Bioinformatics	679 m^3	0.1417	0.2672	soccer	150
+8	178 N	0.7892	Modesto	reptile	0.8159	volleyball	0.9634	0.5006	0.3395	Natural Language Processing	495 m^3	0.5372	0.2871	ice hockey	504
+1	295 N	0.6795	Los Angeles	cat	0.6456	tennis	0.8487	0.6418	0.6963	Applied Mathematics	975 m^3	1.0125	0.9176	running	403
+2	1071 N	0.9926	Chula Vista	rat	0.0835	track & field	0.5648	0.3708	0.3197	Technology and Information Management	931 m^3	0.7512	0.6727	badminton	991
+4	688 N	0.802	Santa Clarita	rabbit	-0.0007	baseball	0.4119	0.693	0.4676	Computer Game Design	210 m^3	0.5077	0.9851		160
+0	748 N	0.5562	San Bernardino	ferret	0.5116	track & field	0.1902	0.9461	0.1792	Computer Science	841 m^3	0.9905	0.6731	basketball	129
+5	316 N	0.4026	Santa Ana	hamster	0.4093	soccer	0.086	0.0042	0.7339	Electrical Engineering	733 m^3	0.4295	0.0455	track & field	831
+1	358 N	0.7354	Los Angeles	cat	0.9269	running	0.8448	0.5475	0.7701	Applied Mathematics	885 m^3	0.8522	0.6921	golf	?
+3	489 N	0.1467	Stockton	chicken	0.9323	motor sports	0.0331	0.2215	0.0419	Human Computer Interaction	-48 m^3	0.2871	0.1405	tennis	886
+6	68 N	-0.007	Moreno Valley	guinea pig	0.5987	volleyball	0.4245	0.8309	0.891	Bioengineering	73 m^3	0.3833	0.4374	tennis	671
+2	1025 N	0.9436	Chula Vista	rat	0.1034	track & field	0.7143	0.4371	0.376	Technology and Information Management	889 m^3	0.6346	0.545	soccer	987
+8	3 N	0.8265	Modesto	reptile	n/a	Badminton	0.9518	0.4494	0.4288	Data Science	430 m^3	0.5937	0.3796	boxing, motor sports	455
+0	487 N	0.4127	san bernardino	ferret	0.3722	boxing	0.3548	1.001	0.0233	Computer Science	864 m^3	0.8763	0.8818	basketball	216
+2	981 N	0.8917	Chula Vista	rat	0.1013	None	0.6549	0.325	0.312	Technology and Information Management	1069 m^3	0.5531	0.4596	badminton	926
+8	183 N	0.756	Sacramento	reptile	0.7268	baseball	0.811	0.4036	0.3377	COMPUTER ENGINEERING	572 m^3	0.6624	0.3057	ice hockey	382
+7	1085 N	0.2345	San Diego	cat	0.3365	basketball	1.053	0.2802	0.4821	Bioinformatics	724 m^3	0.179	0.2032	soccer	36
+5	368 N	0.2728	Santa Ana	hamster	0.5152	soccer	0.0947	0.0226	0.6531	Robotics Engineering	544 m^3	0.3624	0.1461	tennis	428
+5	238 N	0.3362	Santa Ana	hamster	0.3003	soccer	0.2046	-0.0804	0.753	Robotics Engineering	425 m^3	0.5265	-0.0378	track & field	508
+2	785 N	0.9064	Chula Vista	rat	0.088	track & field	0.7519	0.2071	0.3559	Statistics	1073 m^3	0.6555	0.568	football	1040
+3	432 N	0.2824	Stockton	ferret	1.0459	ice hockey	0.2196	0.0679	0.1737	Human Computer Interaction	-29 m^3	0.1478	0.276	baseball	786
+3	570 N	0.1395	Stockton	CHICKEN	0.9882	motor sports	0.1338	0.1565	0.1538	Human Computer Interaction	5 m^3	0.1725	0.3535	baseball	646
+6	225 N	0.0178	Moreno Valley	dog	0.4666	running	0.4683	0.8256	0.8716	Computational Media	72 m^3	0.2525	0.5071	tennis	884
+8	205 N	0.7219	sacramento	fish	0.6599	football	0.9011	0.5547	0.3704	Computer Engineering	373 m^3	0.6215	0.4901	ice hockey	488
+6	146 N	0.0943	Moreno Valley	guinea pig	0.5996	running	0.4134	0.8054	0.7822	Computational Media	57 m^3	0.2445	0.5383	tennis	658
+6	120 N	0.0513	Moreno Valley	dog	0.5206	running	0.5509	0.8368	0.9759	Computational Media	255 m^3	0.1751	0.3649	golf	601
+4	763 N	0.9109	Anaheim	rabbit	0.0507	golf	0.5664	0.696	0.6099	Computer Game Design	331 m^3	0.5671	0.79	volleyball, motor sports	154
+1	336 N	0.6439	LOS ANGELES	cat	0.9884	tennis	0.6704	0.6026	0.671	Applied Mathematics	903 m^3	0.9244	0.7837	golf	444
+0	507 N	0.5192	Irvine	ferret	0.3802	basketball	0.3665	0.9309	0.1171	Computer Science	911 m^3	0.7951	0.6914	basketball	271
+6	249 N	0.0289	Moreno Valley	guinea pig	0.7672	baseball	0.4617	0.8344	0.9148	Bioengineering	40 m^3	0.2217	0.5319	tennis	727
+1	378 N	0.5611	Los Angeles	cat	0.8267	basketball	0.6876	0.5293	0.7973	Applied Mathematics	666 m^3	0.9806	0.8595	golf	126
+4	776 N	0.7152	Santa Clarita	rabbit	0.1467	baseball	0.3402	0.6953	0.6738	Computer Game Design	283 m^3	0.4893	0.924	boxing	199
+8	225 N	0.6517	Modesto	fish	0.8912	FOOTBALL	1.0289	0.5785	0.4418	Data Science	556 m^3	None	0.3077	badminton	574
+0	454 N	0.5614	San Bernardino	ferret	0.7187	boxing	0.3411	1.0122	0.1381	Computer Science	928 m^3	0.9297	0.806	track & field	228
+3	494 N	0.2083	Bakersfield	chicken	0.8789	ice hockey	0.1325	-0.0398	0.2246	Human Computer Interaction	140 m^3	0.042	0.1457	baseball	897
+4	629 N	?	Santa Clarita	rabbit	0.1566	baseball	0.4448	0.6924	0.5125	Computer Game Design	72 m^3	0.4755	0.8789	MOTOR SPORTS, BOXING	-16
+0	493 N	0.4578	San Bernardino	ferret	0.3653	running	0.3137	0.7963	0.0698	Computer Science	921 m^3	0.839	0.6229	basketball	306
+8	-1 N	0.9563	Oakland	reptile	0.7829	football	0.9206	0.5635	0.3774	Data Science	417 m^3	0.6043	0.351	ice hockey	639
+3	444 N	0.2073	Stockton	chicken	1.141	motor sports	0.0164	0.0622	0.1571	Human Computer Interaction	173 m^3	0.0162	0.063	baseball	988
+0	864 N	0.356	San Bernardino	ferret	0.3581	boxing	0.3661	0.9741	0.1757	Computer Science	817 m^3	0.8355	0.6675	basketball	118
+3	605 N	0.103	Stockton	chicken	0.8613	ice hockey	-0.0797	0.1239	0.1319	Biotechnology	222 m^3	0.2253	0.09	baseball	763
+3	498 N	0.1857	Bakersfield	chicken	1.0613	motor sports	0.1204	0.0512	0.0896	Biotechnology	24 m^3	0.2286	0.2029	baseball	835
+7	966 N	0.2165	Long Beach	bird	0.5533	golf	1.0663	0.375	0.5204	Bioinformatics	739 m^3	0.0719	0.3391	track & field	177
+6	11 N	0.0729	Riverside	guinea pig	0.6726	volleyball	0.3904	1.0208	0.9336	Bioengineering	271 m^3	0.3564	0.3865	tennis	696
+7	1057 N	0.3474	SAN JOSE	pig	0.4317	golf	0.98	0.2619	0.4749	Bioinformatics	570 m^3	0.2499	0.1959	soccer	91
+2	845 N		CHULA VISTA	rat	0.0497	basketball	0.5494	0.3803	0.3624	Statistics	949 m^3	0.7272	0.6822	football	1071
+2	830 N	1.0192	Fresno	rat	0.1842	GOLF	0.6105	0.5445	0.2888	Statistics	925 m^3	0.6846	0.5643	football	940
+1	191 N	0.6742	Los Angeles	cat	0.7678	tennis	0.7645	0.4708	0.6772	Applied Mathematics	1094 m^3	0.6747	0.8951	golf	558
+8	262 N	0.7812	Modesto	reptile	0.8046	badminton	0.8563	0.5157	0.4525	Natural Language Processing	521 m^3	0.5972	0.5105	ice hockey	495
+6	-114 N	0.0884	Moreno Valley	dog	0.6358	VOLLEYBALL	0.4627	0.8991	0.8953	Computational Media	n/a	0.2733	0.4212	tennis	718
+4	911 N	0.8949	Santa Clarita	rabbit	0.04	baseball	0.4138	0.6596	0.6747	Computer Game Design	207 m^3	0.5205	0.98	MOTOR SPORTS	-39
+8	158 N	0.7939	Sacramento	fish	0.7139	badminton	0.9318	0.5464	0.3714	Computer Engineering	354 m^3	0.5901	0.3762	ice hockey	523
+7	1139 N	0.2958	Fresno	pig	0.4577	golf	0.7908	0.3778	0.5214	Bioinformatics	665 m^3	0.142	0.3288	soccer	295
+7	912 N	0.2414	Long Beach	bird	0.3854	golf	0.8247	0.3552	0.4048	Bioinformatics	538 m^3	0.0414	0.304	soccer	208
+2	719 N	0.8052	San Jose	rat	0.2123	track & field	0.5612	0.4216	0.2575	Statistics	991 m^3	0.739	0.5933	Football	996
+8	263 N	0.6694	Modesto	reptile	0.6956	football	0.9107	0.4511	0.37	Computer Engineering	437 m^3	0.4775	0.4468	ice hockey	469
+3	422 N	0.1574	Stockton	chicken	0.8962	motor sports	0.0571	0.1124	0.135	Human Computer Interaction	94 m^3	0.0789	0.1371	baseball	788
+8	189 N	0.8966	Sacramento	rat	0.6654	football	0.674	0.3641	0.4395	Natural Language Processing	553 m^3	0.5238	0.3847	N/A	503
+1	543 N	0.5087	Los Angeles	cat	0.7986	tennis	0.672	0.5195	0.6296	Applied Mathematics	1019 m^3	0.8334	0.8003	running	256
+7	1023 N	0.2026	San Diego	hamster	0.4116	golf	0.939	0.2835	0.4715	Applied Mathematics	647 m^3	0.1162	0.2415	soccer	303
+4	622 N	0.646	Anaheim	rabbit	-0.0984	baseball	0.525	0.7015	0.5604	Computer Game Design	350 m^3	0.4912	1.0485	volleyball, boxing	-11
+4	572 N	0.8039	Anaheim	rabbit	0.0597	tennis	0.3726	0.8074	0.5565	COMPUTER GAME DESIGN	311 m^3	0.3836	1.0105	motor sports, boxing	-10
+6	240 N	0.1443	Moreno Valley	GUINEA PIG	0.4433	running	0.5008	0.7745	0.9806	Bioengineering	-152 m^3	0.2235	0.3735	Tennis	887
+6	128 N	0.0821	Moreno Valley	dog	0.6143	running	0.6209	0.8577	0.9493	Bioengineering	98 m^3	0.1568	0.4452	tennis	827
+0	705 N	0.5016	San Bernardino	ferret	0.3589	boxing	0.2315	1.0746	0.242	Computer Science	813 m^3	0.857	0.771	tennis	282
+1	356 N	0.5821	Los Angeles	bird	0.6378	soccer	0.8401	0.554	0.7233	Applied Mathematics	784 m^3	0.9443	0.8817	running	373
+7	1151 N	0.1873	Fresno	bird	0.3559	golf	0.8715	0.2257	0.4669	Bioinformatics	684 m^3	0.1324	0.2057	soccer	376
+6	22 N	NULL	Moreno Valley	guinea pig	0.555	golf	0.3831	0.9184	0.8298	Bioengineering	161 m^3	0.2377	0.536	tennis	737
+3	250 N	0.1529	n/a	chicken	0.9844	ice hockey	0.1486	0.0764	0.2998	Human Computer Interaction	53 m^3	0.2012	0.2816	soccer	880
+1	68 N	0.713	los angeles	cat	0.6295	tennis	0.795	0.6328	0.5562	Applied Mathematics	1022 m^3	0.863	0.8465	running	246
+1	339 N	0.7564	Los Angeles	cat	0.6621	tennis	0.874	0.497	0.6869	Applied Mathematics	1104 m^3	0.7518	0.6787	running	191
+6	23 N	0.0806	Moreno Valley	guinea pig	0.7114	running	0.3942	0.8832	0.9178	Bioengineering	100 m^3	0.3712	0.5872	tennis	635
+8	226 N	0.7169	Fremont	reptile	0.5766	football	1.1166	0.3907	0.4256	Natural Language Processing	338 m^3	0.5198	0.3146	soccer	694
+7	1039 N	0.2046	Long Beach	None	0.491	golf	1.1373	0.4133	0.4646	Bioinformatics	593 m^3	0.1837	0.2358	soccer	221
+8	85 N	0.8477	Modesto	reptile	0.7526	badminton	0.9244	0.3803	0.5244	Computer Engineering	460 m^3	0.4774	0.3238	ice hockey	524
+6	116 N	0.1302	Moreno Valley	guinea pig	0.5307	VOLLEYBALL	0.6337	0.9175	0.8172	Computational Media	146 m^3	0.4273	0.5916	tennis	693
+4	803 N	0.777	San Diego	rabbit	0.04	baseball	0.4694	0.8031	0.5214	Computer Game Design	375 m^3	0.454	0.9801	boxing, volleyball	324
+3	463 N	0.2684	Bakersfield	chicken	1.1538	ice hockey	-0.052	0.179	0.1452	Human Computer Interaction	39 m^3	0.0637	0.1488	baseball	897
+7	710 N	0.1213	San Francisco	pig	0.537	golf	1.0964	0.3657	0.6645	NULL	517 m^3	0.0083	0.2352	soccer	272
+6	-23 N	0.03	moreno valley	guinea pig	0.5689	volleyball	0.3754	0.9371	0.8991	Computational Media	16 m^3	0.2548	0.4831	tennis	843
+5	229 N	0.3485	Riverside	hamster	0.3591	soccer	-0.026	0.168	0.7413	Electrical Engineering	289 m^3	0.3896	0.0677	track & field	660
+1	285 N	0.6498	LOS ANGELES	cat	0.7837	tennis	0.6747	0.6001	0.5483	APPLIED MATHEMATICS	810 m^3	0.7774	0.667	golf	213
+4	885 N	0.7665	Anaheim	rabbit	0.1729	baseball	0.4333	0.683	0.639	Computer Game Design	316 m^3	0.5929	1.0126	MOTOR SPORTS, BOXING	143
+6	153 N	-0.103	Moreno Valley	dog	0.7763	tennis	0.3237	0.8922	0.8281	Computational Media	-70 m^3	0.2667	0.5354	tennis	N/A
+7	966 N	0.2168	San Diego	pig	0.2337	golf	1.0335	0.4021	0.6022	Bioinformatics	713 m^3	0.0957	0.2346	soccer	251
+0	720 N	0.5728	San Bernardino	ferret	0.6146	soccer	0.2319	0.8616	0.1745	Computer Science	791 m^3	?	0.7128	basketball	165
+5	275 N	0.3904	Santa Ana	hamster	0.3512	soccer	0.057	0.076	0.875	electrical engineering	548 m^3	0.4527	-0.0754	track & field	712
+3	365 N	0.1415	Los Angeles	chicken	0.935	motor sports	-0.0247	0.1476	0.1114	Human Computer Interaction	178 m^3	0.0482	0.2822	baseball	838
+4	824 N	0.7986	Anaheim	rabbit	0.0262	baseball	0.4506	0.6214	0.5643	Computer Game Design	45 m^3	0.7123	0.9305	volleyball, boxing	61
+4	699 N	0.7693	Anaheim	rabbit	0.1336	baseball	0.4106	0.6155	0.618	Biotechnology	213 m^3	0.643	1.1392	volleyball, motor sports	155
+5	309 N	0.3723	Riverside	hamster	0.3472	soccer	-0.0342	-0.0562	0.8106	Games and Playable Media	285 m^3	0.4784	0.0465	track & field	499
+1	468 N	0.5651	Los Angeles	cat	0.714	tennis	0.7707	0.622	0.7443	Applied Mathematics	1040 m^3	0.882	0.7752	golf	314
+7	1115 N	0.2606	Long Beach	pig	0.4475	volleyball	0.8623	0.2209	0.445	Bioinformatics	519 m^3	-0.0482	0.1475	soccer	155
+5	399 N	0.2918	Riverside	rat	0.4318	soccer	0.1069	-0.0213	0.7714	Games and Playable Media	357 m^3	0.2891	0.0255	tennis	655
+3	477 N	0.1827	Bakersfield	CHICKEN	0.9707	ice hockey	0.1476	-0.0259	0.1177	Biotechnology	-33 m^3	0.2589	0.2828	baseball	844
+4	877 N	0.7961	Anaheim	RABBIT	0.1091	baseball	0.5984	0.708	0.6868	Computer Game Design	117 m^3	0.4175	0.9379	motor sports, boxing	-226
+0	734 N	0.4469	San Bernardino	ferret	0.5397	ice hockey	0.3356	0.965	0.0071	Computer Science	808 m^3	1.0349	0.7563	basketball	412
+0	746 N	0.6603	San Bernardino	rat	0.5079	basketball	0.2723	0.9868	0.0736	Computer Science	902 m^3	0.9067	0.6923	basketball	305
+6	194 N	0.1773	Moreno Valley	dog	0.702	running	0.2675	0.8671	0.9103	Bioengineering	137 m^3	0.3131	0.4574	TENNIS	673
+1	291 N	0.5604	Los Angeles	cat	0.7898	tennis	0.6415	0.5771	0.6542	Applied Mathematics	1012 m^3	0.794	0.793	running	377
